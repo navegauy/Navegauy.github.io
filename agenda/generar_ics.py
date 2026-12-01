@@ -29,7 +29,9 @@ def calendario(lang):
          "X-WR-CALDESC:" + ("Club regattas\\, summer schools\\, anniversaries and championships of Uruguayan sailing. Every event with its source."
                             if en else "Regatas de club\\, escuelas de verano\\, aniversarios y campeonatos de la náutica uruguaya. Cada evento con su fuente."),
          "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
-    for e in data["eventos"]:
+    # Solo lo que viene: lo que ya terminó (hora de Montevideo) no se publica en el calendario
+    hoy = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=3)).date()
+    for e in [x for x in data["eventos"] if d(x.get("fin", x["inicio"])) >= hoy]:
         t = e.get("en", {}) if en else {}
         titulo, detalle, lugar = t.get("titulo", e["titulo"]), t.get("detalle", e["detalle"]), t.get("lugar", e["lugar"])
         tipo = TIPO_EN.get(e["tipo"], e["tipo"]) if en else e["tipo"]

@@ -1,78 +1,6 @@
 {
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-12-01",
   "eventos": [
-    {
-      "id": "audo6-2026",
-      "titulo": "AUDO 6 · Campeonato Nacional Individual de Optimist",
-      "inicio": "2026-11-14",
-      "fin": "2026-11-22",
-      "lugar": "Club Náutico Carrasco y Punta Gorda, Montevideo",
-      "tipo": "Campeonato",
-      "organiza": "Asociación Uruguaya de Optimist (AUDO)",
-      "detalle": "Fecha del campeonato nacional individual de Optimist.",
-      "fuente": {
-        "nombre": "Viramos",
-        "url": "https://viramos.com/audo6-campeonato-nacional-individual-cncpg-2026"
-      },
-      "en": {
-        "titulo": "AUDO 6 · Optimist National Individual Championship",
-        "detalle": "Optimist national individual championship."
-      }
-    },
-    {
-      "id": "polvarini-2026",
-      "titulo": "Regata Eduardo Polvarini · Festival multiclase y handicap",
-      "inicio": "2026-11-22",
-      "hora": "11:00",
-      "duracionHoras": 5,
-      "lugar": "Nautilus Yachting Club, Rambla Gandhi 530, Montevideo",
-      "tipo": "Regata de club",
-      "organiza": "Nautilus Yachting Club",
-      "detalle": "Primera largada a las 11:00. Clases Optimist, Pampero, Laser, Snipe, catamarán, 29er, windsurf, windfoil y handicap. Inscripción hasta el viernes 20 a las 20:00 ($750 multiclase, $1.000 handicap).",
-      "fuente": {
-        "nombre": "Aviso de regata (PDF)",
-        "url": "https://nyc.com.uy/web/downloads/Aviso_Festival_Polvarini_NYC_2026.pdf"
-      },
-      "en": {
-        "titulo": "Eduardo Polvarini Regatta · Multiclass and handicap festival",
-        "detalle": "First start at 11:00. Classes: Optimist, Pampero, Laser, Snipe, catamaran, 29er, windsurf, windfoil and handicap. Registration until Friday 20 at 20:00 ($750 multiclass, $1,000 handicap, Uruguayan pesos)."
-      }
-    },
-    {
-      "id": "prensa-2026",
-      "titulo": "Regata de la Prensa 2026",
-      "inicio": "2026-11-28",
-      "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo",
-      "tipo": "Regata de club",
-      "organiza": "Yacht Club Uruguayo",
-      "detalle": "Regata organizada por el Yacht Club Uruguayo. Clases y horarios en el aviso del evento.",
-      "fuente": {
-        "nombre": "Viramos",
-        "url": "https://viramos.com/regata-de-la-prensa-2026-2026"
-      },
-      "en": {
-        "titulo": "Press Regatta 2026",
-        "detalle": "Regatta organized by Yacht Club Uruguayo. Classes and times in the event notice."
-      }
-    },
-    {
-      "id": "sudestada-8",
-      "titulo": "8.ª Regata Aniversario «Martha Nieves» · Club Náutico Sudestada",
-      "inicio": "2026-11-28",
-      "fin": "2026-11-29",
-      "lugar": "Club Náutico Sudestada, Bahía Grande, La Paloma (Rocha)",
-      "tipo": "Aniversario",
-      "organiza": "Club Náutico Sudestada",
-      "detalle": "Dos jornadas de navegación por el 8.º aniversario del club, abiertas a navegantes y clubes amigos.",
-      "fuente": {
-        "nombre": "Visión Marítima",
-        "url": "https://www.visionmaritima.com.uy/martha-nieves/"
-      },
-      "en": {
-        "titulo": "8th «Martha Nieves» Anniversary Regatta · Club Náutico Sudestada",
-        "detalle": "Two days of sailing for the club's 8th anniversary, open to sailors and friendly clubs."
-      }
-    },
     {
       "id": "estacada-86",
       "titulo": "Aniversario 86 · Club La Estacada",
@@ -106,6 +34,25 @@
       "en": {
         "titulo": "AUDO 7 · Optimist National Team Race Championship",
         "detalle": "Optimist national team racing championship."
+      }
+    },
+    {
+      "id": "semana-vela-mvd-multiclases-2026",
+      "titulo": "Semana de la Vela Montevideo · Multiclases",
+      "inicio": "2026-12-05",
+      "fin": "2026-12-06",
+      "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo",
+      "tipo": "Campeonato",
+      "organiza": "Yacht Club Uruguayo",
+      "detalle": "Campeonato de vela ligera para Fórmula Foil, ILCA 4, ILCA 6, ILCA 7, Snipe y Sunfish. Inscripciones y aviso de regata en Viramos.",
+      "fuente": {
+        "nombre": "Viramos",
+        "url": "https://viramos.com/semana-de-la-vela-montevideo-multiclases-2026"
+      },
+      "en": {
+        "titulo": "Montevideo Sailing Week · Multiclass",
+        "detalle": "Dinghy championship for Formula Foil, ILCA 4, ILCA 6, ILCA 7, Snipe and Sunfish. Registration and notice of race on Viramos.",
+        "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo"
       }
     },
     {

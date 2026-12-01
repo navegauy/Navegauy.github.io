@@ -111,7 +111,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
 const M=['ene','feb','mar','abr','may','jun','jul','ago','set','oct','nov','dic'];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 fetch('agenda/eventos.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
-  const hoy=new Date().toISOString().slice(0,10);
+  const n=new Date(),hoy=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
   const ev=d.eventos.filter(e=>(e.fin||e.inicio)>=hoy).sort((a,b)=>a.inicio.localeCompare(b.inicio)).slice(0,4);
   const f=e=>{const a=e.inicio.split('-'),b=(e.fin||e.inicio).split('-');const d1=+a[2],d2=+b[2];
     return a[1]===b[1]?`${d1}${d2!==d1?'–'+d2:''}<small>${M[+a[1]-1]}</small>`:`${d1}<small>${M[+a[1]-1]}</small>`};

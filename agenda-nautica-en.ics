@@ -10,67 +10,8 @@ X-WR-CALDESC:Club regattas\, summer schools\, anniversaries and championshi
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:audo6-2026-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261123
-SUMMARY:AUDO 6 · Optimist National Individual Championship
-LOCATION:Club Náutico Carrasco y Punta Gorda\, Montevideo
-DESCRIPTION:Optimist national individual championship.\nOrganizer: Asociaci
- ón Uruguaya de Optimist (AUDO)\nSource: Viramos – https://viramos.com/a
- udo6-campeonato-nacional-individual-cncpg-2026\nCalendar: https://navegauy
- .github.io/en/docencia-de-vela.html#agenda
-URL:https://viramos.com/audo6-campeonato-nacional-individual-cncpg-2026
-CATEGORIES:Championship
-END:VEVENT
-BEGIN:VEVENT
-UID:polvarini-2026-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
-DTSTART:20261122T140000Z
-DTEND:20261122T190000Z
-SUMMARY:Eduardo Polvarini Regatta · Multiclass and handicap festival
-LOCATION:Nautilus Yachting Club\, Rambla Gandhi 530\, Montevideo
-DESCRIPTION:First start at 11:00. Classes: Optimist\, Pampero\, Laser\, Sni
- pe\, catamaran\, 29er\, windsurf\, windfoil and handicap. Registration unt
- il Friday 20 at 20:00 ($750 multiclass\, $1\,000 handicap\, Uruguayan peso
- s).\nOrganizer: Nautilus Yachting Club\nSource: Aviso de regata (PDF) – 
- https://nyc.com.uy/web/downloads/Aviso_Festival_Polvarini_NYC_2026.pdf\nCa
- lendar: https://navegauy.github.io/en/docencia-de-vela.html#agenda
-URL:https://nyc.com.uy/web/downloads/Aviso_Festival_Polvarini_NYC_2026.pdf
-CATEGORIES:Club regatta
-END:VEVENT
-BEGIN:VEVENT
-UID:prensa-2026-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Press Regatta 2026
-LOCATION:Yacht Club Uruguayo\, Puerto del Buceo\, Montevideo
-DESCRIPTION:Regatta organized by Yacht Club Uruguayo. Classes and times in 
- the event notice.\nOrganizer: Yacht Club Uruguayo\nSource: Viramos – htt
- ps://viramos.com/regata-de-la-prensa-2026-2026\nCalendar: https://navegauy
- .github.io/en/docencia-de-vela.html#agenda
-URL:https://viramos.com/regata-de-la-prensa-2026-2026
-CATEGORIES:Club regatta
-END:VEVENT
-BEGIN:VEVENT
-UID:sudestada-8-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:8th «Martha Nieves» Anniversary Regatta · Club Náutico Sudestad
- a
-LOCATION:Club Náutico Sudestada\, Bahía Grande\, La Paloma (Rocha)
-DESCRIPTION:Two days of sailing for the club's 8th anniversary\, open to sa
- ilors and friendly clubs.\nOrganizer: Club Náutico Sudestada\nSource: Vis
- ión Marítima – https://www.visionmaritima.com.uy/martha-nieves/\nCalen
- dar: https://navegauy.github.io/en/docencia-de-vela.html#agenda
-URL:https://www.visionmaritima.com.uy/martha-nieves/
-CATEGORIES:Anniversary
-END:VEVENT
-BEGIN:VEVENT
 UID:estacada-86-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:86th Anniversary · Club La Estacada
@@ -84,7 +25,7 @@ CATEGORIES:Anniversary
 END:VEVENT
 BEGIN:VEVENT
 UID:audo7-2026-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:AUDO 7 · Optimist National Team Race Championship
@@ -97,8 +38,23 @@ URL:https://viramos.com/audo-7-campeonato-nacional-team-race-nyc-2026
 CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
+UID:semana-vela-mvd-multiclases-2026-en@navegauy.github.io
+DTSTAMP:20261201T192922Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Montevideo Sailing Week · Multiclass
+LOCATION:Yacht Club Uruguayo\, Puerto del Buceo\, Montevideo
+DESCRIPTION:Dinghy championship for Formula Foil\, ILCA 4\, ILCA 6\, ILCA 7
+ \, Snipe and Sunfish. Registration and notice of race on Viramos.\nOrganiz
+ er: Yacht Club Uruguayo\nSource: Viramos – https://viramos.com/semana-de
+ -la-vela-montevideo-multiclases-2026\nCalendar: https://navegauy.github.io
+ /en/docencia-de-vela.html#agenda
+URL:https://viramos.com/semana-de-la-vela-montevideo-multiclases-2026
+CATEGORIES:Championship
+END:VEVENT
+BEGIN:VEVENT
 UID:estacada-festival-2026-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:86th Anniversary Festival Regatta · Club Náutico y Pesca La Estac
@@ -114,7 +70,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Summer sailing camp · 1st fortnight
@@ -129,7 +85,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Summer sailing camp · 2nd fortnight
@@ -143,7 +99,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex South Atlantic Circuit 2027 · Buenos Aires – Punta del Est
@@ -160,7 +116,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex South Atlantic Circuit 2027 · Races in Punta del Este
@@ -175,7 +131,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Summer sailing camp · 3rd fortnight
@@ -189,7 +145,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Summer sailing camp · 4th fortnight
@@ -203,7 +159,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-sudam-2027-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Snipe South American Championship 2027
@@ -217,7 +173,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78th Meseta de Artigas Regatta
@@ -231,7 +187,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027-en@navegauy.github.io
-DTSTAMP:20261124T115557Z
+DTSTAMP:20261201T192922Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
