@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:estacada-86-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:86th Anniversary · Club La Estacada
@@ -25,7 +25,7 @@ CATEGORIES:Anniversary
 END:VEVENT
 BEGIN:VEVENT
 UID:audo7-2026-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:AUDO 7 · Optimist National Team Race Championship
@@ -39,7 +39,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:semana-vela-mvd-multiclases-2026-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Montevideo Sailing Week · Multiclass
@@ -53,8 +53,25 @@ URL:https://viramos.com/semana-de-la-vela-montevideo-multiclases-2026
 CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
+UID:nyc-jornadas-ilca-sunfish-windsurf-2026-en@navegauy.github.io
+DTSTAMP:20261201T194950Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:ILCA\, Sunfish\, windsurf and handicap sailing days · Nautilus
+LOCATION:Nautilus Yachting Club\, Rambla Gandhi 530\, Punta Carretas\, Mont
+ evideo
+DESCRIPTION:Two open days for members and non-members to discover and try I
+ LCA\, Sunfish\, windsurfing and handicap sailing. Saturday and Sunday\, 10
+ :00 to 16:00. Enquiries: Nautilus sailing office\, nautica@nyc.com.uy or W
+ hatsApp +598 95 661 207.\nOrganizer: Nautilus Yachting Club\nSource: Afich
+ e del Nautilus Yachting Club (diciembre 2026) – https://nyc.com.uy/\nCal
+ endar: https://navegauy.github.io/en/docencia-de-vela.html#agenda
+URL:https://nyc.com.uy/
+CATEGORIES:Event
+END:VEVENT
+BEGIN:VEVENT
 UID:estacada-festival-2026-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:86th Anniversary Festival Regatta · Club Náutico y Pesca La Estac
@@ -70,7 +87,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Summer sailing camp · 1st fortnight
@@ -85,7 +102,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Summer sailing camp · 2nd fortnight
@@ -99,7 +116,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex South Atlantic Circuit 2027 · Buenos Aires – Punta del Est
@@ -116,7 +133,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex South Atlantic Circuit 2027 · Races in Punta del Este
@@ -131,7 +148,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Summer sailing camp · 3rd fortnight
@@ -145,7 +162,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Summer sailing camp · 4th fortnight
@@ -159,7 +176,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-sudam-2027-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Snipe South American Championship 2027
@@ -173,7 +190,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78th Meseta de Artigas Regatta
@@ -187,7 +204,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027-en@navegauy.github.io
-DTSTAMP:20261201T192922Z
+DTSTAMP:20261201T194950Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
