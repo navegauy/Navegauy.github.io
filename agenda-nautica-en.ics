@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:estacada-86-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:86th Anniversary · Club La Estacada
@@ -25,7 +25,7 @@ CATEGORIES:Anniversary
 END:VEVENT
 BEGIN:VEVENT
 UID:audo7-2026-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:AUDO 7 · Optimist National Team Race Championship
@@ -39,7 +39,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:semana-vela-mvd-multiclases-2026-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Montevideo Sailing Week · Multiclass
@@ -54,27 +54,35 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-eduardo-sarser-2026-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART:20261206T130000Z
 DTEND:20261206T170000Z
 SUMMARY:«Eduardo Sarser» Multiclass Regatta · ACAL
-LOCATION:ACAL Náutico Club\, Playa Malvín\, Montevideo
-DESCRIPTION:Open to sailboats of any class\; boats without an eligible clas
- s race in the Festival Class on handicap. First warning signal at 10:00\, 
- windward-leeward. Register via the online form until 18:00 on Saturday 5: 
- UYU 350 per crew member until Friday 4 at 18:00 (max. UYU 1\,400)\, UYU 50
- 0 afterwards (max. UYU 2\,000). Counts for the ACAL 2026/27 Championship. 
- After-race with burgers.\nOrganizer: ACAL Náutico Club\nSource: Aviso de 
- regata de ACAL (formulario de inscripción) – https://docs.google.com/fo
- rms/d/e/1FAIpQLScwTy5VehL0UiSkosrx-SEv1JXy_pIJ4eaCAek04QQ3JGG_bg/viewform\
- nCalendar: https://navegauy.github.io/en/docencia-de-vela.html#agenda
+LOCATION:Waters off ACAL Náutico Club\, Rambla República de Chile 4520\, 
+ Playa Malvín\, Montevideo
+DESCRIPTION:Multiclass regatta of the 2026/27 season. Open to sailboats of 
+ any class or type: a class needs 2 boats\; the rest race in the Festival C
+ lass on handicap. Lasers and catamarans\, with 2 or more boats\, race on c
+ orrected time (Portsmouth and SCHRS). First warning signal at 10:00\, wind
+ ward-leeward course\; no race starts after 12:00 and one completed race ma
+ kes the regatta valid. Register via the online form by 18:00 on Saturday 5
+ : UYU 350 per crew member (max. UYU 1\,400) until 18:00 on Friday 4\, then
+  UYU 500 (max. UYU 2\,000)\; attach the bank transfer receipt. Sail number
+ s are mandatory (temporary taped numbers accepted). Life jackets mandatory
+  on dinghies. Prize for the winner of each class\; counts for the ACAL 202
+ 6/27 Championship. Changing rooms\, canteen\, trailer parking and an after
+ -race with burgers (ticket required).\nOrganizer: ACAL Náutico Club\nSour
+ ce: Aviso de regata de ACAL (formulario de inscripción) – https://docs.
+ google.com/forms/d/e/1FAIpQLScwTy5VehL0UiSkosrx-SEv1JXy_pIJ4eaCAek04QQ3JGG
+ _bg/viewform\nCalendar: https://navegauy.github.io/en/docencia-de-vela.htm
+ l#agenda
 URL:https://docs.google.com/forms/d/e/1FAIpQLScwTy5VehL0UiSkosrx-SEv1JXy_pI
  J4eaCAek04QQ3JGG_bg/viewform
 CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-jornadas-ilca-sunfish-windsurf-2026-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:ILCA\, Sunfish\, windsurf and handicap sailing days · Nautilus
@@ -91,7 +99,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:estacada-festival-2026-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:86th Anniversary Festival Regatta · Club Náutico y Pesca La Estac
@@ -107,7 +115,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Summer sailing camp · 1st fortnight
@@ -122,7 +130,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Summer sailing camp · 2nd fortnight
@@ -136,7 +144,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex South Atlantic Circuit 2027 · Buenos Aires – Punta del Est
@@ -153,7 +161,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex South Atlantic Circuit 2027 · Races in Punta del Este
@@ -168,7 +176,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Summer sailing camp · 3rd fortnight
@@ -182,7 +190,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Summer sailing camp · 4th fortnight
@@ -196,11 +204,12 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-akrata-2027-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ákrata Regatta · ACAL
-LOCATION:ACAL Náutico Club\, Playa Malvín\, Montevideo
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, Playa Malv
+ ín\, Montevideo
 DESCRIPTION:Regatta on ACAL's 2026/27 calendar. Times and registration to b
  e confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.\nOrg
  anizer: ACAL Náutico Club\nSource: ACAL Náutico Club\, calendario de reg
@@ -211,7 +220,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-sudam-2027-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Snipe South American Championship 2027
@@ -225,7 +234,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78th Meseta de Artigas Regatta
@@ -239,11 +248,12 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-cocles-2027-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Cocles Regatta · ACAL
-LOCATION:ACAL Náutico Club\, Playa Malvín\, Montevideo
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, Playa Malv
+ ín\, Montevideo
 DESCRIPTION:Regatta on ACAL's 2026/27 calendar. Times and registration to b
  e confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.\nOrg
  anizer: ACAL Náutico Club\nSource: ACAL Náutico Club\, calendario de reg
@@ -254,11 +264,12 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-aniversario-2027-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:ACAL Anniversary Regatta
-LOCATION:ACAL Náutico Club\, Playa Malvín\, Montevideo
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, Playa Malv
+ ín\, Montevideo
 DESCRIPTION:The club's anniversary regatta\, on ACAL's 2026/27 calendar. Ti
  mes and registration to be confirmed with the club: admclub@clubacal.org.u
  y or +598 2619 4839.\nOrganizer: ACAL Náutico Club\nSource: ACAL Náutico
@@ -270,7 +281,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027-en@navegauy.github.io
-DTSTAMP:20261201T231014Z
+DTSTAMP:20261202T000043Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
