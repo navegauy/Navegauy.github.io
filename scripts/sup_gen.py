@@ -30,6 +30,7 @@ T = {
       "<b>Leash</b> siempre atado al tobillo: si se cae, la tabla no se la lleva el viento.",
       "<b>Chaleco</b> o neoprene de color llamativo: lo ven desde lejos y flota si se cansa.",
       "Saber nadar es la base. Si recién empieza, salga con chaleco y acompañado."],
+  eq_src='Fuentes: recomendaciones de la Prefectura Naval Argentina para SUP (chaleco, cabo o leash y colores llamativos), <a href="https://www.daleconcepcion.com.ar/recomendaciones-para-navegantes-de-la-disciplina-stand-up-paddle/" target="_blank" rel="noopener">programa Verano Seguro</a>; largo del remo, <a href="https://www.iberdrola.com/compromiso-social/deporte-femenino/otros-deportes/paddle-surf" target="_blank" rel="noopener">guía de Iberdrola</a>. En Uruguay, consulte a la Prefectura y a su escuela.',
   ps_h="2. La primera salida",
   ps=["Entre con la tabla hasta que el agua le llegue a la cintura y súbase de rodillas, en el centro, donde está el asa.",
       "Párese de a un pie, con los pies paralelos a la altura del asa, rodillas flojas y la vista en el horizonte, no en la tabla.",
@@ -96,6 +97,7 @@ T = {
       "<b>Leash</b> always on your ankle: if you fall, the wind can't take your board away.",
       "<b>Life jacket</b> or a brightly coloured wetsuit: you are visible from far away and you float if you get tired.",
       "Knowing how to swim is the basis. If you are starting out, wear a life jacket and go with someone."],
+  eq_src='Sources: Argentine Coast Guard (Prefectura Naval Argentina) SUP recommendations (life jacket, leash and bright colours), <a href="https://www.daleconcepcion.com.ar/recomendaciones-para-navegantes-de-la-disciplina-stand-up-paddle/" target="_blank" rel="noopener">Verano Seguro programme</a>; paddle length, <a href="https://www.iberdrola.com/compromiso-social/deporte-femenino/otros-deportes/paddle-surf" target="_blank" rel="noopener">Iberdrola guide</a>. In Uruguay, check with the Prefectura and your school.',
   ps_h="2. Your first session",
   ps=["Walk the board out until the water is at your waist and climb on kneeling, in the middle, by the handle.",
       "Stand up one foot at a time, feet parallel at the handle, knees soft and eyes on the horizon, not on the board.",
@@ -226,7 +228,7 @@ def pagina(k):
   <div class="top"><a href="{t['home']}">{t['back']}</a><a class="lang" href="{t['other']}" hreflang="{t['otherlang']}" lang="{t['otherlang']}">{t['othername']}</a></div>
   <header><h1>{t['h1']}</h1><p class="lede">{t['lede']}</p></header>
 
-  <section class="card" id="equipo"><h2>{t['eq_h']}</h2><div class="pills">{pills}</div><ul>{li(t['eq'])}</ul></section>
+  <section class="card" id="equipo"><h2>{t['eq_h']}</h2><div class="pills">{pills}</div><ul>{li(t['eq'])}</ul><p class="small" style="margin-top:10px">{t['eq_src']}</p></section>
 
   <section class="card" id="primera-salida"><h2>{t['ps_h']}</h2><ol>{li(t['ps'])}</ol></section>
 
