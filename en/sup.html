@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUP on the Río de la Plata · Navegauy</title>
+<meta name="description" content="A beginner's stand up paddle guide for Uruguay: gear, first session and a pre-launch check with the current wind and water level.">
+<link rel="canonical" href="https://navegauy.github.io/en/sup.html">
+<link rel="alternate" hreflang="es" href="https://navegauy.github.io/sup.html">
+<link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/sup.html">
+<link rel="alternate" hreflang="x-default" href="https://navegauy.github.io/sup.html">
+<meta property="og:title" content="SUP on the Río de la Plata · Navegauy">
+<meta property="og:description" content="A beginner's stand up paddle guide for Uruguay: gear, first session and a pre-launch check with the current wind and water level.">
+<meta property="og:url" content="https://navegauy.github.io/en/sup.html">
+<meta property="og:type" content="article">
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{--bg:#EEF3F2;--grid:#DDE6E4;--surface:#FFFFFF;--ink:#10262B;--muted:#4D6469;--line:#C7D5D3;--sea:#0E4F73;--sea-ink:#FFFFFF;--buoy:#1F7A4D;--buoy-bg:#E2F2E8;--flag:#B45309;--flag-bg:#FDF0E1;--red:#B42318;--red-bg:#FCE8E6;
+--display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0A1619;--grid:#122326;--surface:#112428;--ink:#E2EEEF;--muted:#95ADB1;--line:#24414A;--sea:#62B6E0;--sea-ink:#03202E;--buoy:#5CC98E;--buoy-bg:#123020;--flag:#F5B14A;--flag-bg:#2E2210;--red:#F59B8F;--red-bg:#3A1714;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.5 var(--body);padding:20px 16px 48px}
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font:700 2.6rem/1 var(--display);margin:0;color:var(--sea)}
+h2{font:700 1.6rem/1.1 var(--display);margin:0 0 8px}
+p{margin:0}a{color:var(--sea)}
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.top a{font-weight:700;text-decoration:none}
+.lang{margin-left:auto;font:600 14px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;padding:6px 12px;text-decoration:none}
+.lede{font-size:1.1rem;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.pill{font:500 12px var(--mono);background:var(--buoy-bg);color:var(--buoy);border-radius:4px;padding:3px 8px}
+ul,ol{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}
+label.f{display:block;font-size:14px;color:var(--muted);margin:10px 0 4px}
+select,input[type=range]{width:100%;font:16px var(--body)}
+select{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);padding:8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{min-height:44px;border:1px solid var(--sea);border-radius:999px;background:var(--surface);color:var(--sea);font:600 14px var(--body);padding:8px 14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--sea);color:var(--sea-ink)}
+.live{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;display:flex;flex-direction:column;gap:4px}
+.big{font:700 1.8rem/1 var(--display);color:var(--sea)}
+.small{font-size:13px;color:var(--muted)}
+.ck{display:flex;gap:10px;align-items:flex-start;margin:8px 0;font-size:15px}
+.ck input{width:20px;height:20px;margin-top:2px;flex:none}
+.res{border-radius:10px;padding:12px;font-weight:600;margin-top:10px}
+.res.ok{background:var(--buoy-bg);color:var(--buoy)}.res.prec{background:var(--flag-bg);color:var(--flag)}.res.no{background:var(--red-bg);color:var(--red)}
+.q{font-weight:600;margin:0 0 10px}
+.ans{color:var(--muted);margin-top:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid var(--line);padding-top:14px}
+[hidden]{display:none!important}
+.liveg{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start}
+.liveg svg{width:96px;height:96px}
+.cnt{font:500 12px var(--mono);color:var(--muted);margin:0 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="./">← Navegauy</a><a class="lang" href="../sup.html" hreflang="es" lang="es">Español</a></div>
+  <header><h1>SUP on the Río de la Plata</h1><p class="lede">Stand up paddle (locally also called paddle). A guide to start safely on Uruguay's beaches.</p></header>
+
+  <section class="card" id="equipo"><h2>1. Gear</h2><div class="pills"><span class="pill">Board (hard or inflatable)</span><span class="pill">Adjustable paddle</span><span class="pill">Leash</span><span class="pill">Life jacket</span><span class="pill">Wetsuit in winter</span></div><ul><li><b>Paddle length:</b> with your arm stretched overhead, the paddle grip should reach your wrist.</li><li><b>Leash</b> always on your ankle: if you fall, the wind can't take your board away.</li><li><b>Life jacket</b> or a brightly coloured wetsuit: you are visible from far away and you float if you get tired.</li><li>Knowing how to swim is the basis. If you are starting out, wear a life jacket and go with someone.</li></ul></section>
+
+  <section class="card" id="primera-salida"><h2>2. Your first session</h2><ol><li>Walk the board out until the water is at your waist and climb on kneeling, in the middle, by the handle.</li><li>Stand up one foot at a time, feet parallel at the handle, knees soft and eyes on the horizon, not on the board.</li><li>Paddle with your whole body: the blade goes in ahead and comes out at your feet. Switch sides every few strokes to go straight.</li><li>To turn, make a wide sweep stroke from the nose to the tail, on the side opposite to where you want to go.</li><li>If you fall, fall to the side, away from the board. Climb back on belly first, holding the middle handle.</li></ol></section>
+
+  <section class="card" id="chequeo"><h2>3. Check before you launch</h2>
+    <p class="small">Choose the beach: the page fetches the current wind and water level and tells you whether it is a good time to go.</p>
+    <label class="f" for="playa">Beach</label>
+    <select id="playa"><option value="ramirez">Ramírez Beach (Montevideo)</option><option value="pocitos">Pocitos (Montevideo)</option><option value="buceo">Buceo (Montevideo)</option><option value="malvin">Malvín (Montevideo)</option><option value="honda">Playa Honda (Montevideo)</option><option value="carrasco">Carrasco (Montevideo)</option><option value="mansa">Playa Mansa (Punta del Este)</option></select>
+    <div class="live" id="live" aria-live="polite"><div class="liveg">
+      <svg viewBox="0 0 100 100" role="img" aria-label="Drawing: the beach seen from above, land at the top and water at the bottom. The arrow shows where the wind is going."><rect x="0" y="0" width="100" height="44" rx="8" fill="var(--flag-bg)"/><rect x="0" y="44" width="100" height="56" rx="8" fill="var(--buoy-bg)"/><path d="M0 44 Q25 40 50 44 T100 44" stroke="var(--line)" stroke-width="2" fill="none"/><text x="50" y="14" text-anchor="middle" font-size="9" font-family="var(--mono)" fill="var(--flag)">LAND</text><text x="50" y="94" text-anchor="middle" font-size="9" font-family="var(--mono)" fill="var(--buoy)">WATER</text><g id="flecha" transform="rotate(0 50 50)" hidden><line x1="50" y1="74" x2="50" y2="30" stroke="var(--sea)" stroke-width="5" stroke-linecap="round"/><path d="M38 38 L50 22 L62 38 Z" fill="var(--sea)"/></g></svg>
+      <div style="display:flex;flex-direction:column;gap:2px"><span class="small" id="estado">Getting the current wind…</span><span class="big" id="vto"></span><span id="vtipo"></span><span class="small" id="vprox"></span><span class="small" id="vnivel"></span><span class="small" id="vagua"></span></div></div></div>
+    <div class="row"><button type="button" class="btn" id="abrirManual">Pick the wind manually</button><button type="button" class="btn" id="refrescar">Refresh</button></div>
+    <p class="small" id="modoMsg" style="margin-top:8px" hidden></p>
+    <div id="manual" hidden>
+      <label class="f">Where is it blowing from?</label>
+      <div class="seg" id="dirs"><button type="button" data-d="agua" aria-pressed="true">From the water to the beach</button><button type="button" data-d="lado" aria-pressed="false">Along the shore</button><button type="button" data-d="tierra" aria-pressed="false">From land out to the water</button></div>
+      <label class="f" for="vel">Strength: <b id="velOut">8</b> knots</label>
+      <input type="range" id="vel" min="0" max="30" step="1" value="8">
+    </div>
+    <div style="margin-top:8px"><label class="ck"><input type="checkbox" class="chk"> <span>Life jacket on</span></label><label class="ck"><input type="checkbox" class="chk"> <span>Leash on my ankle</span></label><label class="ck"><input type="checkbox" class="chk"> <span>I told someone where I'm going and when I'll be back</span></label><label class="ck"><input type="checkbox" class="chk"> <span>I checked the forecast: no pampero, sudestada or storm expected</span></label></div>
+    <div class="res" id="res" aria-live="polite"></div>
+    <p class="small" style="margin-top:10px">Wind and water level: model forecast via <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, updated hourly. It does not replace looking at the water or your instructor's judgement. Beach orientation is approximate. Official Río de la Plata water level forecast: <a href="https://www.fing.edu.uy/imfia/pronostico-marea/" target="_blank" rel="noopener">PronUy (School of Engineering)</a>. Warnings from <a href="https://www.inumet.gub.uy/" target="_blank" rel="noopener">Inumet</a>.</p>
+  </section>
+
+  <section class="card" id="vientos"><h2>4. Local winds to know</h2><ul><li><b>North wind in Montevideo:</b> the beaches face south, so north, north-west and north-east winds are offshore. It looks calm near the shore; further out there is more wind.</li><li><b>Pampero:</b> a cold, strong south-westerly that arrives suddenly behind a front. If it is forecast, don't go.</li><li><b>Sudestada:</b> a persistent south-easterly that raises the river level and builds waves. Not a day to start.</li><li><b>Afternoon breeze:</b> in summer the wind usually builds after midday. Mornings are calmer.</li></ul></section>
+
+  <section class="card" id="repaso"><h2>5. Review cards</h2>
+    <p class="cnt" id="cn"></p><p class="q" id="cq"></p>
+    <div class="row"><button type="button" class="btn" id="cver">Show answer</button><button type="button" class="btn" id="csig">Next card</button></div>
+    <p class="ans" id="ca" hidden></p>
+  </section>
+
+  <section class="card"><h2>Where to learn?</h2><p>Schools, rentals and summer camps with SUP in <a href="docencia-de-vela.html#escuelas">Learn</a> and in the Navegauy <a href="docencia-de-vela.html#agenda">calendar</a>.</p></section>
+
+  <footer>Navegauy · Every fact with its source · A project by Ignacio Porrini</footer>
+</div>
+<script>
+const T={"kn": "knots", "rafagas": "Gusts", "desde": "Wind from", "tipo": {"tierra": "offshore", "agua": "onshore", "lado": "cross-shore"}, "prox": "Next hours (max)", "nivel_sube": "The water level is rising", "nivel_baja": "The water level is falling", "nivel_nota": "model level, not tide gauge", "r_noche": "Don't go: it is night or getting dark. In low light nobody sees you and getting back is harder.", "r_tierra": "Don't go: offshore wind pushes you away from the beach, and paddling back against it is exhausting.", "r_fuerte": "Don't go: above 15 knots, or gusts above 20, the board is hard to control even with experience.", "r_empeora": "With caution: the wind picks up in the next hours. Keep it short and stay close to shore.", "r_falta": "Before you go, you still need: ", "r_prec": "With caution: stay close to shore and start paddling upwind, so the way back is downwind.", "r_ok": "Good conditions to start. Paddle upwind first and come back downwind.", "faltas": ["your life jacket", "your leash", "to tell someone", "to check the forecast"], "cards": [["You're at Ramírez beach with a 12-knot north wind. Do you go?", "Not if you are a beginner. At Ramírez the north wind is offshore: it looks calm near the shore, but the further out you go the more wind there is, and coming back means paddling straight into it."], ["What is the leash for?", "To keep the board from drifting away if you fall. The board floats and is your best life-saver: with the leash it is always within reach."], ["Which way should you paddle first?", "Upwind. That way, when you are tired, the way back is downwind."], ["You fell and the board is next to you. How do you get back on?", "From the side, at the middle handle: hold the handle, climb on belly first, get to your knees and only then stand up."], ["How long should the paddle be?", "With your arm stretched overhead, the paddle grip should reach your wrist."]], "falla": "Could not load the forecast. Pick the wind manually.", "cargando": "Getting the current wind…", "agua_fria": "Water at {t} °C: wear a wetsuit.", "agua_ok": "Water at {t} °C.", "ahora": "Forecast for {h}", "manual": "Pick the wind manually", "usando_manual": "Using the wind you picked manually.", "volver_auto": "Back to the forecast"};
+const PL=[["ramirez", "Ramírez Beach (Montevideo)", -34.9136, -56.1745, 190], ["pocitos", "Pocitos (Montevideo)", -34.9155, -56.15, 160], ["buceo", "Buceo (Montevideo)", -34.9085, -56.1335, 150], ["malvin", "Malvín (Montevideo)", -34.893, -56.104, 165], ["honda", "Playa Honda (Montevideo)", -34.8955, -56.08, 160], ["carrasco", "Carrasco (Montevideo)", -34.886, -56.05, 170], ["mansa", "Playa Mansa (Punta del Este)", -34.93, -54.955, 255]];
+const PTS=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'].map(x=>false?x.replace(/W/g,'O'):x);
+const $=id=>document.getElementById(id);
+let modo='auto',auto=null,dirM='agua';const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function clasif(desde,mira){const tierra=(mira+180)%360;let d=Math.abs(desde-tierra)%360;if(d>180)d=360-d;return d<=60?'tierra':d>=120?'agua':'lado'}
+function evaluar(){
+  let tipo,v,raf=null,maxProx=null;
+  let noche=false;if(modo==='auto'&&auto){tipo=auto.tipo;v=auto.v;raf=auto.raf;maxProx=auto.max;noche=auto.noche}else{tipo=dirM;v=+$('vel').value}
+  $('modoMsg').hidden=modo==='auto';$('modoMsg').textContent=T.usando_manual;$('abrirManual').textContent=modo==='auto'?T.manual:T.volver_auto;$('abrirManual').hidden=!auto;
+  if(modo!=='auto'){const fl=$('flecha');fl.setAttribute('transform',`rotate(${({agua:0,lado:90,tierra:180})[tipo]} 50 50)`);fl.removeAttribute('hidden')}
+  const ch=[...document.querySelectorAll('.chk')].map(c=>c.checked);
+  const falta=T.faltas.filter((_,i)=>!ch[i]);
+  let r,c;
+  if(noche){r=T.r_noche;c='no'}
+  else if(tipo==='tierra'&&v>=5){r=T.r_tierra;c='no'}
+  else if(v>15||(raf!==null&&raf>20)){r=T.r_fuerte;c='no'}
+  else if(falta.length){r=T.r_falta+falta.join(', ')+'.';c='prec'}
+  else if(maxProx!==null&&maxProx>15){r=T.r_empeora;c='prec'}
+  else if(v>10||tipo==='tierra'||(raf!==null&&raf>15)){r=T.r_prec;c='prec'}
+  else{r=T.r_ok;c='ok'}
+  const e=$('res');e.className='res '+c;e.textContent=r;
+}
+async function cargar(){
+  const p=PL.find(x=>x[0]===$('playa').value);
+  $('estado').textContent=T.cargando;['vto','vtipo','vprox','vnivel','vagua'].forEach(i=>$(i).textContent='');$('flecha').setAttribute('hidden','');auto=null;LS.set('sup-playa',p[0]);
+  try{
+    const u=`https://api.open-meteo.com/v1/forecast?latitude=${p[2]}&longitude=${p[3]}&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day&hourly=wind_speed_10m,wind_gusts_10m&wind_speed_unit=kn&timezone=America%2FMontevideo&forecast_days=2`;
+    const w=await (await fetch(u)).json();
+    const c=w.current;const v=Math.round(c.wind_speed_10m),raf=Math.round(c.wind_gusts_10m),dd=c.wind_direction_10m;
+    const i=w.hourly.time.findIndex(t=>t.slice(0,13)===c.time.slice(0,13));
+    const sig=w.hourly.wind_speed_10m.slice(i+1,i+5).filter(x=>x!=null);
+    const max=sig.length?Math.round(Math.max(...sig)):null;
+    const tipo=clasif(dd,p[4]);
+    auto={v,raf,tipo,max,noche:c.is_day===0,rot:(dd-p[4]+360)%360};
+    const fl=$('flecha');fl.setAttribute('transform',`rotate(${(dd-p[4]+360)%360} 50 50)`);fl.removeAttribute('hidden');
+    $('estado').textContent=T.ahora.replace('{h}',c.time.slice(11,16));
+    $('vto').textContent=`${v} ${T.kn}`;
+    $('vtipo').innerHTML=`<b>${T.desde} ${PTS[Math.round(dd/22.5)%16]}</b> · ${T.tipo[tipo]}<br>${T.rafagas} ${raf} ${T.kn}`;
+    if(max!==null)$('vprox').textContent=`${T.prox}: ${max} ${T.kn}`;
+    try{const m=await (await fetch(`https://marine-api.open-meteo.com/v1/marine?latitude=${p[2]}&longitude=${p[3]}&current=sea_surface_temperature&hourly=sea_level_height_msl&timezone=America%2FMontevideo&past_days=1&forecast_days=1`)).json();
+      const sl=m.hourly.sea_level_height_msl,j=m.hourly.time.findIndex(t=>t.slice(0,13)===c.time.slice(0,13));
+      const st=m.current&&m.current.sea_surface_temperature;if(st!=null){const tt=Math.round(st);$('vagua').textContent=(tt<18?T.agua_fria:T.agua_ok).replace('{t}',tt)}
+      if(j>2&&sl[j]!=null&&sl[j-3]!=null)$('vnivel').textContent=`${sl[j]-sl[j-3]>=0?T.nivel_sube:T.nivel_baja} (${T.nivel_nota})`}catch(e){}
+    modo=$('manual').hidden?'auto':'manual';
+  }catch(e){$('estado').textContent=T.falla;modo='manual';$('manual').hidden=false}
+  evaluar();
+}
+$('playa').addEventListener('change',cargar);
+$('abrirManual').addEventListener('click',()=>{const m=$('manual');m.hidden=!m.hidden;modo=m.hidden&&auto?'auto':'manual';if(modo==='auto'){$('flecha').setAttribute('transform',`rotate(${auto.rot} 50 50)`)}evaluar()});
+$('refrescar').addEventListener('click',cargar);
+{const g=LS.get('sup-playa');if(g&&PL.some(x=>x[0]===g))$('playa').value=g}
+document.querySelectorAll('#dirs button').forEach(b=>b.addEventListener('click',()=>{dirM=b.dataset.d;document.querySelectorAll('#dirs button').forEach(x=>x.setAttribute('aria-pressed',x===b));modo='manual';evaluar()}));
+$('vel').addEventListener('input',()=>{$('velOut').textContent=$('vel').value;modo='manual';evaluar()});
+document.querySelectorAll('.chk').forEach(c=>c.addEventListener('change',evaluar));
+let ci=0;function carta(){$('cn').textContent=(ci+1)+' / '+T.cards.length;$('cq').textContent=T.cards[ci][0];$('ca').textContent=T.cards[ci][1];$('ca').hidden=true}
+$('cver').addEventListener('click',()=>{$('ca').hidden=false});
+$('csig').addEventListener('click',()=>{ci=(ci+1)%T.cards.length;carta()});
+carta();cargar();
+</script>
+</body>
+</html>
