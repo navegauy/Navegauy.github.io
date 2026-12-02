@@ -219,6 +219,11 @@ def pagina(k):
 <meta property="og:description" content="{t['desc']}">
 <meta property="og:url" content="{t['url']}">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://navegauy.github.io/og-navegauy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Navegauy">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{'../' if en else ''}favicon.ico">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>{CSS}</style>
