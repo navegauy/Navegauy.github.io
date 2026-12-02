@@ -82,6 +82,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
     </div>
     <div style="margin-top:8px"><label class="ck"><input type="checkbox" class="chk"> <span>Chaleco puesto</span></label><label class="ck"><input type="checkbox" class="chk"> <span>Leash atado al tobillo</span></label><label class="ck"><input type="checkbox" class="chk"> <span>Avisé a alguien dónde voy y a qué hora vuelvo</span></label><label class="ck"><input type="checkbox" class="chk"> <span>Miré el pronóstico: no se anuncia pampero, sudestada ni tormenta</span></label></div>
     <div class="res" id="res" aria-live="polite"></div>
+    <div class="row" style="margin-top:10px"><a class="btn" id="share" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Compartir por WhatsApp</a></div>
     <p class="small" style="margin-top:10px">Viento y nivel del agua: pronóstico de modelo vía <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, actualizado cada hora. No reemplaza mirar el agua ni el criterio de su profe. Orientación de las playas aproximada. Pronóstico oficial del nivel del Río de la Plata: <a href="https://www.fing.edu.uy/imfia/pronostico-marea/" target="_blank" rel="noopener">PronUy (Facultad de Ingeniería)</a>. Avisos de <a href="https://www.inumet.gub.uy/" target="_blank" rel="noopener">Inumet</a>.</p>
   </section>
 
@@ -98,7 +99,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
   <footer>Navegauy · Cada dato con su fuente · Un proyecto de Ignacio Porrini</footer>
 </div>
 <script>
-const T={"kn": "nudos", "rafagas": "Ráfagas de", "desde": "Viento del", "tipo": {"tierra": "de tierra", "agua": "del agua hacia la playa", "lado": "paralelo a la costa"}, "prox": "Próximas horas (máximo)", "nivel_sube": "El nivel del agua está subiendo", "nivel_baja": "El nivel del agua está bajando", "nivel_nota": "nivel de modelo, no del mareógrafo", "r_noche": "No salir: es de noche o está oscureciendo. Con poca luz no lo ven y cuesta volver.", "r_tierra": "No salir: el viento de tierra lo lleva hacia adentro, y volver remando contra él cansa muchísimo.", "r_fuerte": "No salir: con más de 15 nudos, o ráfagas de más de 20, la tabla es difícil de manejar aunque tenga experiencia.", "r_empeora": "Con precaución: en las próximas horas el viento sube. Salga por poco tiempo y cerca de la orilla.", "r_falta": "Antes de salir le falta: ", "r_prec": "Con precaución: quédese cerca de la orilla y arranque remando contra el viento, así la vuelta es a favor.", "r_ok": "Buenas condiciones para empezar. Reme primero contra el viento y vuelva a favor.", "faltas": ["el chaleco", "el leash", "avisar a alguien", "mirar el pronóstico"], "cards": [["Está en playa Ramírez y sopla norte de 12 nudos. ¿Sale a remar?", "No, si está empezando. En Ramírez el norte sopla de tierra: cerca de la orilla parece calmo, pero cuanto más se aleja más viento hay, y volver es remar de frente al viento."], ["¿Para qué sirve el leash?", "Para que la tabla no se aleje si se cae. La tabla flota y es su mejor salvavidas: con el leash la tiene siempre al alcance."], ["¿Hacia dónde conviene remar primero?", "Contra el viento. Así, cuando esté cansado, la vuelta es a favor."], ["Se cayó y la tabla quedó a su lado. ¿Cómo vuelve a subir?", "Por el costado, a la altura del asa del medio: se toma del asa, sube de panza, se pone de rodillas y recién ahí se para."], ["¿Cuánto debe medir el remo?", "Con el brazo estirado hacia arriba, el puño del remo tiene que llegar a la muñeca."]], "falla": "No se pudo traer el pronóstico. Elija el viento a mano.", "cargando": "Buscando el viento de ahora…", "agua_fria": "Agua a {t} °C: use neoprene.", "agua_ok": "Agua a {t} °C.", "ahora": "Pronóstico para las {h}", "manual": "Elegir el viento a mano", "usando_manual": "Usando el viento que eligió a mano.", "volver_auto": "Volver al pronóstico"};
+const T={"kn": "nudos", "rafagas": "Ráfagas de", "desde": "Viento del", "tipo": {"tierra": "de tierra", "agua": "del agua hacia la playa", "lado": "paralelo a la costa"}, "prox": "Próximas horas (máximo)", "nivel_sube": "El nivel del agua está subiendo", "nivel_baja": "El nivel del agua está bajando", "nivel_nota": "nivel de modelo, no del mareógrafo", "r_noche": "No salir: es de noche o está oscureciendo. Con poca luz no lo ven y cuesta volver.", "r_tierra": "No salir: el viento de tierra lo lleva hacia adentro, y volver remando contra él cansa muchísimo.", "r_fuerte": "No salir: con más de 15 nudos, o ráfagas de más de 20, la tabla es difícil de manejar aunque tenga experiencia.", "r_empeora": "Con precaución: en las próximas horas el viento sube. Salga por poco tiempo y cerca de la orilla.", "r_falta": "Antes de salir le falta: ", "r_prec": "Con precaución: quédese cerca de la orilla y arranque remando contra el viento, así la vuelta es a favor.", "r_ok": "Buenas condiciones para empezar. Reme primero contra el viento y vuelva a favor.", "faltas": ["el chaleco", "el leash", "avisar a alguien", "mirar el pronóstico"], "cards": [["Está en playa Ramírez y sopla norte de 12 nudos. ¿Sale a remar?", "No, si está empezando. En Ramírez el norte sopla de tierra: cerca de la orilla parece calmo, pero cuanto más se aleja más viento hay, y volver es remar de frente al viento."], ["¿Para qué sirve el leash?", "Para que la tabla no se aleje si se cae. La tabla flota y es su mejor salvavidas: con el leash la tiene siempre al alcance."], ["¿Hacia dónde conviene remar primero?", "Contra el viento. Así, cuando esté cansado, la vuelta es a favor."], ["Se cayó y la tabla quedó a su lado. ¿Cómo vuelve a subir?", "Por el costado, a la altura del asa del medio: se toma del asa, sube de panza, se pone de rodillas y recién ahí se para."], ["¿Cuánto debe medir el remo?", "Con el brazo estirado hacia arriba, el puño del remo tiene que llegar a la muñeca."]], "falla": "No se pudo traer el pronóstico. Elija el viento a mano.", "cargando": "Buscando el viento de ahora…", "agua_fria": "Agua a {t} °C: use neoprene.", "agua_ok": "Agua a {t} °C.", "r_ocaso": "Con precaución: oscurece a las {h}. Salga solo si vuelve antes.", "ocaso_lbl": "Oscurece a las {h}", "compartir_txt": "Chequeo de SUP en {p}: {r}", "ahora": "Pronóstico para las {h}", "manual": "Elegir el viento a mano", "usando_manual": "Usando el viento que eligió a mano.", "volver_auto": "Volver al pronóstico"};
 const PL=[["ramirez", "Playa Ramírez (Montevideo)", -34.9136, -56.1745, 190], ["pocitos", "Pocitos (Montevideo)", -34.9155, -56.15, 160], ["buceo", "Buceo (Montevideo)", -34.9085, -56.1335, 150], ["malvin", "Malvín (Montevideo)", -34.893, -56.104, 165], ["honda", "Playa Honda (Montevideo)", -34.8955, -56.08, 160], ["carrasco", "Carrasco (Montevideo)", -34.886, -56.05, 170], ["mansa", "Playa Mansa (Punta del Este)", -34.93, -54.955, 255]];
 const PTS=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'].map(x=>true?x.replace(/W/g,'O'):x);
 const $=id=>document.getElementById(id);
@@ -106,7 +107,7 @@ let modo='auto',auto=null,dirM='agua';const LS={get(k){try{return localStorage.g
 function clasif(desde,mira){const tierra=(mira+180)%360;let d=Math.abs(desde-tierra)%360;if(d>180)d=360-d;return d<=60?'tierra':d>=120?'agua':'lado'}
 function evaluar(){
   let tipo,v,raf=null,maxProx=null;
-  let noche=false;if(modo==='auto'&&auto){tipo=auto.tipo;v=auto.v;raf=auto.raf;maxProx=auto.max;noche=auto.noche}else{tipo=dirM;v=+$('vel').value}
+  let noche=false,ocaso=null;if(modo==='auto'&&auto){tipo=auto.tipo;v=auto.v;raf=auto.raf;maxProx=auto.max;noche=auto.noche;ocaso=auto.ocaso}else{tipo=dirM;v=+$('vel').value}
   $('modoMsg').hidden=modo==='auto';$('modoMsg').textContent=T.usando_manual;$('abrirManual').textContent=modo==='auto'?T.manual:T.volver_auto;$('abrirManual').hidden=!auto;
   if(modo!=='auto'){const fl=$('flecha');fl.setAttribute('transform',`rotate(${({agua:0,lado:90,tierra:180})[tipo]} 50 50)`);fl.removeAttribute('hidden')}
   const ch=[...document.querySelectorAll('.chk')].map(c=>c.checked);
@@ -116,28 +117,31 @@ function evaluar(){
   else if(tipo==='tierra'&&v>=5){r=T.r_tierra;c='no'}
   else if(v>15||(raf!==null&&raf>20)){r=T.r_fuerte;c='no'}
   else if(falta.length){r=T.r_falta+falta.join(', ')+'.';c='prec'}
+  else if(ocaso&&ocaso.min<60){r=T.r_ocaso.replace('{h}',ocaso.h);c='prec'}
   else if(maxProx!==null&&maxProx>15){r=T.r_empeora;c='prec'}
   else if(v>10||tipo==='tierra'||(raf!==null&&raf>15)){r=T.r_prec;c='prec'}
   else{r=T.r_ok;c='ok'}
   const e=$('res');e.className='res '+c;e.textContent=r;
+  const pn=$('playa').selectedOptions[0].textContent+(modo==='auto'&&auto?' ('+$('vto').textContent+', '+$('vtipo').querySelector('b').textContent.split(' ').pop()+')':'');$('share').href='https://wa.me/?text='+encodeURIComponent(T.compartir_txt.replace('{p}',pn).replace('{r}',r)+' '+location.href.split('#')[0]);
 }
 async function cargar(){
   const p=PL.find(x=>x[0]===$('playa').value);
   $('estado').textContent=T.cargando;['vto','vtipo','vprox','vnivel','vagua'].forEach(i=>$(i).textContent='');$('flecha').setAttribute('hidden','');auto=null;LS.set('sup-playa',p[0]);
   try{
-    const u=`https://api.open-meteo.com/v1/forecast?latitude=${p[2]}&longitude=${p[3]}&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day&hourly=wind_speed_10m,wind_gusts_10m&wind_speed_unit=kn&timezone=America%2FMontevideo&forecast_days=2`;
+    const u=`https://api.open-meteo.com/v1/forecast?latitude=${p[2]}&longitude=${p[3]}&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day&hourly=wind_speed_10m,wind_gusts_10m&daily=sunset&wind_speed_unit=kn&timezone=America%2FMontevideo&forecast_days=2`;
     const w=await (await fetch(u)).json();
     const c=w.current;const v=Math.round(c.wind_speed_10m),raf=Math.round(c.wind_gusts_10m),dd=c.wind_direction_10m;
     const i=w.hourly.time.findIndex(t=>t.slice(0,13)===c.time.slice(0,13));
     const sig=w.hourly.wind_speed_10m.slice(i+1,i+5).filter(x=>x!=null);
     const max=sig.length?Math.round(Math.max(...sig)):null;
     const tipo=clasif(dd,p[4]);
-    auto={v,raf,tipo,max,noche:c.is_day===0,rot:(dd-p[4]+360)%360};
+    let ocaso=null;try{const ss=w.daily.sunset.find(x=>x.slice(0,10)===c.time.slice(0,10));if(ss){const mn=(Date.parse(ss)-Date.parse(c.time))/60000;ocaso={h:ss.slice(11,16),min:mn}}}catch(e){}
+    auto={v,raf,tipo,max,noche:c.is_day===0||(ocaso&&ocaso.min<0),rot:(dd-p[4]+360)%360,ocaso};
     const fl=$('flecha');fl.setAttribute('transform',`rotate(${(dd-p[4]+360)%360} 50 50)`);fl.removeAttribute('hidden');
     $('estado').textContent=T.ahora.replace('{h}',c.time.slice(11,16));
     $('vto').textContent=`${v} ${T.kn}`;
     $('vtipo').innerHTML=`<b>${T.desde} ${PTS[Math.round(dd/22.5)%16]}</b> · ${T.tipo[tipo]}<br>${T.rafagas} ${raf} ${T.kn}`;
-    if(max!==null)$('vprox').textContent=`${T.prox}: ${max} ${T.kn}`;
+    if(max!==null)$('vprox').textContent=`${T.prox}: ${max} ${T.kn}`+(ocaso&&ocaso.min>0?' · '+T.ocaso_lbl.replace('{h}',ocaso.h):'');
     try{const m=await (await fetch(`https://marine-api.open-meteo.com/v1/marine?latitude=${p[2]}&longitude=${p[3]}&current=sea_surface_temperature&hourly=sea_level_height_msl&timezone=America%2FMontevideo&past_days=1&forecast_days=1`)).json();
       const sl=m.hourly.sea_level_height_msl,j=m.hourly.time.findIndex(t=>t.slice(0,13)===c.time.slice(0,13));
       const st=m.current&&m.current.sea_surface_temperature;if(st!=null){const tt=Math.round(st);$('vagua').textContent=(tt<18?T.agua_fria:T.agua_ok).replace('{t}',tt)}
