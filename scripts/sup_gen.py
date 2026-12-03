@@ -227,6 +227,7 @@ def pagina(k):
 <link rel="icon" href="{'../' if en else ''}favicon.ico">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>{CSS}</style>
+<link rel="stylesheet" href="{'../' if en else ''}assets/indice.css">
 </head>
 <body>
 <div class="wrap">
@@ -266,7 +267,7 @@ def pagina(k):
     <p class="ans" id="ca" hidden></p>
   </section>
 
-  <section class="card"><h2>{t['ap_h']}</h2><p>{t['ap_p']}</p></section>
+  <section class="card" id="donde-aprender"><h2>{t['ap_h']}</h2><p>{t['ap_p']}</p></section>
 
   <footer>{t['foot']}</footer>
 </div>
@@ -334,6 +335,7 @@ $('cver').addEventListener('click',()=>{{$('ca').hidden=false}});
 $('csig').addEventListener('click',()=>{{ci=(ci+1)%T.cards.length;carta()}});
 carta();cargar();
 </script>
+<script src="{'../' if en else ''}assets/indice.js" defer></script>
 </body>
 </html>
 """

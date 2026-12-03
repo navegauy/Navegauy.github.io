@@ -60,6 +60,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
 .liveg svg{width:96px;height:96px}
 .cnt{font:500 12px var(--mono);color:var(--muted);margin:0 0 6px}
 </style>
+<link rel="stylesheet" href="assets/indice.css">
 </head>
 <body>
 <div class="wrap">
@@ -99,7 +100,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
     <p class="ans" id="ca" hidden></p>
   </section>
 
-  <section class="card"><h2>¿Dónde aprender?</h2><p>Escuelas, alquileres y colonias con SUP en <a href="docencia-de-vela.html#escuelas">Aprender</a> y en la <a href="docencia-de-vela.html#agenda">agenda</a> de Navegauy.</p></section>
+  <section class="card" id="donde-aprender"><h2>¿Dónde aprender?</h2><p>Escuelas, alquileres y colonias con SUP en <a href="docencia-de-vela.html#escuelas">Aprender</a> y en la <a href="docencia-de-vela.html#agenda">agenda</a> de Navegauy.</p></section>
 
   <footer>Navegauy · Cada dato con su fuente · Un proyecto de Ignacio Porrini</footer>
 </div>
@@ -167,5 +168,6 @@ $('cver').addEventListener('click',()=>{$('ca').hidden=false});
 $('csig').addEventListener('click',()=>{ci=(ci+1)%T.cards.length;carta()});
 carta();cargar();
 </script>
+<script src="assets/indice.js" defer></script>
 </body>
 </html>
