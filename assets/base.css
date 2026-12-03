@@ -1,0 +1,35 @@
+/* Navegauy · estilos comunes a todas las páginas. Ver DISENO.md */
+:root{
+  --bg:#EEF3F2; --grid:#DDE6E4; --surface:#FFFFFF; --ink:#10262B; --muted:#4D6469; --line:#C7D5D3;
+  --sea:#0E4F73; --sea-ink:#FFFFFF; --buoy:#1F7A4D; --buoy-bg:#E2F2E8; --flag:#B45309;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0A1619; --grid:#122326; --surface:#112428; --ink:#E2EEEF; --muted:#95ADB1; --line:#24414A;
+  --sea:#62B6E0; --sea-ink:#03202E; --buoy:#5CC98E; --buoy-bg:#123020; --flag:#F5B14A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A1619; --grid:#122326; --surface:#112428; --ink:#E2EEEF; --muted:#95ADB1; --line:#24414A;
+  --sea:#62B6E0; --sea-ink:#03202E; --buoy:#5CC98E; --buoy-bg:#123020; --flag:#F5B14A; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+
+/* Barra superior común: logo, nombre y cambio de idioma */
+.topbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.marca{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:700 1.5rem/1 var(--display);color:var(--sea);min-height:44px}
+.marca svg{width:32px;height:32px;flex:none}
+.marca b{font-weight:700;color:var(--buoy)}
+.topbar .lang{margin-left:auto;font:600 14px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;padding:8px 14px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+
+/* Compartir: botón por sección o ficha y menú con WhatsApp y enlace */
+.h-compartir{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.compartir{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--sea);font:600 13px var(--body);letter-spacing:0;text-transform:none;cursor:pointer}
+.compartir:hover{border-color:var(--sea)}
+.card>.h-compartir h3{min-width:0}
+.menu-compartir{position:absolute;z-index:30;min-width:210px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.22);padding:6px;display:flex;flex-direction:column}
+.menu-compartir a,.menu-compartir button{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:600 15px var(--body);text-decoration:none;text-align:left;cursor:pointer}
+.menu-compartir a:hover,.menu-compartir button:hover{background:var(--buoy-bg)}
+.aviso-compartir{position:fixed;left:50%;bottom:max(76px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:31;background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 16px;font:600 14px var(--body)}
+.card.resaltado,.card:target{outline:3px solid var(--buoy);outline-offset:2px}

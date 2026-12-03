@@ -32,7 +32,7 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 | `--flag` | #B45309 | #F5B14A | Avisos y foco del teclado |
 
 - El modo oscuro sigue al sistema (`prefers-color-scheme`) y respeta `data-theme` si está puesto.
-- Las variables se copian igual en cada página: el sitio no tiene una hoja de estilos común, salvo `assets/indice.css`.
+- Las variables, el foco del teclado, la barra superior y el componente para compartir están en `assets/base.css`, que cargan todas las páginas antes de su propio `<style>`. La página SUP conserva sus variables extra (avisos en rojo y naranja) en su generador.
 
 ## 4. Tipografía
 
@@ -46,7 +46,9 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 - Una columna de lectura de 720 px como máximo, centrada (`.wrap`).
 - Cuerpo con margen de 16 px a los lados y respeto de las zonas seguras del celular (`env(safe-area-inset-*)`).
 - Cada sección es un `<section id>` con su `<h2>`; los `id` son en español y no se traducen, para que los enlaces sirvan en los dos idiomas.
-- Las páginas largas abren con accesos rápidos (`nav.quick`): etiqueta corta más una línea de descripción.
+- Las páginas largas abren con accesos rápidos (`nav.quick`): etiqueta corta más una línea de descripción. Un acceso que lleva a otro sitio se marca con «↗» y la descripción dice adónde va.
+- **Barra superior común (`.topbar`):** logo de 32 px, «Navega**uy**» (con «uy» en `--buoy`) que lleva a la portada, y el botón del otro idioma a la derecha. La usan todas las páginas menos la portada, que tiene su propio encabezado grande.
+- En pantallas de 1000 px o más, las fichas de escuelas, referentes y tiendas van en dos columnas.
 
 ## 6. Componentes
 
@@ -58,6 +60,8 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 - **Filtros (`.chip`):** botones redondeados con `aria-pressed`; el activo lleva fondo `--buoy-bg`.
 - **Botones:** mínimo 44 px de alto; principal relleno `--sea`, secundario con borde `--sea`.
 - **Foco visible:** contorno de 3 px `--flag` en enlaces, botones y campos.
+- **Compartir (`assets/compartir.js`):** botón «↗ Compartir» junto al título de cada sección (se agrega solo) y en cada ficha de escuela y de la agenda (va en la plantilla: `<button class="compartir" data-c="#id" data-t="título">`). Abre un menú con «WhatsApp», «Copiar enlace» y, si el teléfono lo permite, «Más opciones…» (menú nativo de compartir). El mensaje lleva el título, «· Navegauy» y el enlace directo.
+- **Enlaces directos a fichas:** escuelas `#esc-<nombre>`, fechas de la agenda `#ev-<fecha>-<título en español>`; el `id` es el mismo en los dos idiomas. Al abrir uno de esos enlaces, la página va a la ficha y la resalta 3 segundos con el borde `--buoy`.
 
 ## 7. Índice de página (`assets/indice.css` y `assets/indice.js`)
 
@@ -83,8 +87,12 @@ Revisión hecha en escritorio (1366 × 768), tableta (1024 × 768), celular apai
 - Docencia de Vela mide unos 16.000 px en escritorio y 22.000 px en el celular, y el único índice estaba arriba. Se agregó el índice de página (sección 7) en Docencia de Vela y SUP, en los dos idiomas.
 - La última sección de SUP («¿Dónde aprender?») no tenía `id`; ahora es `#donde-aprender`.
 
-**Pendiente, para decidir:**
-1. En pantallas anchas, las escuelas (unas 25 fichas) podrían ir en dos columnas para acortar la página.
-2. «Para clubes» de los accesos rápidos lleva a otro sitio (ignacioporrini.github.io) sin avisarlo; conviene marcarlo como enlace externo.
-3. El encabezado no es igual en todas las páginas: la portada tiene logo y botón de idioma; Docencia, una línea de texto; SUP, «← Navegauy» y botón de idioma. Conviene un encabezado común con el logo.
-4. Los estilos están copiados en cada página. Si el sitio crece, pasar las variables y los componentes a una hoja común (`assets/base.css`).
+- Escuelas, referentes y tiendas en dos columnas en pantallas anchas.
+- «Para clubes» marcado como enlace a otro sitio.
+- Barra superior común con el logo en Docencia de Vela y SUP.
+- Hoja común `assets/base.css` con las variables y los componentes compartidos.
+- Botón para compartir por WhatsApp o enlace en cada sección, escuela y fecha de la agenda, con enlaces directos a cada ficha.
+
+**Ideas para más adelante:**
+- Dar `id` y botón de compartir a las fichas fijas (aniversarios, formación y tiendas).
+- Pasar a `assets/base.css` el resto de los estilos repetidos (títulos, fichas, etiquetas) cuando se sume otra página.

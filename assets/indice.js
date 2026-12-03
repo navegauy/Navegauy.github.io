@@ -14,7 +14,7 @@
   });
   var item=function(s){
     var h=s.querySelector('h2');
-    return {id:s.id,txt:cortas[s.id]||(h?h.textContent.trim():s.id)};
+    return {id:s.id,txt:cortas[s.id]||(h?(h.dataset.titulo||h.textContent).trim():s.id)};
   };
   var items=secs.map(item);
 

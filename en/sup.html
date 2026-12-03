@@ -19,6 +19,7 @@
 <meta property="og:site_name" content="Navegauy">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
 :root{--bg:#EEF3F2;--grid:#DDE6E4;--surface:#FFFFFF;--ink:#10262B;--muted:#4D6469;--line:#C7D5D3;--sea:#0E4F73;--sea-ink:#FFFFFF;--buoy:#1F7A4D;--buoy-bg:#E2F2E8;--flag:#B45309;--flag-bg:#FDF0E1;--red:#B42318;--red-bg:#FCE8E6;
@@ -64,7 +65,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a href="./">← Navegauy</a><a class="lang" href="../sup.html" hreflang="es" lang="es">Español</a></div>
+  <div class="topbar"><a class="marca" href="./"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><a class="lang" href="../sup.html" hreflang="es" lang="es">Español</a></div>
   <header><h1>SUP on the Río de la Plata</h1><p class="lede">Stand up paddle (locally also called paddle). A guide to start safely on Uruguay's beaches.</p></header>
 
   <section class="card" id="equipo"><h2>1. Gear</h2><div class="pills"><span class="pill">Board (hard or inflatable)</span><span class="pill">Adjustable paddle</span><span class="pill">Leash</span><span class="pill">Life jacket</span><span class="pill">Wetsuit in winter</span></div><ul><li><b>Paddle length:</b> with your arm stretched overhead, the paddle grip should reach your wrist.</li><li><b>Leash</b> always on your ankle: if you fall, the wind can't take your board away.</li><li><b>Life jacket</b> or a brightly coloured wetsuit: you are visible from far away and you float if you get tired.</li><li>Knowing how to swim is the basis. If you are starting out, wear a life jacket and go with someone.</li></ul><p class="small" style="margin-top:10px">Sources: Argentine Coast Guard (Prefectura Naval Argentina) SUP recommendations (life jacket, leash and bright colours), <a href="https://www.daleconcepcion.com.ar/recomendaciones-para-navegantes-de-la-disciplina-stand-up-paddle/" target="_blank" rel="noopener">Verano Seguro programme</a>; paddle length, <a href="https://www.iberdrola.com/compromiso-social/deporte-femenino/otros-deportes/paddle-surf" target="_blank" rel="noopener">Iberdrola guide</a>. In Uruguay, check with the Prefectura and your school.</p></section>
@@ -169,5 +170,6 @@ $('csig').addEventListener('click',()=>{ci=(ci+1)%T.cards.length;carta()});
 carta();cargar();
 </script>
 <script src="../assets/indice.js" defer></script>
+<script src="../assets/compartir.js" defer></script>
 </body>
 </html>
