@@ -21,19 +21,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://navegauy.github.io/#web", "name": "Navegauy", "alternateName": ["Navega Uy", "NavegaUy", "Navega UY"], "url": "https://navegauy.github.io/", "inLanguage": ["es", "en"], "description": "Toda la vela de Uruguay en un solo lugar: escuelas, agenda de regatas, campeonatos, clubes y servicios náuticos.", "publisher": {"@id": "https://navegauy.github.io/#org"}}, {"@type": "Organization", "@id": "https://navegauy.github.io/#org", "name": "Navegauy", "url": "https://navegauy.github.io/", "logo": "https://navegauy.github.io/og-navegauy.png", "founder": {"@type": "Person", "name": "Ignacio Porrini", "url": "https://ignacioporrini.github.io/"}, "areaServed": "UY"}]}</script>
 <link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
-:root{
-  --bg:#EEF3F2; --grid:#DDE6E4; --surface:#FFFFFF; --ink:#10262B; --muted:#4D6469; --line:#C7D5D3;
-  --sea:#0E4F73; --sea-ink:#FFFFFF; --buoy:#1F7A4D; --buoy-bg:#E2F2E8; --flag:#B45309;
-  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
-  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0A1619; --grid:#122326; --surface:#112428; --ink:#E2EEEF; --muted:#95ADB1; --line:#24414A;
-  --sea:#62B6E0; --sea-ink:#03202E; --buoy:#5CC98E; --buoy-bg:#123020; --flag:#F5B14A; color-scheme:dark}}
-*{box-sizing:border-box}
+/* Variables y componentes comunes en assets/base.css */
 body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.5 var(--body);padding:20px 16px 48px}
 .wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
 .preview{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--flag);border:1px dashed var(--flag);border-radius:8px;padding:6px 10px;text-align:center}

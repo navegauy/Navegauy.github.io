@@ -225,12 +225,14 @@ def pagina(k):
 <meta property="og:site_name" content="Navegauy">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{'../' if en else ''}favicon.ico">
+<link rel="stylesheet" href="{'../' if en else ''}assets/base.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>{CSS}</style>
+<link rel="stylesheet" href="{'../' if en else ''}assets/indice.css">
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a href="{t['home']}">{t['back']}</a><a class="lang" href="{t['other']}" hreflang="{t['otherlang']}" lang="{t['otherlang']}">{t['othername']}</a></div>
+  <div class="topbar"><a class="marca" href="{t['home']}"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><a class="lang" href="{t['other']}" hreflang="{t['otherlang']}" lang="{t['otherlang']}">{t['othername']}</a></div>
   <header><h1>{t['h1']}</h1><p class="lede">{t['lede']}</p></header>
 
   <section class="card" id="equipo"><h2>{t['eq_h']}</h2><div class="pills">{pills}</div><ul>{li(t['eq'])}</ul><p class="small" style="margin-top:10px">{t['eq_src']}</p></section>
@@ -266,7 +268,7 @@ def pagina(k):
     <p class="ans" id="ca" hidden></p>
   </section>
 
-  <section class="card"><h2>{t['ap_h']}</h2><p>{t['ap_p']}</p></section>
+  <section class="card" id="donde-aprender"><h2>{t['ap_h']}</h2><p>{t['ap_p']}</p></section>
 
   <footer>{t['foot']}</footer>
 </div>
@@ -334,6 +336,8 @@ $('cver').addEventListener('click',()=>{{$('ca').hidden=false}});
 $('csig').addEventListener('click',()=>{{ci=(ci+1)%T.cards.length;carta()}});
 carta();cargar();
 </script>
+<script src="{'../' if en else ''}assets/indice.js" defer></script>
+<script src="{'../' if en else ''}assets/compartir.js" defer></script>
 </body>
 </html>
 """

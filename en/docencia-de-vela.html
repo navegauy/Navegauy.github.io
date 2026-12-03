@@ -23,23 +23,10 @@
 <meta name="description" content="Sailing schools, training, championships and sailing organizations in Uruguay, always linked to the original source.">
 <meta property="og:title" content="Sailing in Uruguay · Navegauy">
 <meta property="og:description" content="Sailing schools, training, championships and sailing organizations in Uruguay, always linked to the original source.">
+<link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
-:root{
-  --bg:#EEF3F2; --grid:#DDE6E4; --surface:#FFFFFF; --ink:#10262B; --muted:#4D6469; --line:#C7D5D3;
-  --sea:#0E4F73; --sea-ink:#FFFFFF; --buoy:#1F7A4D; --buoy-bg:#E2F2E8; --flag:#B45309;
-  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
-  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0A1619; --grid:#122326; --surface:#112428; --ink:#E2EEEF; --muted:#95ADB1; --line:#24414A;
-  --sea:#62B6E0; --sea-ink:#03202E; --buoy:#5CC98E; --buoy-bg:#123020; --flag:#F5B14A; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0A1619; --grid:#122326; --surface:#112428; --ink:#E2EEEF; --muted:#95ADB1; --line:#24414A;
-  --sea:#62B6E0; --sea-ink:#03202E; --buoy:#5CC98E; --buoy-bg:#123020; --flag:#F5B14A; color-scheme:dark}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
+/* Variables y componentes comunes en assets/base.css */
 body{background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.5 var(--body);
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
 .wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
@@ -73,15 +60,16 @@ td.n{font-variant-numeric:tabular-nums;text-align:right}
 .tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:4px 10px}
 .note{font-size:14px;color:var(--muted)}
 input{font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
 footer{font-size:13px;color:var(--muted);text-align:center}
+@media (min-width:1000px){#lista,#refs,#tiendas .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-
+<link rel="stylesheet" href="../assets/indice.css">
 </head>
 <body>
 <div class="wrap">
   <header style="display:flex;flex-direction:column;gap:8px">
-    <p class="eyebrow"><a href="./" style="color:inherit">Navegauy</a> · Sailing instructor network · <a href="../docencia-de-vela.html" hreflang="es" lang="es" style="color:inherit">Español</a></p>
+    <div class="topbar"><a class="marca" href="./"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><a class="lang" href="../docencia-de-vela.html" hreflang="es" lang="es">Español</a></div>
+    <p class="eyebrow">Sailing instructor network</p>
     <h1>Docencia de Vela Uruguay</h1>
     <p class="eyebrow">Sailing in Uruguay, in English</p>
     <p class="lede">Where to learn, where to teach, where to race and who to ask. Every fact links to its original source: when in doubt, the source has the final word. Most schools and clubs work in Spanish; schools with lessons in English say so on their card.</p>
@@ -95,7 +83,7 @@ footer{font-size:13px;color:var(--muted);text-align:center}
     <a href="#referentes">Organizations<small>classes and associations</small></a>
     <a href="#tiendas">Shops<small>boats, gear and sails</small></a>
     <a href="#agenda">Calendar<small>dates and subscription</small></a>
-    <a href="https://ignacioporrini.github.io/clubes.html">For clubs<small>free kit and services (in Spanish)</small></a>
+    <a href="https://ignacioporrini.github.io/clubes.html">For clubs ↗<small>free kit and services · on Ignacio Porrini's site, in Spanish</small></a>
   </nav>
 
   <section id="aniversarios">
@@ -253,9 +241,10 @@ $('#deptos').innerHTML=deps.map(d=>`<button class="chip" aria-pressed="${d===dep
 function link(c){const [k,v,u]=c;if(k==='tel')return `<a href="tel:${v.replace(/\s/g,'')}">☎ ${esc(v)}</a>`;if(k==='wa')return `<a href="https://wa.me/598${v.replace(/\D/g,'').replace(/^0/,'')}" target="_blank" rel="noopener">WhatsApp ${esc(v)}</a>`;if(k==='mail')return `<span>${esc(v)}</span>`;return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(v)}</a>`}
 function src(s){return s[1]?`Source: <a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`:`Source: ${esc(s[0])}`}
 const norm=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const slug=t=>norm(t).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 function render(){const q=norm($('#q').value.trim());
  const list=ESCUELAS.filter(e=>(dep==='All'||e.d===dep)&&(dis==='All'||e.k.includes(dis))&&(!q||norm(e.n+' '+e.d+' '+e.z+' '+e.t+' '+e.k.map(k=>DISC[k]).join(' ')).includes(q)));
- $('#lista').innerHTML=list.length?list.map(e=>`<div class="card"><div class="meta"><span>${esc(e.d)}</span>${e.z?`<span>${esc(e.z)}</span>`:''}<span>${e.k.map(k=>esc(DISC[k])).join(' · ')}</span></div><h3>${esc(e.n)}${e.en?' <span class="tag">English</span>':''}</h3><p>${esc(e.t)}</p>${e.c.length?`<div class="contacts">${e.c.map(link).join('')}</div>`:'<p class="note">Contact: ask at the club.</p>'}<p class="src">${src(e.s)} · checked 16 Nov 2026</p></div>`).join(''):'<p class="note">No schools match that filter yet.</p>';
+ $('#lista').innerHTML=list.length?list.map(e=>`<div class="card" id="esc-${slug(e.n)}"><div class="meta"><span>${esc(e.d)}</span>${e.z?`<span>${esc(e.z)}</span>`:''}<span>${e.k.map(k=>esc(DISC[k])).join(' · ')}</span></div><div class="h-compartir"><h3>${esc(e.n)}${e.en?' <span class="tag">English</span>':''}</h3><button type="button" class="compartir" data-c="#esc-${slug(e.n)}" data-t="${esc(e.n)}"></button></div><p>${esc(e.t)}</p>${e.c.length?`<div class="contacts">${e.c.map(link).join('')}</div>`:'<p class="note">Contact: ask at the club.</p>'}<p class="src">${src(e.s)} · checked 16 Nov 2026</p></div>`).join(''):'<p class="note">No schools match that filter yet.</p>';
  document.querySelectorAll('#deptos .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===dep));
  document.querySelectorAll('#disc .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===dis))}
 $('#deptos').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;dep=b.dataset.d;render()});
@@ -279,18 +268,20 @@ render();
  let EV=[],tipo='Todas';
  const hoy=(()=>{const n=new Date();return Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())})();
  function pintar(){const list=EV.filter(e=>tipo==='Todas'||e.tipo===tipo);
-  $('#eventos').innerHTML=list.length?list.map(e=>{const enCurso=f(e.inicio).t<=hoy;return `<div class="card"${e.tipo==='Aniversario'?' style="border:2px solid var(--buoy)"':''}><div class="meta"><span>${esc(fecha(e))}</span><span>${esc(T(e.tipo))}</span>${enCurso?'<span class="tag">ongoing</span>':''}</div><h3>${esc(X(e,'titulo'))}</h3><p>${esc(X(e,'detalle'))}</p><p class="note">📍 ${esc(X(e,'lugar'))} · Organizer: ${esc(e.organiza)}</p><div class="contacts"><a href="${esc(gcal(e))}" target="_blank" rel="noopener">+ Add to my calendar</a></div><p class="src">Source: <a href="${esc(e.fuente.url)}" target="_blank" rel="noopener">${esc(e.fuente.nombre)}</a></p></div>`}).join(''):'<p class="note">No activities of that type for now.</p>';
+  $('#eventos').innerHTML=list.length?list.map(e=>{const enCurso=f(e.inicio).t<=hoy;return `<div class="card" id="ev-${e.inicio}-${slug(e.titulo)}"${e.tipo==='Aniversario'?' style="border:2px solid var(--buoy)"':''}><div class="meta"><span>${esc(fecha(e))}</span><span>${esc(T(e.tipo))}</span>${enCurso?'<span class="tag">ongoing</span>':''}</div><div class="h-compartir"><h3>${esc(X(e,'titulo'))}</h3><button type="button" class="compartir" data-c="#ev-${e.inicio}-${slug(e.titulo)}" data-t="${esc(X(e,'titulo'))}"></button></div><p>${esc(X(e,'detalle'))}</p><p class="note">📍 ${esc(X(e,'lugar'))} · Organizer: ${esc(e.organiza)}</p><div class="contacts"><a href="${esc(gcal(e))}" target="_blank" rel="noopener">+ Add to my calendar</a></div><p class="src">Source: <a href="${esc(e.fuente.url)}" target="_blank" rel="noopener">${esc(e.fuente.nombre)}</a></p></div>`}).join(''):'<p class="note">No activities of that type for now.</p>';
   document.querySelectorAll('#tipos .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tipo))}
  fetch('../agenda/eventos.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   EV=d.eventos.filter(e=>f(e.fin||e.inicio).t>=hoy).sort((a,b)=>a.inicio.localeCompare(b.inicio));
   const tipos=['Todas',...new Set(EV.map(e=>e.tipo))];
   $('#tipos').innerHTML=tipos.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${t===tipo}">${esc(T(t))}</button>`).join('');
   $('#aconfirmar').innerHTML=(d.aConfirmar||[]).map(a=>`<div class="card"><div class="meta"><span>date to be confirmed</span></div><h3>${esc(X(a,'titulo'))}</h3><p>${esc(X(a,'nota'))}</p><p class="src">Source: <a href="${esc(a.fuente.url)}" target="_blank" rel="noopener">${esc(a.fuente.nombre)}</a></p></div>`).join('');
-  pintar()}).catch(()=>{$('#eventos').innerHTML='<p class="note">The calendar could not be loaded. Try reloading the page, or subscribe with the button above.</p>'});
+  pintar();if(window.navegauyIrA)navegauyIrA()}).catch(()=>{$('#eventos').innerHTML='<p class="note">The calendar could not be loaded. Try reloading the page, or subscribe with the button above.</p>'});
  $('#tipos').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tipo=b.dataset.t;pintar()});
  $('#copiar-ics').addEventListener('click',async e=>{const u='https://navegauy.github.io/agenda-nautica-en.ics';try{await navigator.clipboard.writeText(u);e.target.textContent='Copied!'}catch(_){prompt('Copy this link:',u)}});
 })();
 </script>
 
+<script src="../assets/indice.js" defer></script>
+<script src="../assets/compartir.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,28 @@
+/* Índice de página de Navegauy: lateral fijo en pantallas anchas o apaisadas, botón flotante en el celular vertical. Ver DISENO.md */
+.indice{display:none}
+section[id]{scroll-margin-top:16px}
+.indice h2{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.indice ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.indice a{display:block;padding:6px 10px;border-left:3px solid transparent;border-radius:0 6px 6px 0;color:var(--ink);text-decoration:none;font:600 15px/1.25 var(--body)}
+.indice a:hover{background:var(--surface)}
+.indice a[aria-current="location"]{border-left-color:var(--buoy);background:var(--buoy-bg);color:var(--ink)}
+.indice .arriba{margin-top:8px;font-weight:400;font-size:14px;color:var(--muted)}
+.indice a:focus-visible,.indice-btn:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.indice-btn{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--sea);background:var(--sea);color:var(--sea-ink);font:700 15px var(--body);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.indice-btn.visible{opacity:1;pointer-events:auto;transform:none}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){.indice-btn{transition:none}}
+
+/* Celular vertical: el índice se abre como panel sobre el botón */
+body.indice-abierto>.indice{display:block;position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + 56px);z-index:21;width:min(280px,calc(100vw - 32px));max-height:calc(100vh - 120px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 6px 24px rgba(0,0,0,.22)}
+
+/* Pantalla ancha o celular apaisado: índice lateral fijo */
+@media (min-width:1000px),(min-width:740px) and (orientation:landscape){
+  body.con-indice{display:grid;grid-template-columns:minmax(0,1fr) 160px minmax(0,720px) minmax(0,1fr);column-gap:16px;align-items:start}
+  body.con-indice>.indice,body.indice-abierto>.indice{grid-column:2;display:block;position:sticky;top:16px;bottom:auto;right:auto;width:auto;max-height:calc(100vh - 32px);overflow:auto;background:none;border:0;box-shadow:none;padding:4px 0;z-index:auto}
+  body.con-indice>.wrap{grid-column:3;margin:0;width:100%}
+  .indice-btn{display:none}
+}
+@media (min-width:1200px){
+  body.con-indice{grid-template-columns:minmax(0,1fr) 190px minmax(0,720px) minmax(0,1fr);column-gap:24px}
+}
