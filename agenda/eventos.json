@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-04",
   "eventos": [
     {
       "id": "estacada-86",
@@ -127,6 +127,25 @@
         "titulo": "Summer camp · Club Náutico Sudestada",
         "detalle": "For children and teenagers aged 5 to 17, morning and afternoon shifts: sailing, kayaking, SUP, beach games and water introduction. Days: 21, 22, 23, 28, 29 and 30 December, and 4 January to 26 February. Sibling discount, members and non-members. Register via the form on the club website; enquiries +598 99 155 868, +598 92 374 320 or cnsudestada@gmail.com.",
         "lugar": "Club Náutico Sudestada, Bahía Grande, La Paloma, Rocha"
+      }
+    },
+    {
+      "id": "match-race-series-pde-2027",
+      "titulo": "Match Race Series 2027 · Punta del Este",
+      "inicio": "2027-01-03",
+      "fin": "2027-01-06",
+      "lugar": "Parada 10 de la Mansa, Punta del Este",
+      "tipo": "Campeonato",
+      "organiza": "Match Race Series",
+      "detalle": "Regatas de match race (dos barcos, uno contra otro), en principio en Laser (a confirmar con la organización). Fase clasificatoria por puntos y fase eliminatoria desde cuartos de final. Inscripción de equipos por WhatsApp al 092 139 019.",
+      "fuente": {
+        "nombre": "Afiche de la organización",
+        "url": "https://navegauy.github.io/agenda/afiches/match-race-series-2027.jpg"
+      },
+      "en": {
+        "titulo": "Match Race Series 2027 · Punta del Este",
+        "detalle": "Match racing (two boats, one against the other), expected to be sailed in Lasers (to be confirmed with the organisers). Qualifying round on points, then knockout stage from the quarter-finals. Team entries via WhatsApp on +598 92 139 019.",
+        "lugar": "Parada 10, Playa Mansa, Punta del Este"
       }
     },
     {
