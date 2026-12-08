@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-08",
   "eventos": [
     {
       "id": "estacada-86",
@@ -102,6 +102,35 @@
       }
     },
     {
+      "id": "ycu-clausura-2026",
+      "titulo": "Campeonato Clausura · Yacht Club Uruguayo",
+      "inicio": "2026-12-12",
+      "fin": "2026-12-13",
+      "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo",
+      "tipo": "Campeonato",
+      "organiza": "Yacht Club Uruguayo",
+      "detalle": "Campeonato de cierre de temporada para las clases Handicap Festival y ORC. Inscripción con el formulario enlazado en Viramos.",
+      "fuente": {
+        "nombre": "Viramos",
+        "url": "https://viramos.com/campeonato-clausura-2026"
+      },
+      "en": {
+        "titulo": "Closing Championship · Yacht Club Uruguayo",
+        "detalle": "End-of-season championship for the Handicap Festival and ORC classes. Entries via the form linked on Viramos.",
+        "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo"
+      },
+      "fr": {
+        "titulo": "Championnat de clôture · Yacht Club Uruguayo",
+        "detalle": "Championnat de fin de saison pour les classes Handicap Festival et ORC. Inscription avec le formulaire indiqué sur Viramos.",
+        "lugar": "Yacht Club Uruguayo, port du Buceo, Montevideo"
+      },
+      "it": {
+        "titulo": "Campionato di chiusura · Yacht Club Uruguayo",
+        "detalle": "Campionato di fine stagione per le classi Handicap Festival e ORC. Iscrizione con il modulo indicato su Viramos.",
+        "lugar": "Yacht Club Uruguayo, porto del Buceo, Montevideo"
+      }
+    },
+    {
       "id": "estacada-festival-2026",
       "titulo": "Regata Festival 86.º Aniversario · Club Náutico y Pesca La Estacada",
       "inicio": "2026-12-13",
@@ -124,6 +153,34 @@
       "it": {
         "titulo": "Regata festa per l'86° anniversario · Club Náutico y Pesca La Estacada",
         "detalle": "Regata festa per gli 86 anni del club. Orario, percorso e iscrizione da confermare con il club (tel. +598 2711 9075)."
+      }
+    },
+    {
+      "id": "acal-campeonato-2026-12",
+      "titulo": "Campeonato ACAL 2026/27 · fecha de diciembre",
+      "inicio": "2026-12-20",
+      "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo",
+      "tipo": "Regata de club",
+      "organiza": "ACAL Náutico Club",
+      "detalle": "Fecha del campeonato de regatas de ACAL (un domingo por mes). Horarios e inscripción a confirmar con el club: admclub@clubacal.org.uy o 2619 4839.",
+      "fuente": {
+        "nombre": "clubacal.org.uy · calendario de regatas",
+        "url": "https://clubacal.org.uy/calendario-de-regatas/"
+      },
+      "en": {
+        "titulo": "ACAL Championship 2026/27 · December race day",
+        "detalle": "Race day of the ACAL regatta championship (one Sunday a month). Times and registration to be confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo"
+      },
+      "fr": {
+        "titulo": "Championnat ACAL 2026/27 · manche de décembre",
+        "detalle": "Manche du championnat de régates de l'ACAL (un dimanche par mois). Horaires et inscription à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, plage de Malvín, Montevideo"
+      },
+      "it": {
+        "titulo": "Campionato ACAL 2026/27 · prova di dicembre",
+        "detalle": "Prova del campionato di regate dell'ACAL (una domenica al mese). Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
       }
     },
     {
@@ -289,6 +346,34 @@
       }
     },
     {
+      "id": "acal-campeonato-2027-01",
+      "titulo": "Campeonato ACAL 2026/27 · fecha de enero",
+      "inicio": "2027-01-31",
+      "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo",
+      "tipo": "Regata de club",
+      "organiza": "ACAL Náutico Club",
+      "detalle": "Fecha del campeonato de regatas de ACAL (un domingo por mes). Horarios e inscripción a confirmar con el club: admclub@clubacal.org.uy o 2619 4839.",
+      "fuente": {
+        "nombre": "clubacal.org.uy · calendario de regatas",
+        "url": "https://clubacal.org.uy/calendario-de-regatas/"
+      },
+      "en": {
+        "titulo": "ACAL Championship 2026/27 · January race day",
+        "detalle": "Race day of the ACAL regatta championship (one Sunday a month). Times and registration to be confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo"
+      },
+      "fr": {
+        "titulo": "Championnat ACAL 2026/27 · manche de janvier",
+        "detalle": "Manche du championnat de régates de l'ACAL (un dimanche par mois). Horaires et inscription à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, plage de Malvín, Montevideo"
+      },
+      "it": {
+        "titulo": "Campionato ACAL 2026/27 · prova di gennaio",
+        "detalle": "Prova del campionato di regate dell'ACAL (una domenica al mese). Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
+      }
+    },
+    {
       "id": "nyc-colonia-q3",
       "titulo": "Colonia náutica de verano · 3.ª quincena",
       "inicio": "2027-02-01",
@@ -366,6 +451,34 @@
       "it": {
         "titulo": "Regata Ákrata · ACAL",
         "detalle": "Regata del calendario 2026/27 dell'ACAL. Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
+      }
+    },
+    {
+      "id": "acal-campeonato-2027-03",
+      "titulo": "Campeonato ACAL 2026/27 · fecha de marzo",
+      "inicio": "2027-03-14",
+      "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo",
+      "tipo": "Regata de club",
+      "organiza": "ACAL Náutico Club",
+      "detalle": "Fecha del campeonato de regatas de ACAL (un domingo por mes). Horarios e inscripción a confirmar con el club: admclub@clubacal.org.uy o 2619 4839.",
+      "fuente": {
+        "nombre": "clubacal.org.uy · calendario de regatas",
+        "url": "https://clubacal.org.uy/calendario-de-regatas/"
+      },
+      "en": {
+        "titulo": "ACAL Championship 2026/27 · March race day",
+        "detalle": "Race day of the ACAL regatta championship (one Sunday a month). Times and registration to be confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo"
+      },
+      "fr": {
+        "titulo": "Championnat ACAL 2026/27 · manche de mars",
+        "detalle": "Manche du championnat de régates de l'ACAL (un dimanche par mois). Horaires et inscription à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, plage de Malvín, Montevideo"
+      },
+      "it": {
+        "titulo": "Campionato ACAL 2026/27 · prova di marzo",
+        "detalle": "Prova del campionato di regate dell'ACAL (una domenica al mese). Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
         "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
       }
     },
