@@ -8,6 +8,8 @@
 <link rel="canonical" href="https://navegauy.github.io/en/">
 <link rel="alternate" hreflang="es" href="https://navegauy.github.io/">
 <link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/">
+<link rel="alternate" hreflang="fr" href="https://navegauy.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://navegauy.github.io/it/">
 <link rel="alternate" hreflang="x-default" href="https://navegauy.github.io/">
 <meta property="og:title" content="Navegauy">
 <meta property="og:description" content="All of Uruguay's sailing in one place: where to learn, when to race and how to get out on the water.">
@@ -19,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Navegauy">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://navegauy.github.io/#web", "name": "Navegauy", "alternateName": ["Navega Uy", "NavegaUy", "Navega UY"], "url": "https://navegauy.github.io/", "inLanguage": ["es", "en"], "description": "Toda la vela de Uruguay en un solo lugar: escuelas, agenda de regatas, campeonatos, clubes y servicios náuticos.", "publisher": {"@id": "https://navegauy.github.io/#org"}}, {"@type": "Organization", "@id": "https://navegauy.github.io/#org", "name": "Navegauy", "url": "https://navegauy.github.io/", "logo": "https://navegauy.github.io/og-navegauy.png", "founder": {"@type": "Person", "name": "Ignacio Porrini", "url": "https://ignacioporrini.github.io/"}, "areaServed": "UY"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://navegauy.github.io/#web", "name": "Navegauy", "alternateName": ["Navega Uy", "NavegaUy", "Navega UY"], "url": "https://navegauy.github.io/", "inLanguage": ["es", "en", "fr", "it"], "description": "Toda la vela de Uruguay en un solo lugar: escuelas, agenda de regatas, campeonatos, clubes y servicios náuticos.", "publisher": {"@id": "https://navegauy.github.io/#org"}}, {"@type": "Organization", "@id": "https://navegauy.github.io/#org", "name": "Navegauy", "url": "https://navegauy.github.io/", "logo": "https://navegauy.github.io/og-navegauy.png", "founder": {"@type": "Person", "name": "Ignacio Porrini", "url": "https://ignacioporrini.github.io/"}, "areaServed": "UY"}]}</script>
 <link rel="icon" href="../favicon.ico">
 <link rel="stylesheet" href="../assets/base.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -58,7 +60,9 @@ section{display:flex;flex-direction:column;gap:10px}
 .note{font-size:14px;color:var(--muted)}
 footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid var(--line);padding-top:14px}
 .brand{flex-wrap:wrap}
-.lang{margin-left:auto;font:600 14px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;padding:6px 12px;text-decoration:none}
+.langs{margin-left:auto;display:flex;gap:4px}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font:500 13px var(--mono);letter-spacing:.05em;border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;text-decoration:none}
+.langs a[aria-current]{background:var(--buoy-bg);color:var(--buoy);border-color:var(--buoy)}
 </style>
 </head>
 <body>
@@ -72,7 +76,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
         <path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
       </svg>
       <h1>Navega<span>uy</span></h1>
-      <a class="lang" href="../" hreflang="es" lang="es">Español</a>
+      <nav class="langs" aria-label="Language"><a href="../" hreflang="es" lang="es" title="Español">ES</a><a href="../en/" hreflang="en" lang="en" title="English" aria-current="page">EN</a><a href="../fr/" hreflang="fr" lang="fr" title="Français">FR</a><a href="../it/" hreflang="it" lang="it" title="Italiano">IT</a></nav>
     </div>
     <p class="lede">All of Uruguay's sailing in one place: where to learn, when to race and how to get out on the water.</p>
     <div class="cta">
@@ -104,7 +108,7 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
     </div>
   </section>
 
-  <footer>Navegauy · Every fact with its source · A project by Ignacio Porrini · <a href="../">Español</a></footer>
+  <footer>Navegauy · Every fact with its source · A project by Ignacio Porrini · <a href="../" lang="es">Español</a> · <a href="../fr/" lang="fr">Français</a> · <a href="../it/" lang="it">Italiano</a></footer>
 </div>
 <script>
 const M=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];

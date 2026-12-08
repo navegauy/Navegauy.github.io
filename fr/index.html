@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navegauy · La voile en Uruguay : écoles, calendrier des régates et clubs</title>
+<meta name="description" content="Toute la voile de l'Uruguay en un seul endroit : écoles, calendrier des régates, championnats, clubs et services nautiques, toujours avec leur source.">
+<link rel="canonical" href="https://navegauy.github.io/fr/">
+<link rel="alternate" hreflang="es" href="https://navegauy.github.io/">
+<link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/">
+<link rel="alternate" hreflang="fr" href="https://navegauy.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://navegauy.github.io/it/">
+<link rel="alternate" hreflang="x-default" href="https://navegauy.github.io/">
+<meta property="og:title" content="Navegauy">
+<meta property="og:description" content="Toute la voile de l'Uruguay en un seul endroit : où apprendre, quand régater et comment aller sur l'eau.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://navegauy.github.io/fr/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://navegauy.github.io/og-navegauy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Navegauy">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://navegauy.github.io/#web", "name": "Navegauy", "alternateName": ["Navega Uy", "NavegaUy", "Navega UY"], "url": "https://navegauy.github.io/", "inLanguage": ["es", "en", "fr", "it"], "description": "Toda la vela de Uruguay en un solo lugar: escuelas, agenda de regatas, campeonatos, clubes y servicios náuticos.", "publisher": {"@id": "https://navegauy.github.io/#org"}}, {"@type": "Organization", "@id": "https://navegauy.github.io/#org", "name": "Navegauy", "url": "https://navegauy.github.io/", "logo": "https://navegauy.github.io/og-navegauy.png", "founder": {"@type": "Person", "name": "Ignacio Porrini", "url": "https://ignacioporrini.github.io/"}, "areaServed": "UY"}]}</script>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Variables y componentes comunes en assets/base.css */
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.5 var(--body);padding:20px 16px 48px}
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.preview{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--flag);border:1px dashed var(--flag);border-radius:8px;padding:6px 10px;text-align:center}
+header{display:flex;flex-direction:column;gap:10px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:56px;height:56px;flex:none}
+h1{font:700 3.2rem/1 var(--display);margin:0;color:var(--sea);letter-spacing:.01em}
+h1 span{color:var(--buoy)}
+h2{font:700 1.6rem/1.1 var(--display);margin:0}
+h3{font:700 1.25rem/1.15 var(--display);margin:0}
+p{margin:0}
+a{color:var(--sea)}
+.lede{font-size:1.15rem;color:var(--muted);text-wrap:balance}
+.cta{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--sea)}
+.btn.primary{background:var(--sea);color:var(--sea-ink)}
+.btn.ghost{background:var(--surface);color:var(--sea)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:4px}
+.tile .ic{font-size:22px}
+.tile p{color:var(--muted);font-size:15px}
+.tile.docencia{border:2px solid var(--buoy)}
+.tag{display:inline-block;font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;border-radius:4px;padding:2px 6px;background:var(--buoy-bg);color:var(--buoy);vertical-align:middle}
+section{display:flex;flex-direction:column;gap:10px}
+.events{display:flex;flex-direction:column;gap:8px}
+.ev{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center}
+.date{font:700 1.4rem/1 var(--display);color:var(--sea);text-align:center}
+.date small{display:block;font:500 11px var(--mono);text-transform:uppercase;color:var(--muted);letter-spacing:.05em;margin-top:2px}
+.ev p{color:var(--muted);font-size:14px}
+.sub{background:var(--surface);border:2px solid var(--sea);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.note{font-size:14px;color:var(--muted)}
+footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid var(--line);padding-top:14px}
+.brand{flex-wrap:wrap}
+.langs{margin-left:auto;display:flex;gap:4px}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font:500 13px var(--mono);letter-spacing:.05em;border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;text-decoration:none}
+.langs a[aria-current]{background:var(--buoy-bg);color:var(--buoy);border-color:var(--buoy)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 56 56" aria-hidden="true">
+        <circle cx="28" cy="28" r="27" fill="var(--sea)"/>
+        <path d="M29 10 L29 38 L42 38 Z" fill="#fff"/>
+        <path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/>
+        <path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <h1>Navega<span>uy</span></h1>
+      <nav class="langs" aria-label="Langue"><a href="../" hreflang="es" lang="es" title="Español">ES</a><a href="../en/" hreflang="en" lang="en" title="English">EN</a><a href="../fr/" hreflang="fr" lang="fr" title="Français" aria-current="page">FR</a><a href="../it/" hreflang="it" lang="it" title="Italiano">IT</a></nav>
+    </div>
+    <p class="lede">Toute la voile de l'Uruguay en un seul endroit : où apprendre, quand régater et comment aller sur l'eau.</p>
+    <div class="cta">
+      <a class="btn primary" href="#agenda">Voir le calendrier</a>
+      <a class="btn ghost" href="../docencia-de-vela.html#escuelas">Je veux apprendre la voile</a>
+    </div>
+  </header>
+
+  <section id="secciones" aria-label="Sections">
+    <div class="grid">
+      <a class="tile" href="../docencia-de-vela.html#escuelas"><span class="ic">⛵</span><h3>Apprendre</h3><p>Écoles par région, stages d’été et permis bateau (Brevet).</p></a>
+      <a class="tile" href="../sup.html"><span class="ic">🏄</span><h3>SUP <span class="tag">nouveau</span></h3><p>Guide pour débuter et vent actuel sur votre plage.</p></a>
+      <a class="tile" href="../docencia-de-vela.html#agenda"><span class="ic">📅</span><h3>Calendrier</h3><p>Régates, anniversaires et championnats, avec un agenda pour votre téléphone.</p></a>
+      <a class="tile" href="../docencia-de-vela.html#campeonatos"><span class="ic">🏁</span><h3>Régater</h3><p>Championnats, classes actives et où trouver les résultats.</p></a>
+      <a class="tile docencia" href="../docencia-de-vela.html"><span class="ic">🧭</span><h3>Docencia de Vela <span class="tag">pour les moniteurs</span></h3><p>Réseau de moniteurs de voile, outils gratuits et offres d’emploi.</p></a>
+      <a class="tile" href="../docencia-de-vela.html#aniversarios"><span class="ic">⚓</span><h3>Clubs</h3><p>Anniversaires, contacts et un kit gratuit pour les clubs.</p></a>
+      <a class="tile" href="../docencia-de-vela.html#tiendas"><span class="ic">🛒</span><h3>Boutiques et services</h3><p>Bateaux, équipement, gilets et voileries.</p></a>
+    </div>
+    <p class="note">Les pages détaillées sont pour l’instant en espagnol et en anglais ; la version française arrive très bientôt. <a href="../en/docencia-de-vela.html">Version anglaise</a></p>
+  </section>
+
+  <section id="agenda">
+    <h2>Prochaines dates</h2>
+    <div class="events" id="proximas"><p class="note">Chargement des dates…</p></div>
+    <p class="note"><a href="../docencia-de-vela.html#agenda">Voir tout le calendrier</a></p>
+    <div class="sub">
+      <h3>Les dates sur votre téléphone</h3>
+      <p class="note">Abonnez-vous une fois et chaque nouvelle régate apparaît toute seule dans Google Agenda ou sur votre iPhone.</p>
+      <div class="cta"><a class="btn primary" href="../docencia-de-vela.html#agenda">📅 S’abonner</a></div>
+    </div>
+  </section>
+
+  <footer>Navegauy · Chaque information avec sa source · Un projet d’Ignacio Porrini · <a href="../" lang="es">Español</a> · <a href="../en/" lang="en">English</a> · <a href="../it/" lang="it">Italiano</a></footer>
+</div>
+<script>
+const M=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('../agenda/eventos.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  const n=new Date(),hoy=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+  const ev=d.eventos.filter(e=>(e.fin||e.inicio)>=hoy).sort((a,b)=>a.inicio.localeCompare(b.inicio)).slice(0,4);
+  const f=e=>{const a=e.inicio.split('-'),b=(e.fin||e.inicio).split('-');const d1=+a[2],d2=+b[2];
+    return a[1]===b[1]?`${d1}${d2!==d1?'–'+d2:''}<small>${M[+a[1]-1]}</small>`:`${d1}<small>${M[+a[1]-1]}</small>`};
+  document.getElementById('proximas').innerHTML=ev.length?ev.map(e=>`<div class="ev"><div class="date">${f(e)}</div><div><h3>${esc((e.fr&&e.fr.titulo)||e.titulo)}</h3><p>${esc((e.fr&&e.fr.lugar)||e.lugar)}</p></div></div>`).join(''):'<p class="note">Aucune date pour le moment.</p>';
+}).catch(()=>{document.getElementById('proximas').innerHTML='<p class="note">Le calendrier n’a pas pu être chargé. <a href="../docencia-de-vela.html#agenda">Voir le calendrier</a></p>'});
+</script>
+</body>
+</html>
