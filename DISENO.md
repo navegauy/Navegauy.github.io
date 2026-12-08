@@ -13,9 +13,11 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 
 ## 2. Idiomas
 
-- El español es la versión principal; el inglés es la segunda (pensado para el turismo). Las dos versiones se mantienen con el mismo contenido.
-- Español en la raíz (`/`), inglés en `/en/`, con `hreflang` es, en y x-default en cada página.
-- Cada página tiene un enlace visible al otro idioma.
+- El español es la versión principal; el inglés es la segunda (pensado para el turismo). Desde diciembre de 2026 se suman el francés y el italiano, que se van completando página por página.
+- Español en la raíz (`/`), inglés en `/en/`, francés en `/fr/` e italiano en `/it/`, con `hreflang` de cada idioma disponible más x-default en cada página.
+- Cada página tiene un selector visible de idiomas (`nav.langs`: ES · EN · FR · IT, con el actual marcado con `aria-current`). Mientras una página no exista en francés o italiano, su versión en esos idiomas enlaza a la página en español y lo avisa con una nota.
+- Trato formal en todos los idiomas: «usted» en español, «vous» en francés y «Lei» en italiano.
+- Agenda: cada evento de `agenda/eventos.json` puede tener bloques `en`, `fr` e `it` (titulo, detalle y, si cambia, lugar); si falta, se usa el español. Los textos en francés e italiano se cargan con `agenda/traduccion_fr_it.py`.
 
 ## 3. Colores (variables CSS)
 

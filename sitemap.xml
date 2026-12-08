@@ -2,13 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://navegauy.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://navegauy.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/"/></url>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://navegauy.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://navegauy.github.io/it/"/></url>
   <url><loc>https://navegauy.github.io/docencia-de-vela.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://navegauy.github.io/docencia-de-vela.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/docencia-de-vela.html"/></url>
   <url><loc>https://navegauy.github.io/en/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://navegauy.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/"/></url>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://navegauy.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://navegauy.github.io/it/"/></url>
   <url><loc>https://navegauy.github.io/en/docencia-de-vela.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://navegauy.github.io/docencia-de-vela.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/docencia-de-vela.html"/></url>
@@ -18,4 +22,14 @@
   <url><loc>https://navegauy.github.io/en/sup.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://navegauy.github.io/sup.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/sup.html"/></url>
+  <url><loc>https://navegauy.github.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://navegauy.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://navegauy.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://navegauy.github.io/it/"/></url>
+  <url><loc>https://navegauy.github.io/it/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://navegauy.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://navegauy.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://navegauy.github.io/it/"/></url>
 </urlset>

@@ -91,6 +91,14 @@
       "en": {
         "titulo": "ILCA, Sunfish, windsurf and handicap sailing days · Nautilus",
         "detalle": "Two open days for members and non-members to discover and try ILCA, Sunfish, windsurfing and handicap sailing. Saturday and Sunday, 10:00 to 16:00. Enquiries: Nautilus sailing office, nautica@nyc.com.uy or WhatsApp +598 95 661 207."
+      },
+      "fr": {
+        "titulo": "Journées ILCA, Sunfish, planche à voile et voile à handicap · Nautilus",
+        "detalle": "Deux journées ouvertes aux membres et aux non-membres pour découvrir et essayer l'ILCA, le Sunfish, la planche à voile et la voile à handicap. Samedi et dimanche, de 10 h à 16 h. Renseignements : service nautique du Nautilus, nautica@nyc.com.uy ou WhatsApp +598 95 661 207."
+      },
+      "it": {
+        "titulo": "Giornate di ILCA, Sunfish, windsurf e vela a compenso · Nautilus",
+        "detalle": "Due giornate aperte a soci e non soci per conoscere e provare ILCA, Sunfish, windsurf e vela a compenso. Sabato e domenica dalle 10 alle 16. Informazioni: segreteria nautica del Nautilus, nautica@nyc.com.uy o WhatsApp +598 95 661 207."
       }
     },
     {
@@ -108,6 +116,14 @@
       "en": {
         "titulo": "86th Anniversary Festival Regatta · Club Náutico y Pesca La Estacada",
         "detalle": "Festival regatta for the club's 86 years. Time, course and registration to be confirmed with the club (tel. 2711 9075)."
+      },
+      "fr": {
+        "titulo": "Régate festive du 86ᵉ anniversaire · Club Náutico y Pesca La Estacada",
+        "detalle": "Régate festive pour les 86 ans du club. Horaire, parcours et inscription à confirmer auprès du club (tél. +598 2711 9075)."
+      },
+      "it": {
+        "titulo": "Regata festa per l'86° anniversario · Club Náutico y Pesca La Estacada",
+        "detalle": "Regata festa per gli 86 anni del club. Orario, percorso e iscrizione da confermare con il club (tel. +598 2711 9075)."
       }
     },
     {
@@ -127,6 +143,14 @@
         "titulo": "Summer camp · Club Náutico Sudestada",
         "detalle": "For children and teenagers aged 5 to 17, morning and afternoon shifts: sailing, kayaking, SUP, beach games and water introduction. Days: 21, 22, 23, 28, 29 and 30 December, and 4 January to 26 February. Sibling discount, members and non-members. Register via the form on the club website; enquiries +598 99 155 868, +598 92 374 320 or cnsudestada@gmail.com.",
         "lugar": "Club Náutico Sudestada, Bahía Grande, La Paloma, Rocha"
+      },
+      "fr": {
+        "titulo": "Stage de vacances · Club Náutico Sudestada",
+        "detalle": "Pour les enfants et adolescents de 5 à 17 ans, le matin ou l'après-midi : voile, kayak, SUP, jeux de plage et initiation à l'eau. Dates : 21, 22, 23, 28, 29 et 30 décembre, puis du 4 janvier au 26 février. Réduction pour les frères et sœurs ; ouvert aux membres et non-membres. Inscription par le formulaire du site du club ; renseignements au +598 99 155 868, +598 92 374 320 ou cnsudestada@gmail.com."
+      },
+      "it": {
+        "titulo": "Campo estivo · Club Náutico Sudestada",
+        "detalle": "Per bambini e ragazzi dai 5 ai 17 anni, turni di mattina e di pomeriggio: vela, kayak, SUP, giochi in spiaggia e primo approccio all'acqua. Date: 21, 22, 23, 28, 29 e 30 dicembre e dal 4 gennaio al 26 febbraio. Sconto per fratelli; aperto a soci e non soci. Iscrizione con il modulo sul sito del club; informazioni al +598 99 155 868, +598 92 374 320 o cnsudestada@gmail.com."
       }
     },
     {
@@ -146,6 +170,16 @@
         "titulo": "Match Race Series 2027 · Punta del Este",
         "detalle": "Match racing (two boats, one against the other), sailed in Lasers. Qualifying round on points, then knockout stage from the quarter-finals. Team entries via WhatsApp on +598 92 139 019.",
         "lugar": "Parada 10, Playa Mansa, Punta del Este"
+      },
+      "fr": {
+        "titulo": "Match Race Series 2027 · Punta del Este",
+        "detalle": "Régates en match race (deux bateaux l'un contre l'autre), sur Laser. Phase qualificative aux points, puis phase à élimination directe dès les quarts de finale. Inscription des équipes par WhatsApp au +598 92 139 019.",
+        "lugar": "Parada 10, plage Mansa, Punta del Este"
+      },
+      "it": {
+        "titulo": "Match Race Series 2027 · Punta del Este",
+        "detalle": "Regate di match race (due barche, una contro l'altra), su Laser. Fase di qualificazione a punti e poi eliminazione diretta dai quarti di finale. Iscrizione delle squadre via WhatsApp al +598 92 139 019.",
+        "lugar": "Parada 10, spiaggia Mansa, Punta del Este"
       }
     },
     {
@@ -164,6 +198,14 @@
       "en": {
         "titulo": "Summer sailing camp · 1st fortnight",
         "detalle": "Ages 4 to 11. Shifts from 9 to 13, 14 to 18, or full day. Enquiries: administracion@nyc.com.uy or WhatsApp 098 665 202."
+      },
+      "fr": {
+        "titulo": "Stage de voile d'été · 1ʳᵉ quinzaine",
+        "detalle": "De 4 à 11 ans. Créneaux de 9 h à 13 h, de 14 h à 18 h ou journée complète. Renseignements : administracion@nyc.com.uy ou WhatsApp +598 98 665 202."
+      },
+      "it": {
+        "titulo": "Campo estivo di vela · 1ª quindicina",
+        "detalle": "Dai 4 agli 11 anni. Turni dalle 9 alle 13, dalle 14 alle 18 o giornata intera. Informazioni: administracion@nyc.com.uy o WhatsApp +598 98 665 202."
       }
     },
     {
@@ -182,6 +224,14 @@
       "en": {
         "titulo": "Summer sailing camp · 2nd fortnight",
         "detalle": "Ages 4 to 11. Shifts from 9 to 13, 14 to 18, or full day."
+      },
+      "fr": {
+        "titulo": "Stage de voile d'été · 2ᵉ quinzaine",
+        "detalle": "De 4 à 11 ans. Créneaux de 9 h à 13 h, de 14 h à 18 h ou journée complète."
+      },
+      "it": {
+        "titulo": "Campo estivo di vela · 2ª quindicina",
+        "detalle": "Dai 4 agli 11 anni. Turni dalle 9 alle 13, dalle 14 alle 18 o giornata intera."
       }
     },
     {
@@ -200,6 +250,16 @@
         "titulo": "Rolex South Atlantic Circuit 2027 · Buenos Aires – Punta del Este Race",
         "detalle": "Offshore race that opens the Rolex South Atlantic Circuit 2027. Times and registration on the circuit website.",
         "lugar": "Buenos Aires – Punta del Este (finish in Punta del Este, Maldonado)"
+      },
+      "fr": {
+        "titulo": "Rolex Circuito Atlántico Sur 2027 · Course Buenos Aires – Punta del Este",
+        "detalle": "Course au large qui ouvre le Rolex Circuito Atlántico Sur 2027. Horaires et inscription sur le site du circuit.",
+        "lugar": "Buenos Aires – Punta del Este (arrivée à Punta del Este, Maldonado)"
+      },
+      "it": {
+        "titulo": "Rolex Circuito Atlántico Sur 2027 · Regata Buenos Aires – Punta del Este",
+        "detalle": "Regata d'altura che apre il Rolex Circuito Atlántico Sur 2027. Orari e iscrizione sul sito del circuito.",
+        "lugar": "Buenos Aires – Punta del Este (arrivo a Punta del Este, Maldonado)"
       }
     },
     {
@@ -218,6 +278,14 @@
       "en": {
         "titulo": "Rolex South Atlantic Circuit 2027 · Races in Punta del Este",
         "detalle": "Jan 25 La Barra circuit · Jan 26–27 windward-leeward · Jan 28 Gorriti round and prize giving."
+      },
+      "fr": {
+        "titulo": "Rolex Circuito Atlántico Sur 2027 · Régates à Punta del Este",
+        "detalle": "25/01 circuit de La Barra · 26 et 27/01 parcours au vent-sous le vent · 28/01 tour de l'île Gorriti et remise des prix."
+      },
+      "it": {
+        "titulo": "Rolex Circuito Atlántico Sur 2027 · Regate a Punta del Este",
+        "detalle": "25/01 circuito La Barra · 26 e 27/01 percorsi a bastone · 28/01 giro dell'isola Gorriti e premiazione."
       }
     },
     {
@@ -236,6 +304,14 @@
       "en": {
         "titulo": "Summer sailing camp · 3rd fortnight",
         "detalle": "Ages 4 to 11. Shifts from 9 to 13, 14 to 18, or full day."
+      },
+      "fr": {
+        "titulo": "Stage de voile d'été · 3ᵉ quinzaine",
+        "detalle": "De 4 à 11 ans. Créneaux de 9 h à 13 h, de 14 h à 18 h ou journée complète."
+      },
+      "it": {
+        "titulo": "Campo estivo di vela · 3ª quindicina",
+        "detalle": "Dai 4 agli 11 anni. Turni dalle 9 alle 13, dalle 14 alle 18 o giornata intera."
       }
     },
     {
@@ -254,6 +330,14 @@
       "en": {
         "titulo": "Summer sailing camp · 4th fortnight",
         "detalle": "Ages 4 to 11. Shifts from 9 to 13, 14 to 18, or full day."
+      },
+      "fr": {
+        "titulo": "Stage de voile d'été · 4ᵉ quinzaine",
+        "detalle": "De 4 à 11 ans. Créneaux de 9 h à 13 h, de 14 h à 18 h ou journée complète."
+      },
+      "it": {
+        "titulo": "Campo estivo di vela · 4ª quindicina",
+        "detalle": "Dai 4 agli 11 anni. Turni dalle 9 alle 13, dalle 14 alle 18 o giornata intera."
       }
     },
     {
@@ -273,6 +357,16 @@
         "titulo": "Ákrata Regatta · ACAL",
         "detalle": "Regatta on ACAL's 2026/27 calendar. Times and registration to be confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.",
         "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo"
+      },
+      "fr": {
+        "titulo": "Régate Ákrata · ACAL",
+        "detalle": "Régate du calendrier 2026/27 de l'ACAL. Horaires et inscription à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, plage de Malvín, Montevideo"
+      },
+      "it": {
+        "titulo": "Regata Ákrata · ACAL",
+        "detalle": "Regata del calendario 2026/27 dell'ACAL. Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
       }
     },
     {
@@ -291,6 +385,16 @@
       "en": {
         "titulo": "Snipe South American Championship 2027",
         "detalle": "Snipe class South American championship in Montevideo."
+      },
+      "fr": {
+        "titulo": "Championnat d'Amérique du Sud de Snipe 2027",
+        "detalle": "Championnat sud-américain de la classe Snipe à Montevideo.",
+        "lugar": "Yacht Club Uruguayo, port du Buceo, Montevideo"
+      },
+      "it": {
+        "titulo": "Campionato Sudamericano Snipe 2027",
+        "detalle": "Campionato sudamericano della classe Snipe a Montevideo.",
+        "lugar": "Yacht Club Uruguayo, porto del Buceo, Montevideo"
       }
     },
     {
@@ -310,6 +414,16 @@
         "titulo": "78th Meseta de Artigas Regatta",
         "detalle": "Traditional Uruguay River regatta. Course, classes and registration on the regatta website.",
         "lugar": "Paysandú, Uruguay River"
+      },
+      "fr": {
+        "titulo": "78ᵉ Régate Meseta de Artigas",
+        "detalle": "Régate traditionnelle du fleuve Uruguay. Parcours, classes et inscription sur le site de la régate.",
+        "lugar": "Paysandú, fleuve Uruguay"
+      },
+      "it": {
+        "titulo": "78ª Regata Meseta de Artigas",
+        "detalle": "Regata tradizionale del fiume Uruguay. Percorso, classi e iscrizione sul sito della regata.",
+        "lugar": "Paysandú, fiume Uruguay"
       }
     },
     {
@@ -329,6 +443,16 @@
         "titulo": "Cocles Regatta · ACAL",
         "detalle": "Regatta on ACAL's 2026/27 calendar. Times and registration to be confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.",
         "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo"
+      },
+      "fr": {
+        "titulo": "Régate Cocles · ACAL",
+        "detalle": "Régate du calendrier 2026/27 de l'ACAL. Horaires et inscription à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, plage de Malvín, Montevideo"
+      },
+      "it": {
+        "titulo": "Regata Cocles · ACAL",
+        "detalle": "Regata del calendario 2026/27 dell'ACAL. Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
       }
     },
     {
@@ -348,6 +472,16 @@
         "titulo": "ACAL Anniversary Regatta",
         "detalle": "The club's anniversary regatta, on ACAL's 2026/27 calendar. Times and registration to be confirmed with the club: admclub@clubacal.org.uy or +598 2619 4839.",
         "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, Playa Malvín, Montevideo"
+      },
+      "fr": {
+        "titulo": "Régate anniversaire de l'ACAL",
+        "detalle": "Régate anniversaire du club, au calendrier 2026/27 de l'ACAL. Horaires et inscription à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, plage de Malvín, Montevideo"
+      },
+      "it": {
+        "titulo": "Regata dell'anniversario ACAL",
+        "detalle": "Regata per l'anniversario del club, nel calendario 2026/27 dell'ACAL. Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
+        "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
       }
     },
     {
@@ -367,6 +501,16 @@
         "titulo": "Sail Montevideo 2027 · Velas Latinoamérica",
         "detalle": "Gathering of the great training tall ships of the navies of the Americas. Declared of national interest.",
         "lugar": "Port of Montevideo"
+      },
+      "fr": {
+        "titulo": "Sail Montevideo 2027 · Velas Latinoamérica",
+        "detalle": "Rassemblement des grands voiliers-écoles des marines des Amériques. Déclaré d'intérêt national.",
+        "lugar": "Port de Montevideo"
+      },
+      "it": {
+        "titulo": "Sail Montevideo 2027 · Velas Latinoamérica",
+        "detalle": "Raduno dei grandi velieri scuola delle marine delle Americhe. Dichiarato di interesse nazionale.",
+        "lugar": "Porto di Montevideo"
       }
     }
   ],
