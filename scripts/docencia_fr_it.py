@@ -50,6 +50,7 @@ for k, col in (("fr", 1), ("it", 2)):
     h = h.replace(f'{BASE}en/{PAG}"', f'{BASE}{k}/{PAG}"')  # canonical y og:url
     h = h.replace('content="en_US"', f'content="{LOCALE[k]}"')
     h = h.replace("agenda-nautica-en.ics", f"agenda-nautica-{k}.ics")
+    h = h.replace(f'{BASE}og-navegauy.png"', f'{BASE}og-navegauy-{k}.png"')
     h = comunes(h, k)
     h = pie(h, k)
     (raiz / k).mkdir(exist_ok=True)
