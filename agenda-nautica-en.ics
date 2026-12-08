@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:nyc-jornadas-ilca-sunfish-windsurf-2026-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:ILCA\, Sunfish\, windsurf and handicap sailing days · Nautilus
@@ -27,8 +27,22 @@ URL:https://nyc.com.uy/
 CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
+UID:ycu-clausura-2026-en@navegauy.github.io
+DTSTAMP:20261208T125402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Closing Championship · Yacht Club Uruguayo
+LOCATION:Yacht Club Uruguayo\, Puerto del Buceo\, Montevideo
+DESCRIPTION:End-of-season championship for the Handicap Festival and ORC cl
+ asses. Entries via the form linked on Viramos.\nOrganizer: Yacht Club Urug
+ uayo\nSource: Viramos – https://viramos.com/campeonato-clausura-2026\nCa
+ lendar: https://navegauy.github.io/en/docencia-de-vela.html#agenda
+URL:https://viramos.com/campeonato-clausura-2026
+CATEGORIES:Championship
+END:VEVENT
+BEGIN:VEVENT
 UID:estacada-festival-2026-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:86th Anniversary Festival Regatta · Club Náutico y Pesca La Estac
@@ -43,8 +57,25 @@ URL:https://instagram.com/clublaestacada
 CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
+UID:acal-campeonato-2026-12-en@navegauy.github.io
+DTSTAMP:20261208T125402Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:ACAL Championship 2026/27 · December race day
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, Playa Malv
+ ín\, Montevideo
+DESCRIPTION:Race day of the ACAL regatta championship (one Sunday a month).
+  Times and registration to be confirmed with the club: admclub@clubacal.or
+ g.uy or +598 2619 4839.\nOrganizer: ACAL Náutico Club\nSource: clubacal.o
+ rg.uy · calendario de regatas – https://clubacal.org.uy/calendario-de-r
+ egatas/\nCalendar: https://navegauy.github.io/en/docencia-de-vela.html#age
+ nda
+URL:https://clubacal.org.uy/calendario-de-regatas/
+CATEGORIES:Club regatta
+END:VEVENT
+BEGIN:VEVENT
 UID:sudestada-colonia-2026-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270227
 SUMMARY:Summer camp · Club Náutico Sudestada
@@ -62,7 +93,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:match-race-series-pde-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270107
 SUMMARY:Match Race Series 2027 · Punta del Este
@@ -78,7 +109,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Summer sailing camp · 1st fortnight
@@ -93,7 +124,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Summer sailing camp · 2nd fortnight
@@ -107,7 +138,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex South Atlantic Circuit 2027 · Buenos Aires – Punta del Est
@@ -124,7 +155,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex South Atlantic Circuit 2027 · Races in Punta del Este
@@ -138,8 +169,25 @@ URL:https://rcas.org.ar/
 CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
+UID:acal-campeonato-2027-01-en@navegauy.github.io
+DTSTAMP:20261208T125402Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ACAL Championship 2026/27 · January race day
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, Playa Malv
+ ín\, Montevideo
+DESCRIPTION:Race day of the ACAL regatta championship (one Sunday a month).
+  Times and registration to be confirmed with the club: admclub@clubacal.or
+ g.uy or +598 2619 4839.\nOrganizer: ACAL Náutico Club\nSource: clubacal.o
+ rg.uy · calendario de regatas – https://clubacal.org.uy/calendario-de-r
+ egatas/\nCalendar: https://navegauy.github.io/en/docencia-de-vela.html#age
+ nda
+URL:https://clubacal.org.uy/calendario-de-regatas/
+CATEGORIES:Club regatta
+END:VEVENT
+BEGIN:VEVENT
 UID:nyc-colonia-q3-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Summer sailing camp · 3rd fortnight
@@ -153,7 +201,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Summer sailing camp · 4th fortnight
@@ -167,7 +215,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-akrata-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ákrata Regatta · ACAL
@@ -182,8 +230,25 @@ URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
+UID:acal-campeonato-2027-03-en@navegauy.github.io
+DTSTAMP:20261208T125402Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ACAL Championship 2026/27 · March race day
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, Playa Malv
+ ín\, Montevideo
+DESCRIPTION:Race day of the ACAL regatta championship (one Sunday a month).
+  Times and registration to be confirmed with the club: admclub@clubacal.or
+ g.uy or +598 2619 4839.\nOrganizer: ACAL Náutico Club\nSource: clubacal.o
+ rg.uy · calendario de regatas – https://clubacal.org.uy/calendario-de-r
+ egatas/\nCalendar: https://navegauy.github.io/en/docencia-de-vela.html#age
+ nda
+URL:https://clubacal.org.uy/calendario-de-regatas/
+CATEGORIES:Club regatta
+END:VEVENT
+BEGIN:VEVENT
 UID:snipe-sudam-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Snipe South American Championship 2027
@@ -197,7 +262,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78th Meseta de Artigas Regatta
@@ -211,7 +276,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-cocles-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Cocles Regatta · ACAL
@@ -227,7 +292,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-aniversario-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:ACAL Anniversary Regatta
@@ -244,7 +309,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027-en@navegauy.github.io
-DTSTAMP:20261208T104044Z
+DTSTAMP:20261208T125402Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
