@@ -2,9 +2,12 @@
    y en las fichas que lo traen en su plantilla (<button class="compartir" data-c="#id" data-t="título">).
    Abre un menú con WhatsApp, copiar enlace y, si el teléfono lo permite, más opciones. Ver DISENO.md. */
 (function(){
-  var en=(document.documentElement.lang||'es').slice(0,2)==='en';
-  var T=en?{b:'Share',wa:'WhatsApp',co:'Copy link',mas:'More options…',ok:'Link copied',cp:'Copy this link:',de:'Share'}
-          :{b:'Compartir',wa:'WhatsApp',co:'Copiar enlace',mas:'Más opciones…',ok:'Enlace copiado',cp:'Copie este enlace:',de:'Compartir'};
+  var L=(document.documentElement.lang||'es').slice(0,2);
+  var TT={en:{b:'Share',wa:'WhatsApp',co:'Copy link',mas:'More options…',ok:'Link copied',cp:'Copy this link:',de:'Share'},
+          fr:{b:'Partager',wa:'WhatsApp',co:'Copier le lien',mas:'Plus d’options…',ok:'Lien copié',cp:'Copiez ce lien :',de:'Partager'},
+          it:{b:'Condividi',wa:'WhatsApp',co:'Copia il link',mas:'Altre opzioni…',ok:'Link copiato',cp:'Copi questo link:',de:'Condividi'},
+          es:{b:'Compartir',wa:'WhatsApp',co:'Copiar enlace',mas:'Más opciones…',ok:'Enlace copiado',cp:'Copie este enlace:',de:'Compartir'}};
+  var T=TT[L]||TT.es;
   var base=function(){return location.origin+location.pathname};
 
   /* Botón en cada sección con id */

@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ignacio Porrini//Agenda Nautica Uruguay//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calendrier nautique de l'Uruguay
+X-WR-TIMEZONE:America/Montevideo
+X-WR-CALDESC:Régates de club\, stages d'été\, anniversaires et championn
+ ats de la voile uruguayenne. Chaque événement avec sa source.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nyc-jornadas-ilca-sunfish-windsurf-2026-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Journées ILCA\, Sunfish\, planche à voile et voile à handicap ·
+  Nautilus
+LOCATION:Nautilus Yachting Club\, Rambla Gandhi 530\, Punta Carretas\, Mont
+ evideo
+DESCRIPTION:Deux journées ouvertes aux membres et aux non-membres pour dé
+ couvrir et essayer l'ILCA\, le Sunfish\, la planche à voile et la voile 
+ à handicap. Samedi et dimanche\, de 10 h à 16 h. Renseignements : servic
+ e nautique du Nautilus\, nautica@nyc.com.uy ou WhatsApp +598 95 661 207.\n
+ Organisateur: Nautilus Yachting Club\nSource: Afiche del Nautilus Yachting
+  Club (diciembre 2026) – https://nyc.com.uy/\nCalendrier: https://navega
+ uy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://nyc.com.uy/
+CATEGORIES:Événement
+END:VEVENT
+BEGIN:VEVENT
+UID:estacada-festival-2026-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Régate festive du 86ᵉ anniversaire · Club Náutico y Pesca La E
+ stacada
+LOCATION:Club Náutico y Pesca La Estacada\, Punta Carretas\, Montevideo
+DESCRIPTION:Régate festive pour les 86 ans du club. Horaire\, parcours et 
+ inscription à confirmer auprès du club (tél. +598 2711 9075).\nOrganisa
+ teur: Club Náutico y Pesca La Estacada\nSource: Afiche oficial del club (
+ Instagram @clublaestacada) – https://instagram.com/clublaestacada\nCalen
+ drier: https://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://instagram.com/clublaestacada
+CATEGORIES:Régate de club
+END:VEVENT
+BEGIN:VEVENT
+UID:sudestada-colonia-2026-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270227
+SUMMARY:Stage de vacances · Club Náutico Sudestada
+LOCATION:Club Náutico Sudestada\, Bahía Grande\, La Paloma\, Rocha
+DESCRIPTION:Pour les enfants et adolescents de 5 à 17 ans\, le matin ou l'
+ après-midi : voile\, kayak\, SUP\, jeux de plage et initiation à l'eau. 
+ Dates : 21\, 22\, 23\, 28\, 29 et 30 décembre\, puis du 4 janvier au 26 f
+ évrier. Réduction pour les frères et sœurs \; ouvert aux membres et no
+ n-membres. Inscription par le formulaire du site du club \; renseignements
+  au +598 99 155 868\, +598 92 374 320 ou cnsudestada@gmail.com.\nOrganisat
+ eur: Club Náutico Sudestada\nSource: Club Náutico Sudestada – https://
+ www.cnsudestada.uy/colonia_de_vacaciones/\nCalendrier: https://navegauy.gi
+ thub.io/fr/docencia-de-vela.html#agenda
+URL:https://www.cnsudestada.uy/colonia_de_vacaciones/
+CATEGORIES:Stage d'été
+END:VEVENT
+BEGIN:VEVENT
+UID:match-race-series-pde-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270107
+SUMMARY:Match Race Series 2027 · Punta del Este
+LOCATION:Parada 10\, plage Mansa\, Punta del Este
+DESCRIPTION:Régates en match race (deux bateaux l'un contre l'autre)\, sur
+  Laser. Phase qualificative aux points\, puis phase à élimination direct
+ e dès les quarts de finale. Inscription des équipes par WhatsApp au +598
+  92 139 019.\nOrganisateur: Match Race Series\nSource: Afiche de la organi
+ zación – https://navegauy.github.io/agenda/afiches/match-race-series-20
+ 27.jpg\nCalendrier: https://navegauy.github.io/fr/docencia-de-vela.html#ag
+ enda
+URL:https://navegauy.github.io/agenda/afiches/match-race-series-2027.jpg
+CATEGORIES:Championnat
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-colonia-q1-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270116
+SUMMARY:Stage de voile d'été · 1ʳᵉ quinzaine
+LOCATION:Nautilus Yachting Club\, Montevideo
+DESCRIPTION:De 4 à 11 ans. Créneaux de 9 h à 13 h\, de 14 h à 18 h ou j
+ ournée complète. Renseignements : administracion@nyc.com.uy ou WhatsApp 
+ +598 98 665 202.\nOrganisateur: Nautilus Yachting Club\nSource: nyc.com.uy
+  – https://www.nyc.com.uy/colonia-nautica-de-verano-2027/\nCalendrier: h
+ ttps://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
+CATEGORIES:Stage d'été
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-colonia-q2-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270130
+SUMMARY:Stage de voile d'été · 2ᵉ quinzaine
+LOCATION:Nautilus Yachting Club\, Montevideo
+DESCRIPTION:De 4 à 11 ans. Créneaux de 9 h à 13 h\, de 14 h à 18 h ou j
+ ournée complète.\nOrganisateur: Nautilus Yachting Club\nSource: nyc.com.
+ uy – https://www.nyc.com.uy/colonia-nautica-de-verano-2027/\nCalendrier:
+  https://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
+CATEGORIES:Stage d'été
+END:VEVENT
+BEGIN:VEVENT
+UID:rcas-2027-bapde-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Rolex Circuito Atlántico Sur 2027 · Course Buenos Aires – Punta
+  del Este
+LOCATION:Buenos Aires – Punta del Este (arrivée à Punta del Este\, Mald
+ onado)
+DESCRIPTION:Course au large qui ouvre le Rolex Circuito Atlántico Sur 2027
+ . Horaires et inscription sur le site du circuit.\nOrganisateur: Rolex Cir
+ cuito Atlántico Sur (oficina de regatas en el Yacht Club Argentino)\nSour
+ ce: rcas.org.ar – https://rcas.org.ar/\nCalendrier: https://navegauy.git
+ hub.io/fr/docencia-de-vela.html#agenda
+URL:https://rcas.org.ar/
+CATEGORIES:Championnat
+END:VEVENT
+BEGIN:VEVENT
+UID:rcas-2027-pde-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:Rolex Circuito Atlántico Sur 2027 · Régates à Punta del Este
+LOCATION:Punta del Este\, Maldonado
+DESCRIPTION:25/01 circuit de La Barra · 26 et 27/01 parcours au vent-sous 
+ le vent · 28/01 tour de l'île Gorriti et remise des prix.\nOrganisateur:
+  Rolex Circuito Atlántico Sur (oficina de regatas en el Yacht Club Argent
+ ino)\nSource: rcas.org.ar – https://rcas.org.ar/\nCalendrier: https://na
+ vegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://rcas.org.ar/
+CATEGORIES:Championnat
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-colonia-q3-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:Stage de voile d'été · 3ᵉ quinzaine
+LOCATION:Nautilus Yachting Club\, Montevideo
+DESCRIPTION:De 4 à 11 ans. Créneaux de 9 h à 13 h\, de 14 h à 18 h ou j
+ ournée complète.\nOrganisateur: Nautilus Yachting Club\nSource: nyc.com.
+ uy – https://www.nyc.com.uy/colonia-nautica-de-verano-2027/\nCalendrier:
+  https://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
+CATEGORIES:Stage d'été
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-colonia-q4-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270227
+SUMMARY:Stage de voile d'été · 4ᵉ quinzaine
+LOCATION:Nautilus Yachting Club\, Montevideo
+DESCRIPTION:De 4 à 11 ans. Créneaux de 9 h à 13 h\, de 14 h à 18 h ou j
+ ournée complète.\nOrganisateur: Nautilus Yachting Club\nSource: nyc.com.
+ uy – https://www.nyc.com.uy/colonia-nautica-de-verano-2027/\nCalendrier:
+  https://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
+CATEGORIES:Stage d'été
+END:VEVENT
+BEGIN:VEVENT
+UID:acal-regata-akrata-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Régate Ákrata · ACAL
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, plage de Ma
+ lvín\, Montevideo
+DESCRIPTION:Régate du calendrier 2026/27 de l'ACAL. Horaires et inscriptio
+ n à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839
+ .\nOrganisateur: ACAL Náutico Club\nSource: ACAL Náutico Club\, calendar
+ io de regatas 2026/27 – https://clubacal.org.uy/calendario-de-regatas/\n
+ Calendrier: https://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://clubacal.org.uy/calendario-de-regatas/
+CATEGORIES:Régate de club
+END:VEVENT
+BEGIN:VEVENT
+UID:snipe-sudam-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270329
+SUMMARY:Championnat d'Amérique du Sud de Snipe 2027
+LOCATION:Yacht Club Uruguayo\, port du Buceo\, Montevideo
+DESCRIPTION:Championnat sud-américain de la classe Snipe à Montevideo.\nO
+ rganisateur: Yacht Club Uruguayo\nSource: Viramos – https://viramos.com/
+ snipe-south-american-championship-2027-2027\nCalendrier: https://navegauy.
+ github.io/fr/docencia-de-vela.html#agenda
+URL:https://viramos.com/snipe-south-american-championship-2027-2027
+CATEGORIES:Championnat
+END:VEVENT
+BEGIN:VEVENT
+UID:meseta-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270328
+SUMMARY:78ᵉ Régate Meseta de Artigas
+LOCATION:Paysandú\, fleuve Uruguay
+DESCRIPTION:Régate traditionnelle du fleuve Uruguay. Parcours\, classes et
+  inscription sur le site de la régate.\nOrganisateur: Yacht Club Paysand
+ ú\nSource: regatameseta.uy – https://www.regatameseta.uy/\nCalendrier: 
+ https://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://www.regatameseta.uy/
+CATEGORIES:Régate de club
+END:VEVENT
+BEGIN:VEVENT
+UID:acal-regata-cocles-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:Régate Cocles · ACAL
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, plage de Ma
+ lvín\, Montevideo
+DESCRIPTION:Régate du calendrier 2026/27 de l'ACAL. Horaires et inscriptio
+ n à confirmer auprès du club : admclub@clubacal.org.uy ou +598 2619 4839
+ .\nOrganisateur: ACAL Náutico Club\nSource: ACAL Náutico Club\, calendar
+ io de regatas 2026/27 – https://clubacal.org.uy/calendario-de-regatas/\n
+ Calendrier: https://navegauy.github.io/fr/docencia-de-vela.html#agenda
+URL:https://clubacal.org.uy/calendario-de-regatas/
+CATEGORIES:Régate de club
+END:VEVENT
+BEGIN:VEVENT
+UID:acal-regata-aniversario-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:Régate anniversaire de l'ACAL
+LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, plage de Ma
+ lvín\, Montevideo
+DESCRIPTION:Régate anniversaire du club\, au calendrier 2026/27 de l'ACAL.
+  Horaires et inscription à confirmer auprès du club : admclub@clubacal.o
+ rg.uy ou +598 2619 4839.\nOrganisateur: ACAL Náutico Club\nSource: ACAL N
+ áutico Club\, calendario de regatas 2026/27 – https://clubacal.org.uy/c
+ alendario-de-regatas/\nCalendrier: https://navegauy.github.io/fr/docencia-
+ de-vela.html#agenda
+URL:https://clubacal.org.uy/calendario-de-regatas/
+CATEGORIES:Régate de club
+END:VEVENT
+BEGIN:VEVENT
+UID:sail-mvd-2027-fr@navegauy.github.io
+DTSTAMP:20261208T104044Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270815
+SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
+LOCATION:Port de Montevideo
+DESCRIPTION:Rassemblement des grands voiliers-écoles des marines des Amér
+ iques. Déclaré d'intérêt national.\nOrganisateur: Armada Nacional\nSou
+ rce: Resolución de Presidencia (PDF) – https://medios.presidencia.gub.u
+ y/legal/2026/resoluciones/09/mdn_336.pdf\nCalendrier: https://navegauy.git
+ hub.io/fr/docencia-de-vela.html#agenda
+URL:https://medios.presidencia.gub.uy/legal/2026/resoluciones/09/mdn_336.pd
+ f
+CATEGORIES:Événement
+END:VEVENT
+END:VCALENDAR

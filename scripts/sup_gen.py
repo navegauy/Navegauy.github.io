@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-"""Genera sup.html (español) y en/sup.html (inglés) de Navegauy. Uso: python3 sup_gen.py <raiz del repo>"""
+"""Genera sup.html (español), en/sup.html (inglés), fr/sup.html (francés) e it/sup.html (italiano) de Navegauy.
+Uso: python3 sup_gen.py <raiz del repo>. Los textos en francés e italiano están en sup_i18n.py."""
 import json, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from sup_i18n import FR, IT
 
 raiz = pathlib.Path(sys.argv[1])
 
@@ -152,6 +155,9 @@ T = {
  ),
 }
 
+T["fr"] = FR
+T["it"] = IT
+
 CSS = r"""
 :root{--bg:#EEF3F2;--grid:#DDE6E4;--surface:#FFFFFF;--ink:#10262B;--muted:#4D6469;--line:#C7D5D3;--sea:#0E4F73;--sea-ink:#FFFFFF;--buoy:#1F7A4D;--buoy-bg:#E2F2E8;--flag:#B45309;--flag-bg:#FDF0E1;--red:#B42318;--red-bg:#FCE8E6;
 --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
@@ -164,7 +170,9 @@ h2{font:700 1.6rem/1.1 var(--display);margin:0 0 8px}
 p{margin:0}a{color:var(--sea)}
 .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .top a{font-weight:700;text-decoration:none}
-.lang{margin-left:auto;font:600 14px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;padding:6px 12px;text-decoration:none}
+.langs{margin-left:auto;display:flex;gap:4px}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font:500 13px var(--mono);letter-spacing:.05em;border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;text-decoration:none}
+.langs a[aria-current]{background:var(--buoy-bg);color:var(--buoy);border-color:var(--buoy)}
 .lede{font-size:1.1rem;color:var(--muted)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
@@ -195,8 +203,12 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
 
 def pagina(k):
     t = T[k]
-    en = k == "en"
-    playas = [[p[0], p[2] if en else p[1], p[3], p[4], p[5]] for p in PLAYAS]
+    en = k != "es"  # en un subdirectorio (/en/, /fr/, /it/)
+    playas = [[p[0], p[2] if k == "en" else p[1], p[3], p[4], p[5]] for p in PLAYAS]
+    B = "https://navegauy.github.io/"
+    pre = "../" if en else ""
+    langs = "".join(f'<a href="{pre}{"" if c == "es" else c + "/"}sup.html" hreflang="{c}" lang="{c}" title="{n}"{' aria-current="page"' if c == k else ""}>{c.upper()}</a>' for c, n in [("es", "Español"), ("en", "English"), ("fr", "Français"), ("it", "Italiano")])
+    aria = {"es": "Idioma", "en": "Language", "fr": "Langue", "it": "Lingua"}[k]
     opts = "".join(f'<option value="{p[0]}">{p[1]}</option>' for p in playas)
     pills = "".join(f'<span class="pill">{x}</span>' for x in t["eq_pills"])
     li = lambda xs: "".join(f"<li>{x}</li>" for x in xs)
@@ -214,6 +226,8 @@ def pagina(k):
 <link rel="canonical" href="{t['url']}">
 <link rel="alternate" hreflang="es" href="{alt_es}">
 <link rel="alternate" hreflang="en" href="{alt_en}">
+<link rel="alternate" hreflang="fr" href="{B}fr/sup.html">
+<link rel="alternate" hreflang="it" href="{B}it/sup.html">
 <link rel="alternate" hreflang="x-default" href="{alt_es}">
 <meta property="og:title" content="{t['title']}">
 <meta property="og:description" content="{t['desc']}">
@@ -232,7 +246,7 @@ def pagina(k):
 </head>
 <body>
 <div class="wrap">
-  <div class="topbar"><a class="marca" href="{t['home']}"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><a class="lang" href="{t['other']}" hreflang="{t['otherlang']}" lang="{t['otherlang']}">{t['othername']}</a></div>
+  <div class="topbar"><a class="marca" href="{t['home']}"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><nav class="langs" aria-label="{aria}">{langs}</nav></div>
   <header><h1>{t['h1']}</h1><p class="lede">{t['lede']}</p></header>
 
   <section class="card" id="equipo"><h2>{t['eq_h']}</h2><div class="pills">{pills}</div><ul>{li(t['eq'])}</ul><p class="small" style="margin-top:10px">{t['eq_src']}</p></section>
@@ -275,7 +289,7 @@ def pagina(k):
 <script>
 const T={J};
 const PL={json.dumps(playas, ensure_ascii=False)};
-const PTS=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'].map(x=>{json.dumps(not en)}?x.replace(/W/g,'O'):x);
+const PTS=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'].map(x=>{json.dumps(k != 'en')}?x.replace(/W/g,'O'):x);
 const $=id=>document.getElementById(id);
 let modo='auto',auto=null,dirM='agua';const LS={{get(k){{try{{return localStorage.getItem(k)}}catch(e){{return null}}}},set(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}}}}};
 function clasif(desde,mira){{const tierra=(mira+180)%360;let d=Math.abs(desde-tierra)%360;if(d>180)d=360-d;return d<=60?'tierra':d>=120?'agua':'lado'}}
@@ -344,4 +358,7 @@ carta();cargar();
 
 (raiz / "sup.html").write_text(pagina("es"), encoding="utf-8")
 (raiz / "en" / "sup.html").write_text(pagina("en"), encoding="utf-8")
+for k in ("fr", "it"):
+    (raiz / k).mkdir(exist_ok=True)
+    (raiz / k / "sup.html").write_text(pagina(k), encoding="utf-8")
 print("ok")

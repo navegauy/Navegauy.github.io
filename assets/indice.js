@@ -5,8 +5,12 @@
   var wrap=document.querySelector('body>.wrap');
   var secs=wrap?Array.prototype.slice.call(wrap.querySelectorAll('section[id]')):[];
   if(!wrap||secs.length<3)return;
-  var en=(document.documentElement.lang||'es').slice(0,2)==='en';
-  var T=en?{t:'On this page',b:'Contents',c:'Close contents',a:'↑ Back to top'}:{t:'En esta página',b:'Índice',c:'Cerrar índice',a:'↑ Volver arriba'};
+  var L=(document.documentElement.lang||'es').slice(0,2);
+  var TT={en:{t:'On this page',b:'Contents',c:'Close contents',a:'↑ Back to top'},
+          fr:{t:'Sur cette page',b:'Sommaire',c:'Fermer le sommaire',a:'↑ Haut de page'},
+          it:{t:'In questa pagina',b:'Indice',c:'Chiudi l’indice',a:'↑ Torna su'},
+          es:{t:'En esta página',b:'Índice',c:'Cerrar índice',a:'↑ Volver arriba'}};
+  var T=TT[L]||TT.es;
 
   var cortas={};
   document.querySelectorAll('nav.quick a[href^="#"]').forEach(function(a){

@@ -33,3 +33,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .menu-compartir a:hover,.menu-compartir button:hover{background:var(--buoy-bg)}
 .aviso-compartir{position:fixed;left:50%;bottom:max(76px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:31;background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 16px;font:600 14px var(--body)}
 .card.resaltado,.card:target{outline:3px solid var(--buoy);outline-offset:2px}
+
+/* Selector de idiomas (ES · EN · FR · IT) */
+.langs{margin-left:auto;display:flex;gap:4px}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font:500 13px var(--mono);letter-spacing:.05em;border:1px solid var(--line);background:var(--surface);color:var(--sea);border-radius:999px;text-decoration:none}
+.langs a[aria-current]{background:var(--buoy-bg);color:var(--buoy);border-color:var(--buoy)}
