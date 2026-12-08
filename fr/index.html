@@ -81,31 +81,30 @@ footer{font-size:13px;color:var(--muted);text-align:center;border-top:1px solid 
     <p class="lede">Toute la voile de l'Uruguay en un seul endroit : où apprendre, quand régater et comment aller sur l'eau.</p>
     <div class="cta">
       <a class="btn primary" href="#agenda">Voir le calendrier</a>
-      <a class="btn ghost" href="../docencia-de-vela.html#escuelas">Je veux apprendre la voile</a>
+      <a class="btn ghost" href="docencia-de-vela.html#escuelas">Je veux apprendre la voile</a>
     </div>
   </header>
 
   <section id="secciones" aria-label="Sections">
     <div class="grid">
-      <a class="tile" href="../docencia-de-vela.html#escuelas"><span class="ic">⛵</span><h3>Apprendre</h3><p>Écoles par région, stages d’été et permis bateau (Brevet).</p></a>
-      <a class="tile" href="../sup.html"><span class="ic">🏄</span><h3>SUP <span class="tag">nouveau</span></h3><p>Guide pour débuter et vent actuel sur votre plage.</p></a>
-      <a class="tile" href="../docencia-de-vela.html#agenda"><span class="ic">📅</span><h3>Calendrier</h3><p>Régates, anniversaires et championnats, avec un agenda pour votre téléphone.</p></a>
-      <a class="tile" href="../docencia-de-vela.html#campeonatos"><span class="ic">🏁</span><h3>Régater</h3><p>Championnats, classes actives et où trouver les résultats.</p></a>
-      <a class="tile docencia" href="../docencia-de-vela.html"><span class="ic">🧭</span><h3>Docencia de Vela <span class="tag">pour les moniteurs</span></h3><p>Réseau de moniteurs de voile, outils gratuits et offres d’emploi.</p></a>
-      <a class="tile" href="../docencia-de-vela.html#aniversarios"><span class="ic">⚓</span><h3>Clubs</h3><p>Anniversaires, contacts et un kit gratuit pour les clubs.</p></a>
-      <a class="tile" href="../docencia-de-vela.html#tiendas"><span class="ic">🛒</span><h3>Boutiques et services</h3><p>Bateaux, équipement, gilets et voileries.</p></a>
+      <a class="tile" href="docencia-de-vela.html#escuelas"><span class="ic">⛵</span><h3>Apprendre</h3><p>Écoles par région, stages d’été et permis bateau (Brevet).</p></a>
+      <a class="tile" href="sup.html"><span class="ic">🏄</span><h3>SUP <span class="tag">nouveau</span></h3><p>Guide pour débuter et vent actuel sur votre plage.</p></a>
+      <a class="tile" href="docencia-de-vela.html#agenda"><span class="ic">📅</span><h3>Calendrier</h3><p>Régates, anniversaires et championnats, avec un agenda pour votre téléphone.</p></a>
+      <a class="tile" href="docencia-de-vela.html#campeonatos"><span class="ic">🏁</span><h3>Régater</h3><p>Championnats, classes actives et où trouver les résultats.</p></a>
+      <a class="tile docencia" href="docencia-de-vela.html"><span class="ic">🧭</span><h3>Docencia de Vela <span class="tag">pour les moniteurs</span></h3><p>Réseau de moniteurs de voile, outils gratuits et offres d’emploi.</p></a>
+      <a class="tile" href="docencia-de-vela.html#aniversarios"><span class="ic">⚓</span><h3>Clubs</h3><p>Anniversaires, contacts et un kit gratuit pour les clubs.</p></a>
+      <a class="tile" href="docencia-de-vela.html#tiendas"><span class="ic">🛒</span><h3>Boutiques et services</h3><p>Bateaux, équipement, gilets et voileries.</p></a>
     </div>
-    <p class="note">Les pages détaillées sont pour l’instant en espagnol et en anglais ; la version française arrive très bientôt. <a href="../en/docencia-de-vela.html">Version anglaise</a></p>
   </section>
 
   <section id="agenda">
     <h2>Prochaines dates</h2>
     <div class="events" id="proximas"><p class="note">Chargement des dates…</p></div>
-    <p class="note"><a href="../docencia-de-vela.html#agenda">Voir tout le calendrier</a></p>
+    <p class="note"><a href="docencia-de-vela.html#agenda">Voir tout le calendrier</a></p>
     <div class="sub">
       <h3>Les dates sur votre téléphone</h3>
       <p class="note">Abonnez-vous une fois et chaque nouvelle régate apparaît toute seule dans Google Agenda ou sur votre iPhone.</p>
-      <div class="cta"><a class="btn primary" href="../docencia-de-vela.html#agenda">📅 S’abonner</a></div>
+      <div class="cta"><a class="btn primary" href="docencia-de-vela.html#agenda">📅 S’abonner</a></div>
     </div>
   </section>
 
@@ -120,7 +119,7 @@ fetch('../agenda/eventos.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   const f=e=>{const a=e.inicio.split('-'),b=(e.fin||e.inicio).split('-');const d1=+a[2],d2=+b[2];
     return a[1]===b[1]?`${d1}${d2!==d1?'–'+d2:''}<small>${M[+a[1]-1]}</small>`:`${d1}<small>${M[+a[1]-1]}</small>`};
   document.getElementById('proximas').innerHTML=ev.length?ev.map(e=>`<div class="ev"><div class="date">${f(e)}</div><div><h3>${esc((e.fr&&e.fr.titulo)||e.titulo)}</h3><p>${esc((e.fr&&e.fr.lugar)||e.lugar)}</p></div></div>`).join(''):'<p class="note">Aucune date pour le moment.</p>';
-}).catch(()=>{document.getElementById('proximas').innerHTML='<p class="note">Le calendrier n’a pas pu être chargé. <a href="../docencia-de-vela.html#agenda">Voir le calendrier</a></p>'});
+}).catch(()=>{document.getElementById('proximas').innerHTML='<p class="note">Le calendrier n’a pas pu être chargé. <a href="docencia-de-vela.html#agenda">Voir le calendrier</a></p>'});
 </script>
 </body>
 </html>

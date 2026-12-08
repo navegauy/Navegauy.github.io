@@ -78,8 +78,8 @@ Componente común para las páginas largas (Docencia de Vela y SUP, en los dos i
 
 ## 8. Contenido dinámico
 
-- **Agenda:** los datos están en `agenda/eventos.json`; `agenda/generar_ics.py` arma `agenda-nautica.ics` y `agenda-nautica-en.ics`. La agenda solo muestra lo que viene; lo que ya pasó no se ve a primera vista.
-- **SUP:** `scripts/sup_gen.py` genera `sup.html` y `en/sup.html`. Hay que editar el generador, nunca el HTML generado, y volver a correrlo con `python3 scripts/sup_gen.py .`.
+- **Agenda:** los datos están en `agenda/eventos.json`; `agenda/generar_ics.py` arma `agenda-nautica.ics`, `agenda-nautica-en.ics`, `agenda-nautica-fr.ics` y `agenda-nautica-it.ics`. La agenda solo muestra lo que viene; lo que ya pasó no se ve a primera vista.
+- **SUP:** `scripts/sup_gen.py` genera `sup.html`, `en/sup.html`, `fr/sup.html` e `it/sup.html` (textos en francés e italiano en `scripts/sup_i18n.py`). Hay que editar el generador, nunca el HTML generado, y volver a correrlo con `python3 scripts/sup_gen.py .`.
 
 ## 9. Revisión de experiencia de usuario (3/12/2026)
 
@@ -98,3 +98,4 @@ Revisión hecha en escritorio (1366 × 768), tableta (1024 × 768), celular apai
 **Ideas para más adelante:**
 - Dar `id` y botón de compartir a las fichas fijas (aniversarios, formación y tiendas).
 - Pasar a `assets/base.css` el resto de los estilos repetidos (títulos, fichas, etiquetas) cuando se sume otra página.
+- **Docencia de Vela en francés e italiano:** `scripts/docencia_fr_it.py` genera `fr/` e `it/docencia-de-vela.html` desde la versión en inglés, con las traducciones de `scripts/docencia_i18n_a.py`, `_b.py` y `_c.py`, y pone el selector de idiomas en las cuatro versiones. Cuando cambia la página en inglés, se agrega la traducción del texto nuevo y se vuelve a correr; el script avisa si algún texto no se encontró.
