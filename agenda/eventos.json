@@ -211,6 +211,32 @@
       }
     },
     {
+      "id": "ycpe-heber-ansorena-2027",
+      "titulo": "Premio Heber Ansorena · ILCA · YCPE",
+      "inicio": "2027-01-02",
+      "fin": "2027-01-03",
+      "lugar": "Yacht Club Punta del Este, Punta del Este, Maldonado",
+      "tipo": "Regata de club",
+      "organiza": "Yacht Club Punta del Este",
+      "detalle": "Dos jornadas de regatas para la clase ILCA en la bahía de Punta del Este.",
+      "fuente": {
+        "nombre": "Programa de regatas temporada 2027 del YCPE (Optimist e ILCA)",
+        "url": "https://www.ycpe.org.uy"
+      },
+      "en": {
+        "titulo": "Heber Ansorena Trophy · ILCA · YCPE",
+        "detalle": "Two days of racing for the ILCA class in Punta del Este bay."
+      },
+      "fr": {
+        "titulo": "Prix Heber Ansorena · ILCA · YCPE",
+        "detalle": "Deux journées de régates pour la série ILCA dans la baie de Punta del Este."
+      },
+      "it": {
+        "titulo": "Premio Heber Ansorena · ILCA · YCPE",
+        "detalle": "Due giornate di regate per la classe ILCA nella baia di Punta del Este."
+      }
+    },
+    {
       "id": "match-race-series-pde-2027",
       "titulo": "Match Race Series 2027 · Punta del Este",
       "inicio": "2027-01-03",
@@ -263,6 +289,31 @@
       "it": {
         "titulo": "Campo estivo di vela · 1ª quindicina",
         "detalle": "Dai 4 agli 11 anni. Turni dalle 9 alle 13, dalle 14 alle 18 o giornata intera. Informazioni: administracion@nyc.com.uy o WhatsApp +598 98 665 202."
+      }
+    },
+    {
+      "id": "ycpe-multiclase-sura-2027",
+      "titulo": "Regata Multiclase Seguros SURA · YCPE",
+      "inicio": "2027-01-09",
+      "lugar": "Yacht Club Punta del Este, Punta del Este, Maldonado",
+      "tipo": "Regata de club",
+      "organiza": "Yacht Club Punta del Este",
+      "detalle": "Regata anual de varias clases; en el programa del club figura para Optimist e ILCA.",
+      "fuente": {
+        "nombre": "Programa de regatas temporada 2027 del YCPE (Optimist e ILCA)",
+        "url": "https://www.ycpe.org.uy"
+      },
+      "en": {
+        "titulo": "Seguros SURA Multiclass Regatta · YCPE",
+        "detalle": "Annual multiclass regatta; the club programme lists it for Optimist and ILCA."
+      },
+      "fr": {
+        "titulo": "Régate multiséries Seguros SURA · YCPE",
+        "detalle": "Régate annuelle multiséries ; le programme du club la prévoit pour les Optimist et les ILCA."
+      },
+      "it": {
+        "titulo": "Regata multiclasse Seguros SURA · YCPE",
+        "detalle": "Regata annuale multiclasse; il programma del club la prevede per Optimist e ILCA."
       }
     },
     {
@@ -346,6 +397,32 @@
       }
     },
     {
+      "id": "ycpe-ernesto-de-francesco-2027",
+      "titulo": "Premio Ernesto De Francesco · Optimist · YCPE",
+      "inicio": "2027-01-30",
+      "fin": "2027-01-31",
+      "lugar": "Yacht Club Punta del Este, Punta del Este, Maldonado",
+      "tipo": "Regata de club",
+      "organiza": "Yacht Club Punta del Este",
+      "detalle": "Fin de semana de regatas para la clase Optimist.",
+      "fuente": {
+        "nombre": "Programa de regatas temporada 2027 del YCPE (Optimist e ILCA)",
+        "url": "https://www.ycpe.org.uy"
+      },
+      "en": {
+        "titulo": "Ernesto De Francesco Trophy · Optimist · YCPE",
+        "detalle": "A weekend of racing for the Optimist class."
+      },
+      "fr": {
+        "titulo": "Prix Ernesto De Francesco · Optimist · YCPE",
+        "detalle": "Un week-end de régates pour la série Optimist."
+      },
+      "it": {
+        "titulo": "Premio Ernesto De Francesco · Optimist · YCPE",
+        "detalle": "Un fine settimana di regate per la classe Optimist."
+      }
+    },
+    {
       "id": "acal-campeonato-2027-01",
       "titulo": "Campeonato ACAL 2026/27 · fecha de enero",
       "inicio": "2027-01-31",
@@ -397,6 +474,58 @@
       "it": {
         "titulo": "Campo estivo di vela · 3ª quindicina",
         "detalle": "Dai 4 agli 11 anni. Turni dalle 9 alle 13, dalle 14 alle 18 o giornata intera."
+      }
+    },
+    {
+      "id": "ycpe-premio-aniversario-2027",
+      "titulo": "Premio Aniversario Yacht Club Punta del Este · ILCA",
+      "inicio": "2027-02-06",
+      "fin": "2027-02-07",
+      "lugar": "Yacht Club Punta del Este, Punta del Este, Maldonado",
+      "tipo": "Regata de club",
+      "organiza": "Yacht Club Punta del Este",
+      "detalle": "Regatas de la clase ILCA por el aniversario del club, fundado en febrero de 1924.",
+      "fuente": {
+        "nombre": "Programa de regatas temporada 2027 del YCPE (Optimist e ILCA)",
+        "url": "https://www.ycpe.org.uy"
+      },
+      "en": {
+        "titulo": "Yacht Club Punta del Este Anniversary Trophy · ILCA",
+        "detalle": "ILCA class races for the anniversary of the club, founded in February 1924."
+      },
+      "fr": {
+        "titulo": "Prix Anniversaire du Yacht Club Punta del Este · ILCA",
+        "detalle": "Régates de la série ILCA pour l'anniversaire du club, fondé en février 1924."
+      },
+      "it": {
+        "titulo": "Premio Anniversario Yacht Club Punta del Este · ILCA",
+        "detalle": "Regate della classe ILCA per l'anniversario del club, fondato nel febbraio 1924."
+      }
+    },
+    {
+      "id": "audo-1-ycpe-2027",
+      "titulo": "AUDO 1 · Selectivo Mundial y Norteamericano de Optimist",
+      "inicio": "2027-02-13",
+      "fin": "2027-02-16",
+      "lugar": "Yacht Club Punta del Este, Punta del Este, Maldonado",
+      "tipo": "Campeonato",
+      "organiza": "Yacht Club Punta del Este",
+      "detalle": "Primera etapa del selectivo uruguayo de Optimist para los campeonatos Mundial y Norteamericano.",
+      "fuente": {
+        "nombre": "Programa de regatas temporada 2027 del YCPE (Optimist e ILCA)",
+        "url": "https://www.ycpe.org.uy"
+      },
+      "en": {
+        "titulo": "AUDO 1 · Optimist World and North American Trials",
+        "detalle": "First stage of the Uruguayan Optimist trials for the World and North American Championships."
+      },
+      "fr": {
+        "titulo": "AUDO 1 · Sélection Optimist pour les Mondiaux et le Nord-Américain",
+        "detalle": "Première étape de la sélection uruguayenne en Optimist pour les championnats du monde et nord-américain."
+      },
+      "it": {
+        "titulo": "AUDO 1 · Selezione Optimist per Mondiale e Nordamericano",
+        "detalle": "Prima tappa della selezione uruguaiana Optimist per i campionati Mondiale e Nordamericano."
       }
     },
     {
