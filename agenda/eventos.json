@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-14",
   "eventos": [
     {
       "id": "estacada-86",
@@ -314,6 +314,32 @@
       "it": {
         "titulo": "Regata multiclasse Seguros SURA · YCPE",
         "detalle": "Regata annuale multiclasse; il programma del club la prevede per Optimist e ILCA."
+      }
+    },
+    {
+      "id": "semana-clasicos-pde-2027",
+      "titulo": "Semana de Clásicos Punta del Este 2027",
+      "inicio": "2027-01-17",
+      "fin": "2027-01-21",
+      "lugar": "Punta del Este, Maldonado",
+      "tipo": "Campeonato",
+      "organiza": "Yacht Club Argentino",
+      "detalle": "Semana de regatas para veleros clásicos, vintage, Spirit of Tradition y Classic IOR. Aviso de regata, programa de actividades e inscripción en Viramos.",
+      "fuente": {
+        "nombre": "Viramos",
+        "url": "https://viramos.com/semana-de-clasicos-punta-del-este-2027"
+      },
+      "en": {
+        "titulo": "Punta del Este Classic Yacht Week 2027",
+        "detalle": "A week of racing for classic and vintage yachts, Spirit of Tradition and Classic IOR. Notice of race, programme of activities and registration on Viramos."
+      },
+      "fr": {
+        "titulo": "Semaine des voiliers classiques de Punta del Este 2027",
+        "detalle": "Une semaine de régates pour voiliers classiques et vintage, Spirit of Tradition et Classic IOR. Avis de course, programme des activités et inscriptions sur Viramos."
+      },
+      "it": {
+        "titulo": "Settimana delle barche d'epoca di Punta del Este 2027",
+        "detalle": "Una settimana di regate per barche classiche e d'epoca, Spirit of Tradition e Classic IOR. Bando di regata, programma delle attività e iscrizioni su Viramos."
       }
     },
     {
