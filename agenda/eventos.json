@@ -182,6 +182,32 @@
       }
     },
     {
+      "id": "la-flotante-5-anios",
+      "titulo": "5 años de La Flotante · Escuela Náutica Sustentable",
+      "inicio": "2026-12-19",
+      "fin": "2026-12-20",
+      "lugar": "La Flotante, Arroyo Solís Grande",
+      "tipo": "Aniversario",
+      "organiza": "La Flotante · Escuela Náutica Sustentable",
+      "detalle": "Dos jornadas gratuitas por el quinto aniversario de la escuela. Sábado 19 a las 14:00: lanzamiento del Plan Piloto de Turismo Regenerativo con la Red Socioambiental de Jaureguiberry. Domingo 20 a las 10:00: lanzamiento de la campaña de educación ambiental «Cuenca Viva», desde la Mesa por los Humedales de Solís Grande. Cupos limitados, con reserva por WhatsApp al 091 963 127.",
+      "fuente": {
+        "nombre": "Instagram @la.flotante",
+        "url": "https://www.instagram.com/p/Dg8fDKgD5VV/"
+      },
+      "en": {
+        "titulo": "La Flotante turns 5 · Sustainable Nautical School",
+        "detalle": "Two free days for the school's fifth anniversary. Saturday 19 at 2 pm: launch of the Regenerative Tourism Pilot Plan with the Jaureguiberry Socio-environmental Network. Sunday 20 at 10 am: launch of the \"Cuenca Viva\" environmental education campaign, from the Solís Grande Wetlands Roundtable. Limited places; book via WhatsApp on +598 91 963 127."
+      },
+      "fr": {
+        "titulo": "Les 5 ans de La Flotante · École nautique durable",
+        "detalle": "Deux journées gratuites pour le cinquième anniversaire de l'école. Samedi 19 à 14 h : lancement du plan pilote de tourisme régénératif avec le Réseau socio-environnemental de Jaureguiberry. Dimanche 20 à 10 h : lancement de la campagne d'éducation à l'environnement « Cuenca Viva », par la Table ronde des zones humides du Solís Grande. Places limitées, réservation par WhatsApp au +598 91 963 127."
+      },
+      "it": {
+        "titulo": "5 anni di La Flotante · Scuola nautica sostenibile",
+        "detalle": "Due giornate gratuite per il quinto anniversario della scuola. Sabato 19 alle 14: presentazione del piano pilota di turismo rigenerativo con la Rete socioambientale di Jaureguiberry. Domenica 20 alle 10: avvio della campagna di educazione ambientale «Cuenca Viva», promossa dal Tavolo per le zone umide del Solís Grande. Posti limitati, prenotazione via WhatsApp al +598 91 963 127."
+      }
+    },
+    {
       "id": "acal-campeonato-2026-12",
       "titulo": "Campeonato ACAL 2026/27 · fecha de diciembre",
       "inicio": "2026-12-20",
