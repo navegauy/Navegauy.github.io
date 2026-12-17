@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-17",
   "eventos": [
     {
       "id": "estacada-86",
@@ -153,6 +153,32 @@
       "it": {
         "titulo": "Regata festa per l'86° anniversario · Club Náutico y Pesca La Estacada",
         "detalle": "Regata festa per gli 86 anni del club. Orario, percorso e iscrizione da confermare con il club (tel. +598 2711 9075)."
+      }
+    },
+    {
+      "id": "ilca-uy-clinica-intro-2026-12",
+      "titulo": "Clínica Intro al ILCA + Entrenamiento · ILCA Uruguay",
+      "inicio": "2026-12-19",
+      "hora": "14:30",
+      "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo",
+      "tipo": "Clínica",
+      "organiza": "ILCA Uruguay",
+      "detalle": "Clínica de introducción a la clase ILCA seguida de entrenamiento. Inscripción y detalles en la página del evento en Cabo.",
+      "fuente": {
+        "nombre": "Cabo",
+        "url": "https://cabo.boats/events/ilca-uruguay/clinica-intro-al-ilca-entrenamiento-5"
+      },
+      "en": {
+        "titulo": "Intro to ILCA Clinic + Training · ILCA Uruguay",
+        "detalle": "Introductory clinic on the ILCA class followed by a training session. Registration and details on the event page on Cabo."
+      },
+      "fr": {
+        "titulo": "Stage d'initiation à l'ILCA + entraînement · ILCA Uruguay",
+        "detalle": "Stage d'initiation à la série ILCA suivi d'un entraînement. Inscriptions et détails sur la page de l'événement sur Cabo."
+      },
+      "it": {
+        "titulo": "Clinic introduttivo all'ILCA + allenamento · ILCA Uruguay",
+        "detalle": "Clinic introduttivo alla classe ILCA seguito da un allenamento. Iscrizioni e dettagli sulla pagina dell'evento su Cabo."
       }
     },
     {
