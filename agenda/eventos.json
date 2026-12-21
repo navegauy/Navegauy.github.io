@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-21",
   "eventos": [
     {
       "id": "estacada-86",
@@ -344,6 +344,34 @@
       }
     },
     {
+      "id": "snipe-selectivo-playa-2027",
+      "titulo": "Selectivo de Snipe · VI Juegos Suramericanos de Playa",
+      "inicio": "2027-01-08",
+      "fin": "2027-01-10",
+      "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo",
+      "tipo": "Campeonato",
+      "organiza": "Yacht Club Uruguayo",
+      "detalle": "Tres días de regatas de la clase Snipe, selectivas para los Juegos Suramericanos de Playa. Aviso de regata e inscripción en la ficha de Viramos.",
+      "fuente": {
+        "nombre": "Viramos",
+        "url": "https://viramos.com/selectivo-snipe-vi-juegos-suramericanos-de-playa-2027"
+      },
+      "en": {
+        "titulo": "Snipe Trials · 6th South American Beach Games",
+        "detalle": "Three days of Snipe class racing, serving as trials for the South American Beach Games. Notice of race and registration on the Viramos event page."
+      },
+      "fr": {
+        "titulo": "Sélection de Snipe · VIᵉ Jeux sud-américains de plage",
+        "detalle": "Trois jours de régates de la classe Snipe, sélectives pour les Jeux sud-américains de plage. Avis de course et inscription sur la page Viramos de l'épreuve.",
+        "lugar": "Yacht Club Uruguayo, port du Buceo, Montevideo"
+      },
+      "it": {
+        "titulo": "Selezione Snipe · VI Giochi sudamericani da spiaggia",
+        "detalle": "Tre giorni di regate della classe Snipe, valide come selezione per i Giochi sudamericani da spiaggia. Bando di regata e iscrizione nella pagina Viramos dell'evento.",
+        "lugar": "Yacht Club Uruguayo, porto del Buceo, Montevideo"
+      }
+    },
+    {
       "id": "ycpe-multiclase-sura-2027",
       "titulo": "Regata Multiclase Seguros SURA · YCPE",
       "inicio": "2027-01-09",
@@ -366,6 +394,34 @@
       "it": {
         "titulo": "Regata multiclasse Seguros SURA · YCPE",
         "detalle": "Regata annuale multiclasse; il programma del club la prevede per Optimist e ILCA."
+      }
+    },
+    {
+      "id": "kayak-gorriti-2027-01",
+      "titulo": "Travesía en kayak Isla Gorriti · enero",
+      "inicio": "2027-01-10",
+      "lugar": "Playa Mansa, parada 9, Punta del Este, Maldonado",
+      "tipo": "Evento",
+      "organiza": "Intendencia de Maldonado",
+      "detalle": "Travesía en kayak del calendario 2027 de la Intendencia de Maldonado. Inscripción en accesofacil.com. Horario a confirmar con la Dirección de Deportes: 4223 6811, internos 145 y 146.",
+      "fuente": {
+        "nombre": "Intendencia de Maldonado · turismo deportivo",
+        "url": "https://www.maldonado.gub.uy/turismo-deportivo"
+      },
+      "en": {
+        "titulo": "Gorriti Island Kayak Crossing · January",
+        "detalle": "Kayak crossing on the 2027 calendar of the Maldonado departmental government. Registration at accesofacil.com. Start time to be confirmed with the Sports Department: +598 4223 6811, ext. 145 and 146.",
+        "lugar": "Playa Mansa, Parada 9, Punta del Este, Maldonado"
+      },
+      "fr": {
+        "titulo": "Traversée en kayak de l'île Gorriti · janvier",
+        "detalle": "Traversée en kayak du calendrier 2027 du gouvernement départemental de Maldonado. Inscription sur accesofacil.com. Horaire à confirmer auprès de la direction des Sports : +598 4223 6811, postes 145 et 146.",
+        "lugar": "Plage Mansa, parada 9, Punta del Este, Maldonado"
+      },
+      "it": {
+        "titulo": "Traversata in kayak dell'isola Gorriti · gennaio",
+        "detalle": "Traversata in kayak del calendario 2027 del governo dipartimentale di Maldonado. Iscrizione su accesofacil.com. Orario da confermare con la Direzione dello Sport: +598 4223 6811, interni 145 e 146.",
+        "lugar": "Spiaggia Mansa, parada 9, Punta del Este, Maldonado"
       }
     },
     {
@@ -581,6 +637,34 @@
       }
     },
     {
+      "id": "kayak-gorriti-2027-02",
+      "titulo": "Travesía en kayak Isla Gorriti · febrero",
+      "inicio": "2027-02-07",
+      "lugar": "Playa Mansa, parada 9, Punta del Este, Maldonado",
+      "tipo": "Evento",
+      "organiza": "Intendencia de Maldonado",
+      "detalle": "Travesía en kayak del calendario 2027 de la Intendencia de Maldonado. Inscripción en accesofacil.com. Horario a confirmar con la Dirección de Deportes: 4223 6811, internos 145 y 146.",
+      "fuente": {
+        "nombre": "Intendencia de Maldonado · turismo deportivo",
+        "url": "https://www.maldonado.gub.uy/turismo-deportivo"
+      },
+      "en": {
+        "titulo": "Gorriti Island Kayak Crossing · February",
+        "detalle": "Kayak crossing on the 2027 calendar of the Maldonado departmental government. Registration at accesofacil.com. Start time to be confirmed with the Sports Department: +598 4223 6811, ext. 145 and 146.",
+        "lugar": "Playa Mansa, Parada 9, Punta del Este, Maldonado"
+      },
+      "fr": {
+        "titulo": "Traversée en kayak de l'île Gorriti · février",
+        "detalle": "Traversée en kayak du calendrier 2027 du gouvernement départemental de Maldonado. Inscription sur accesofacil.com. Horaire à confirmer auprès de la direction des Sports : +598 4223 6811, postes 145 et 146.",
+        "lugar": "Plage Mansa, parada 9, Punta del Este, Maldonado"
+      },
+      "it": {
+        "titulo": "Traversata in kayak dell'isola Gorriti · febbraio",
+        "detalle": "Traversata in kayak del calendario 2027 del governo dipartimentale di Maldonado. Iscrizione su accesofacil.com. Orario da confermare con la Direzione dello Sport: +598 4223 6811, interni 145 e 146.",
+        "lugar": "Spiaggia Mansa, parada 9, Punta del Este, Maldonado"
+      }
+    },
+    {
       "id": "audo-1-ycpe-2027",
       "titulo": "AUDO 1 · Selectivo Mundial y Norteamericano de Optimist",
       "inicio": "2027-02-13",
@@ -662,6 +746,32 @@
       }
     },
     {
+      "id": "audo-2-nyc-2027",
+      "titulo": "AUDO 2 · Selectivo Mundial, Europeo, Sudamericano y Norteamericano de Optimist",
+      "inicio": "2027-02-27",
+      "fin": "2027-02-28",
+      "lugar": "Nautilus Yachting Club, Montevideo",
+      "tipo": "Campeonato",
+      "organiza": "Asociación Uruguaya de Optimist (AUDO)",
+      "detalle": "Segunda etapa del calendario 2027 de Optimist, selectiva para los campeonatos internacionales de la clase. Programa a confirmar con AUDO.",
+      "fuente": {
+        "nombre": "Viramos",
+        "url": "https://viramos.com/audo-2-nyc-selectivo-mundial-europeo-sudamericano-y-norte-2027"
+      },
+      "en": {
+        "titulo": "AUDO 2 · Optimist World, European, South American and North American Trials",
+        "detalle": "Second stage of the 2027 Optimist calendar, a selection event for the class's international championships. Schedule to be confirmed with AUDO."
+      },
+      "fr": {
+        "titulo": "AUDO 2 · Sélection Optimist : Mondial, Européen, Sud-Américain et Nord-Américain",
+        "detalle": "Deuxième étape du calendrier Optimist 2027, sélective pour les championnats internationaux de la classe. Programme à confirmer auprès de l'AUDO."
+      },
+      "it": {
+        "titulo": "AUDO 2 · Selezione Optimist: Mondiale, Europeo, Sudamericano e Nordamericano",
+        "detalle": "Seconda tappa del calendario Optimist 2027, valida come selezione per i campionati internazionali della classe. Programma da confermare con l'AUDO."
+      }
+    },
+    {
       "id": "acal-campeonato-2027-03",
       "titulo": "Campeonato ACAL 2026/27 · fecha de marzo",
       "inicio": "2027-03-14",
@@ -687,6 +797,34 @@
         "titulo": "Campionato ACAL 2026/27 · prova di marzo",
         "detalle": "Prova del campionato di regate dell'ACAL (una domenica al mese). Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
         "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
+      }
+    },
+    {
+      "id": "kayak-san-carlos-la-barra-2027",
+      "titulo": "Travesía en kayak Arroyo San Carlos – La Barra",
+      "inicio": "2027-03-14",
+      "lugar": "Arroyo San Carlos – La Barra, Maldonado",
+      "tipo": "Evento",
+      "organiza": "Intendencia de Maldonado",
+      "detalle": "Travesía en kayak que cierra el calendario 2027 de la Intendencia de Maldonado. Inscripción en accesofacil.com. Horario a confirmar con la Dirección de Deportes: 4223 6811, internos 145 y 146.",
+      "fuente": {
+        "nombre": "Intendencia de Maldonado · turismo deportivo",
+        "url": "https://www.maldonado.gub.uy/turismo-deportivo"
+      },
+      "en": {
+        "titulo": "San Carlos Stream – La Barra Kayak Crossing",
+        "detalle": "Kayak crossing that closes the 2027 calendar of the Maldonado departmental government. Registration at accesofacil.com. Start time to be confirmed with the Sports Department: +598 4223 6811, ext. 145 and 146.",
+        "lugar": "San Carlos stream – La Barra, Maldonado"
+      },
+      "fr": {
+        "titulo": "Traversée en kayak Arroyo San Carlos – La Barra",
+        "detalle": "Traversée en kayak qui clôt le calendrier 2027 du gouvernement départemental de Maldonado. Inscription sur accesofacil.com. Horaire à confirmer auprès de la direction des Sports : +598 4223 6811, postes 145 et 146.",
+        "lugar": "Ruisseau San Carlos – La Barra, Maldonado"
+      },
+      "it": {
+        "titulo": "Traversata in kayak Arroyo San Carlos – La Barra",
+        "detalle": "Traversata in kayak che chiude il calendario 2027 del governo dipartimentale di Maldonado. Iscrizione su accesofacil.com. Orario da confermare con la Direzione dello Sport: +598 4223 6811, interni 145 e 146.",
+        "lugar": "Torrente San Carlos – La Barra, Maldonado"
       }
     },
     {
@@ -773,6 +911,34 @@
         "titulo": "Regata Cocles · ACAL",
         "detalle": "Regata del calendario 2026/27 dell'ACAL. Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
         "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
+      }
+    },
+    {
+      "id": "audo-3-ycu-2027",
+      "titulo": "AUDO 3 · Selectivo Sudamericano de Optimist",
+      "inicio": "2027-04-17",
+      "fin": "2027-04-19",
+      "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo",
+      "tipo": "Campeonato",
+      "organiza": "Asociación Uruguaya de Optimist (AUDO)",
+      "detalle": "Tercera etapa del calendario 2027 de Optimist, selectiva para el Campeonato Sudamericano. Programa a confirmar con AUDO.",
+      "fuente": {
+        "nombre": "Viramos",
+        "url": "https://viramos.com/audo-3-ycu-selectivo-sudamericano-2027"
+      },
+      "en": {
+        "titulo": "AUDO 3 · Optimist South American Trials",
+        "detalle": "Third stage of the 2027 Optimist calendar, a selection event for the South American Championship. Schedule to be confirmed with AUDO."
+      },
+      "fr": {
+        "titulo": "AUDO 3 · Sélection Optimist pour le Sud-Américain",
+        "detalle": "Troisième étape du calendrier Optimist 2027, sélective pour le championnat sud-américain. Programme à confirmer auprès de l'AUDO.",
+        "lugar": "Yacht Club Uruguayo, port du Buceo, Montevideo"
+      },
+      "it": {
+        "titulo": "AUDO 3 · Selezione Optimist per il Sudamericano",
+        "detalle": "Terza tappa del calendario Optimist 2027, valida come selezione per il campionato sudamericano. Programma da confermare con l'AUDO.",
+        "lugar": "Yacht Club Uruguayo, porto del Buceo, Montevideo"
       }
     },
     {

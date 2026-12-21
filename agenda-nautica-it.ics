@@ -10,59 +10,8 @@ X-WR-CALDESC:Regate di club\, campi estivi\, anniversari e campionati della
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ilca-uy-clinica-intro-2026-12-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
-DTSTART:20261219T173000Z
-DTEND:20261219T193000Z
-SUMMARY:Clinic introduttivo all'ILCA + allenamento · ILCA Uruguay
-LOCATION:Yacht Club Uruguayo\, Puerto del Buceo\, Montevideo
-DESCRIPTION:Clinic introduttivo alla classe ILCA seguito da un allenamento.
-  Iscrizioni e dettagli sulla pagina dell'evento su Cabo.\nOrganizzatore: I
- LCA Uruguay\nFonte: Cabo – https://cabo.boats/events/ilca-uruguay/clinic
- a-intro-al-ilca-entrenamiento-5\nCalendario: https://navegauy.github.io/it
- /docencia-de-vela.html#agenda
-URL:https://cabo.boats/events/ilca-uruguay/clinica-intro-al-ilca-entrenamie
- nto-5
-CATEGORIES:Clinic
-END:VEVENT
-BEGIN:VEVENT
-UID:la-flotante-5-anios-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-SUMMARY:5 anni di La Flotante · Scuola nautica sostenibile
-LOCATION:La Flotante\, Arroyo Solís Grande
-DESCRIPTION:Due giornate gratuite per il quinto anniversario della scuola. 
- Sabato 19 alle 14: presentazione del piano pilota di turismo rigenerativo 
- con la Rete socioambientale di Jaureguiberry. Domenica 20 alle 10: avvio d
- ella campagna di educazione ambientale «Cuenca Viva»\, promossa dal Tavo
- lo per le zone umide del Solís Grande. Posti limitati\, prenotazione via 
- WhatsApp al +598 91 963 127.\nOrganizzatore: La Flotante · Escuela Náuti
- ca Sustentable\nFonte: Instagram @la.flotante – https://www.instagram.co
- m/p/Dg8fDKgD5VV/\nCalendario: https://navegauy.github.io/it/docencia-de-ve
- la.html#agenda
-URL:https://www.instagram.com/p/Dg8fDKgD5VV/
-CATEGORIES:Anniversario
-END:VEVENT
-BEGIN:VEVENT
-UID:acal-campeonato-2026-12-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Campionato ACAL 2026/27 · prova di dicembre
-LOCATION:ACAL Náutico Club\, Rambla República de Chile 4520\, spiaggia di
-  Malvín\, Montevideo
-DESCRIPTION:Prova del campionato di regate dell'ACAL (una domenica al mese)
- . Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o 
- +598 2619 4839.\nOrganizzatore: ACAL Náutico Club\nFonte: clubacal.org.uy
-  · calendario de regatas – https://clubacal.org.uy/calendario-de-regata
- s/\nCalendario: https://navegauy.github.io/it/docencia-de-vela.html#agenda
-URL:https://clubacal.org.uy/calendario-de-regatas/
-CATEGORIES:Regata di club
-END:VEVENT
-BEGIN:VEVENT
 UID:sudestada-colonia-2026-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270227
 SUMMARY:Campo estivo · Club Náutico Sudestada
@@ -81,7 +30,7 @@ CATEGORIES:Campo estivo
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-heber-ansorena-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:Premio Heber Ansorena · ILCA · YCPE
@@ -95,7 +44,7 @@ CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
 UID:match-race-series-pde-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270107
 SUMMARY:Match Race Series 2027 · Punta del Este
@@ -111,7 +60,7 @@ CATEGORIES:Campionato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Campo estivo di vela · 1ª quindicina
@@ -125,8 +74,25 @@ URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Campo estivo
 END:VEVENT
 BEGIN:VEVENT
+UID:snipe-selectivo-playa-2027-it@navegauy.github.io
+DTSTAMP:20261221T192142Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Selezione Snipe · VI Giochi sudamericani da spiaggia
+LOCATION:Yacht Club Uruguayo\, porto del Buceo\, Montevideo
+DESCRIPTION:Tre giorni di regate della classe Snipe\, valide come selezione
+  per i Giochi sudamericani da spiaggia. Bando di regata e iscrizione nella
+  pagina Viramos dell'evento.\nOrganizzatore: Yacht Club Uruguayo\nFonte: V
+ iramos – https://viramos.com/selectivo-snipe-vi-juegos-suramericanos-de-
+ playa-2027\nCalendario: https://navegauy.github.io/it/docencia-de-vela.htm
+ l#agenda
+URL:https://viramos.com/selectivo-snipe-vi-juegos-suramericanos-de-playa-20
+ 27
+CATEGORIES:Campionato
+END:VEVENT
+BEGIN:VEVENT
 UID:ycpe-multiclase-sura-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Regata multiclasse Seguros SURA · YCPE
@@ -140,8 +106,24 @@ URL:https://www.ycpe.org.uy
 CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
+UID:kayak-gorriti-2027-01-it@navegauy.github.io
+DTSTAMP:20261221T192142Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Traversata in kayak dell'isola Gorriti · gennaio
+LOCATION:Spiaggia Mansa\, parada 9\, Punta del Este\, Maldonado
+DESCRIPTION:Traversata in kayak del calendario 2027 del governo dipartiment
+ ale di Maldonado. Iscrizione su accesofacil.com. Orario da confermare con 
+ la Direzione dello Sport: +598 4223 6811\, interni 145 e 146.\nOrganizzato
+ re: Intendencia de Maldonado\nFonte: Intendencia de Maldonado · turismo d
+ eportivo – https://www.maldonado.gub.uy/turismo-deportivo\nCalendario: h
+ ttps://navegauy.github.io/it/docencia-de-vela.html#agenda
+URL:https://www.maldonado.gub.uy/turismo-deportivo
+CATEGORIES:Evento
+END:VEVENT
+BEGIN:VEVENT
 UID:semana-clasicos-pde-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270122
 SUMMARY:Settimana delle barche d'epoca di Punta del Este 2027
@@ -156,7 +138,7 @@ CATEGORIES:Campionato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Campo estivo di vela · 2ª quindicina
@@ -170,7 +152,7 @@ CATEGORIES:Campo estivo
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Regata Buenos Aires – Punta
@@ -187,7 +169,7 @@ CATEGORIES:Campionato
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Regate a Punta del Este
@@ -202,7 +184,7 @@ CATEGORIES:Campionato
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-ernesto-de-francesco-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Premio Ernesto De Francesco · Optimist · YCPE
@@ -216,7 +198,7 @@ CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-01-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Campionato ACAL 2026/27 · prova di gennaio
@@ -232,7 +214,7 @@ CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Campo estivo di vela · 3ª quindicina
@@ -246,7 +228,7 @@ CATEGORIES:Campo estivo
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-premio-aniversario-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 SUMMARY:Premio Anniversario Yacht Club Punta del Este · ILCA
@@ -260,8 +242,24 @@ URL:https://www.ycpe.org.uy
 CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
+UID:kayak-gorriti-2027-02-it@navegauy.github.io
+DTSTAMP:20261221T192142Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Traversata in kayak dell'isola Gorriti · febbraio
+LOCATION:Spiaggia Mansa\, parada 9\, Punta del Este\, Maldonado
+DESCRIPTION:Traversata in kayak del calendario 2027 del governo dipartiment
+ ale di Maldonado. Iscrizione su accesofacil.com. Orario da confermare con 
+ la Direzione dello Sport: +598 4223 6811\, interni 145 e 146.\nOrganizzato
+ re: Intendencia de Maldonado\nFonte: Intendencia de Maldonado · turismo d
+ eportivo – https://www.maldonado.gub.uy/turismo-deportivo\nCalendario: h
+ ttps://navegauy.github.io/it/docencia-de-vela.html#agenda
+URL:https://www.maldonado.gub.uy/turismo-deportivo
+CATEGORIES:Evento
+END:VEVENT
+BEGIN:VEVENT
 UID:audo-1-ycpe-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270217
 SUMMARY:AUDO 1 · Selezione Optimist per Mondiale e Nordamericano
@@ -276,7 +274,7 @@ CATEGORIES:Campionato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Campo estivo di vela · 4ª quindicina
@@ -290,7 +288,7 @@ CATEGORIES:Campo estivo
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-akrata-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Regata Ákrata · ACAL
@@ -305,8 +303,26 @@ URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
+UID:audo-2-nyc-2027-it@navegauy.github.io
+DTSTAMP:20261221T192142Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:AUDO 2 · Selezione Optimist: Mondiale\, Europeo\, Sudamericano e N
+ ordamericano
+LOCATION:Nautilus Yachting Club\, Montevideo
+DESCRIPTION:Seconda tappa del calendario Optimist 2027\, valida come selezi
+ one per i campionati internazionali della classe. Programma da confermare 
+ con l'AUDO.\nOrganizzatore: Asociación Uruguaya de Optimist (AUDO)\nFonte
+ : Viramos – https://viramos.com/audo-2-nyc-selectivo-mundial-europeo-sud
+ americano-y-norte-2027\nCalendario: https://navegauy.github.io/it/docencia
+ -de-vela.html#agenda
+URL:https://viramos.com/audo-2-nyc-selectivo-mundial-europeo-sudamericano-y
+ -norte-2027
+CATEGORIES:Campionato
+END:VEVENT
+BEGIN:VEVENT
 UID:acal-campeonato-2027-03-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Campionato ACAL 2026/27 · prova di marzo
@@ -321,8 +337,24 @@ URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
+UID:kayak-san-carlos-la-barra-2027-it@navegauy.github.io
+DTSTAMP:20261221T192142Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Traversata in kayak Arroyo San Carlos – La Barra
+LOCATION:Torrente San Carlos – La Barra\, Maldonado
+DESCRIPTION:Traversata in kayak che chiude il calendario 2027 del governo d
+ ipartimentale di Maldonado. Iscrizione su accesofacil.com. Orario da confe
+ rmare con la Direzione dello Sport: +598 4223 6811\, interni 145 e 146.\nO
+ rganizzatore: Intendencia de Maldonado\nFonte: Intendencia de Maldonado ·
+  turismo deportivo – https://www.maldonado.gub.uy/turismo-deportivo\nCal
+ endario: https://navegauy.github.io/it/docencia-de-vela.html#agenda
+URL:https://www.maldonado.gub.uy/turismo-deportivo
+CATEGORIES:Evento
+END:VEVENT
+BEGIN:VEVENT
 UID:snipe-sudam-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Campionato Sudamericano Snipe 2027
@@ -336,7 +368,7 @@ CATEGORIES:Campionato
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78ª Regata Meseta de Artigas
@@ -350,7 +382,7 @@ CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-cocles-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Regata Cocles · ACAL
@@ -365,8 +397,23 @@ URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
+UID:audo-3-ycu-2027-it@navegauy.github.io
+DTSTAMP:20261221T192142Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270420
+SUMMARY:AUDO 3 · Selezione Optimist per il Sudamericano
+LOCATION:Yacht Club Uruguayo\, porto del Buceo\, Montevideo
+DESCRIPTION:Terza tappa del calendario Optimist 2027\, valida come selezion
+ e per il campionato sudamericano. Programma da confermare con l'AUDO.\nOrg
+ anizzatore: Asociación Uruguaya de Optimist (AUDO)\nFonte: Viramos – ht
+ tps://viramos.com/audo-3-ycu-selectivo-sudamericano-2027\nCalendario: http
+ s://navegauy.github.io/it/docencia-de-vela.html#agenda
+URL:https://viramos.com/audo-3-ycu-selectivo-sudamericano-2027
+CATEGORIES:Campionato
+END:VEVENT
+BEGIN:VEVENT
 UID:acal-regata-aniversario-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:Regata dell'anniversario ACAL
@@ -383,7 +430,7 @@ CATEGORIES:Regata di club
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027-it@navegauy.github.io
-DTSTAMP:20261217T221335Z
+DTSTAMP:20261221T192142Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
