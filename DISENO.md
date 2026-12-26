@@ -123,3 +123,11 @@ Revisión hecha en escritorio (1366 × 768), tableta (1024 × 768), celular apai
 - Dar `id` y botón de compartir a las fichas fijas (aniversarios, formación y tiendas).
 - Pasar a `assets/base.css` el resto de los estilos repetidos (títulos, fichas, etiquetas) cuando se sume otra página.
 - **Docencia de Vela en francés e italiano:** `scripts/docencia_fr_it.py` genera `fr/` e `it/docencia-de-vela.html` desde la versión en inglés, con las traducciones de `scripts/docencia_i18n_a.py`, `_b.py` y `_c.py`, y pone el selector de idiomas en las cuatro versiones. Cuando cambia la página en inglés, se agrega la traducción del texto nuevo y se vuelve a correr; el script avisa si algún texto no se encontró.
+
+## 10. Medición (`assets/medir.js`)
+
+- **Herramienta:** GoatCounter. Se carga en todas las páginas y en los cuatro idiomas; con `CODIGO` vacío no mide nada.
+- **La pregunta principal:** de quienes entran a Aprender, cuántos tocan un contacto de una escuela (eventos «contacto escuela: …»).
+- **Otras acciones:** filtros por disciplina y departamento, suscripción a la agenda, qué se elige en la portada, Embarcate, herramientas, cambio de idioma, compartir y búsquedas sin resultados.
+- **Nunca** se envía lo que alguien escribe en el buscador ni datos de contacto de las personas.
+- **Página nueva:** agregar `<script src="assets/medir.js" defer></script>`.

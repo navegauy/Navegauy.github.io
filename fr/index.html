@@ -123,5 +123,6 @@ fetch('../agenda/eventos.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   document.getElementById('proximas').innerHTML=ev.length?ev.map(e=>`<div class="ev"><div class="date">${f(e)}</div><div><h3>${esc((e.fr&&e.fr.titulo)||e.titulo)}</h3><p>${esc((e.fr&&e.fr.lugar)||e.lugar)}</p></div></div>`).join(''):'<p class="note">Aucune date pour le moment.</p>';
 }).catch(()=>{document.getElementById('proximas').innerHTML='<p class="note">Le calendrier n’a pas pu être chargé. <a href="docencia-de-vela.html#agenda">Voir le calendrier</a></p>'});
 </script>
+<script src="../assets/medir.js" defer></script>
 </body>
 </html>

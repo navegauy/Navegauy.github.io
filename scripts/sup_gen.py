@@ -356,6 +356,7 @@ carta();cargar();
 </script>
 <script src="{'../' if en else ''}assets/indice.js" defer></script>
 <script src="{'../' if en else ''}assets/compartir.js" defer></script>
+<script src="{'../' if en else ''}assets/medir.js" defer></script>
 </body>
 </html>
 """

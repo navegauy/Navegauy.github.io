@@ -87,6 +87,7 @@ def pagina(archivo, titulo, desc, cabecera, og, extra=""):
 {cuerpo}
   <footer><a href="./">Navegauy</a> · Cada dato con su fuente: ante la duda, manda la fuente.<br>Un proyecto de Ignacio Porrini, instructor de vela · <a href="{WA}" target="_blank" rel="noopener">Escribir por WhatsApp</a></footer>
 </div>
+<script src="assets/medir.js" defer></script>
 {js}{'<script src="assets/indice.js" defer></script>' + chr(10) if indice else ''}{'<script src="assets/compartir.js" defer></script>' + chr(10) if indice else ''}<script>(function(){{var m=document.querySelector('.menu'),a=m&&m.querySelector('[aria-current]');if(a)m.scrollLeft=a.offsetLeft-m.offsetLeft-16}})()</script>
 </body>
 </html>
