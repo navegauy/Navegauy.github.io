@@ -32,14 +32,14 @@
     if(/wa\.me\/59899348110/.test(h)){evento('escribir a Navegauy: '+pag);return}
     if(/calendar\/render\?cid=/.test(h)||/^webcal:/.test(h)||/\.ics$/.test(h)||a.id==='copiar-ics'){evento('agenda: suscribirse');return}
     if(a.matches('.chip')){
-      if(a.dataset.k)evento('filtro disciplina: '+a.textContent.trim());
-      else if(a.dataset.d)evento('filtro departamento: '+a.textContent.trim());
-      else if(a.dataset.t||a.dataset.l)evento('filtro agenda: '+a.textContent.trim());
-      else if(pag==='portada')evento('portada: '+a.textContent.trim());
+      if(a.dataset.k)evento('filtro disciplina: '+({V:'Vela',W:'Windsurf',K:'Kitesurf',F:'Wing foil',S:'SUP'}[a.dataset.k]||'Todas'));
+      else if(a.dataset.d)evento('filtro departamento: '+a.dataset.d);
+      else if(a.dataset.t||a.dataset.l)evento('filtro agenda: '+(a.dataset.t||a.dataset.l));
+      else if(pag==='portada')evento('portada: disciplina '+((h.match(/disc=(\w)/)||[])[1]||''));
       return;
     }
     if(a.closest('.langs')){if(!a.hasAttribute('aria-current'))evento('cambiar idioma: '+(a.getAttribute('lang')||''));return}
-    if(pag==='portada'&&a.closest('.tile,.principal,.cta')){n=a.querySelector('h3');evento('portada: '+(n?n.firstChild:a).textContent.trim());return}
+    if(pag==='portada'&&a.closest('.tile,.principal,.cta')){n=a.querySelector('h3');evento('portada: '+(h.replace(/\.html.*#/,' ').replace(/\.html.*$/,'')||'inicio'));return}
     if(a.matches('.compartir')){evento('compartir: '+pag);return}
     if(her)evento('herramienta: '+h.split('github.io/')[1].replace(/\.html.*$/,''));
   },true);

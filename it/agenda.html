@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it">
+<!-- Página generada por scripts/paginas.py: editar scripts/paginas/it/agenda.html -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calendario nautico dell’Uruguay: regate e attività · Navegauy</title>
+<meta name="description" content="Calendario di regate, campionati, campi estivi e traversate in Uruguay. Ci si iscrive dal telefono.">
+<meta name="author" content="Ignacio Porrini">
+<link rel="canonical" href="https://navegauy.github.io/it/agenda.html">
+<link rel="alternate" hreflang="es" href="https://navegauy.github.io/agenda.html">
+<link rel="alternate" hreflang="en" href="https://navegauy.github.io/en/agenda.html">
+<link rel="alternate" hreflang="fr" href="https://navegauy.github.io/fr/agenda.html">
+<link rel="alternate" hreflang="it" href="https://navegauy.github.io/it/agenda.html">
+<link rel="alternate" hreflang="x-default" href="https://navegauy.github.io/agenda.html">
+<meta property="og:title" content="Calendario nautico · Navegauy">
+<meta property="og:description" content="Calendario di regate, campionati, campi estivi e traversate in Uruguay. Ci si iscrive dal telefono.">
+<meta property="og:url" content="https://navegauy.github.io/it/agenda.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://navegauy.github.io/og-navegauy-it.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Navegauy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Source+Sans+3:wght@400;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="../assets/paginas.css">
+<link rel="stylesheet" href="../assets/indice.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="topbar"><a class="marca" href="./"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><nav class="langs" aria-label="Lingua"><a href="../agenda.html" hreflang="es" lang="es" title="Español">ES</a><a href="../en/agenda.html" hreflang="en" lang="en" title="English">EN</a><a href="../fr/agenda.html" hreflang="fr" lang="fr" title="Français">FR</a><a href="../it/agenda.html" hreflang="it" lang="it" title="Italiano" aria-current="page">IT</a></nav></div>
+    <nav class="menu" aria-label="Sezioni di Navegauy"><a href="aprender.html">Imparare</a><a href="agenda.html" aria-current="page">Calendario</a><a href="competir.html">Regatare</a><a href="salir-al-agua.html">Andare in acqua</a><a href="clubes.html">Club</a><a href="tiendas.html">Negozi</a><a href="para-profes.html">Per gli istruttori</a></nav>
+    <h1>Calendario nautico</h1>
+    <p class="lede">Regate, campi estivi, traversate e anniversari in un unico calendario.</p>
+  </header>
+
+  <section id="suscribirse">
+    <div class="card marcada">
+      <h2>Le date sul suo telefono</h2>
+      <p>Si iscriva una volta e ogni nuova data compare da sola nel suo calendario.</p>
+      <div class="cta">
+        <a class="btn primary" id="sub-google" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fnavegauy.github.io%2Fagenda-nautica-it.ics" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn ghost" id="sub-webcal" href="webcal://navegauy.github.io/agenda-nautica-it.ics">iPhone, Mac e Outlook</a>
+      </div>
+      <details><summary>Altri modi</summary>
+        <p class="note">Se non si apre dal computer: in Google Calendar scelga «Altri calendari», poi «Da URL», e incolli <span class="mono">https://navegauy.github.io/agenda-nautica-it.ics</span></p>
+        <div class="contacts"><button class="chip" id="copiar-ics" type="button">Copia il link</button><a href="../agenda-nautica-it.ics" download>⬇ Scarica il .ics</a></div>
+      </details>
+    </div>
+  </section>
+
+  <section id="fechas">
+    <h2>Prossime date</h2>
+    <div class="chips" id="tipos" role="group" aria-label="Tipo di attività"></div>
+    <div class="chips" id="lugares" role="group" aria-label="Dipartimento"></div>
+    <p class="cuenta"><span id="cuenta" aria-live="polite"></span> · <span id="actualizado"></span></p>
+    <div class="cards" id="eventos"><p class="note">Caricamento del calendario…</p></div>
+    <div class="cards" id="aconfirmar"></div>
+  </section>
+
+  <section id="sumar">
+    <h2>Aggiungere una data</h2>
+    <div class="card punteada">
+      <p>Corsi, clinic, giornate di prova, uscite o regate di club. Invii la data, il luogo e un link alla fonte (sito, Instagram, bando di regata) e sarà pubblicata con il suo credito.</p>
+      <div class="contacts"><a href="https://wa.me/59899348110?text=Buongiorno%2C%20vorrei%20aggiungere%20un%27attivit%C3%A0%20al%20calendario%20di%20Navegauy.%0AAttivit%C3%A0%3A%20%0AData%20e%20ora%3A%20%0ALuogo%3A%20%0AOrganizzatore%3A%20%0AFonte%20(link)%3A%20" target="_blank" rel="noopener">Invia via WhatsApp</a></div>
+    </div>
+    <p class="note">Gli elenchi completi dei campionati sono su <a href="https://viramos.com/championships/all" target="_blank" rel="noopener">Viramos</a> e <a href="https://mateovidal.com/" target="_blank" rel="noopener">Cabo</a>.</p>
+  </section>
+
+  <footer><a href="./">Navegauy</a> · Ogni dato con la sua fonte: nel dubbio, vale la fonte.<br>Un progetto di Ignacio Porrini, istruttore di vela · <a href="https://wa.me/59899348110?text=Buongiorno%2C%20le%20scrivo%20per%20Navegauy%3A%20" target="_blank" rel="noopener">Scrivere su WhatsApp</a></footer>
+</div>
+<script src="../assets/medir.js" defer></script>
+<script src="../assets/agenda.js" defer></script>
+<script src="../assets/indice.js" defer></script>
+<script src="../assets/compartir.js" defer></script>
+<script>(function(){var m=document.querySelector('.menu'),a=m&&m.querySelector('[aria-current]');if(a)m.scrollLeft=a.offsetLeft-m.offsetLeft-16})()</script>
+</body>
+</html>

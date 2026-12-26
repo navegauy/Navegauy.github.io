@@ -151,7 +151,7 @@ T = {
          ["You fell and the board is next to you. How do you get back on?","From the side, at the middle handle: hold the handle, climb on belly first, get to your knees and only then stand up."],
          ["How long should the paddle be?","With your arm stretched overhead, the paddle grip should reach your wrist."]],
   ap_h="Where to learn?",
-  ap_p='Schools, rentals and summer camps with SUP in <a href="docencia-de-vela.html#escuelas">Learn</a> and in the Navegauy <a href="docencia-de-vela.html#agenda">calendar</a>.',
+  ap_p='Schools, rentals and summer camps with SUP in <a href="aprender.html?disc=S">Learn</a> and in the Navegauy <a href="agenda.html">calendar</a>.',
   foot="Navegauy · Every fact with its source · A project by Ignacio Porrini",
  ),
 }
@@ -209,7 +209,7 @@ def pagina(k):
     B = "https://navegauy.github.io/"
     pre = "../" if en else ""
     langs = "".join(f'<a href="{pre}{"" if c == "es" else c + "/"}sup.html" hreflang="{c}" lang="{c}" title="{n}"{' aria-current="page"' if c == k else ""}>{c.upper()}</a>' for c, n in [("es", "Español"), ("en", "English"), ("fr", "Français"), ("it", "Italiano")])
-    menu_es = "" if en else menu("salir-al-agua").replace(' aria-current="page"', ' aria-current="true"') + "<script>(function(){var m=document.querySelector('.menu'),a=m.querySelector('[aria-current]');if(a)m.scrollLeft=a.offsetLeft-m.offsetLeft-16})()</script>"
+    menu_es = menu("salir-al-agua", k).replace(' aria-current="page"', ' aria-current="true"') + "<script>(function(){var m=document.querySelector('.menu'),a=m.querySelector('[aria-current]');if(a)m.scrollLeft=a.offsetLeft-m.offsetLeft-16})()</script>"
     aria = {"es": "Idioma", "en": "Language", "fr": "Langue", "it": "Lingua"}[k]
     opts = "".join(f'<option value="{p[0]}">{p[1]}</option>' for p in playas)
     pills = "".join(f'<span class="pill">{x}</span>' for x in t["eq_pills"])

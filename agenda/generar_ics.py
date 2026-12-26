@@ -31,9 +31,9 @@ DESC = {"es": "Regatas de club\\, escuelas de verano\\, aniversarios y campeonat
         "fr": "Régates de club\\, stages d'été\\, anniversaires et championnats de la voile uruguayenne. Chaque événement avec sa source.",
         "it": "Regate di club\\, campi estivi\\, anniversari e campionati della vela uruguaiana. Ogni evento con la sua fonte."}
 ETIQ = {"es": ("Organiza", "Fuente", "Agenda", "https://navegauy.github.io/agenda.html"),
-        "en": ("Organizer", "Source", "Calendar", "https://navegauy.github.io/en/docencia-de-vela.html#agenda"),
-        "fr": ("Organisateur", "Source", "Calendrier", "https://navegauy.github.io/fr/docencia-de-vela.html#agenda"),
-        "it": ("Organizzatore", "Fonte", "Calendario", "https://navegauy.github.io/it/docencia-de-vela.html#agenda")}
+        "en": ("Organizer", "Source", "Calendar", "https://navegauy.github.io/en/agenda.html"),
+        "fr": ("Organisateur", "Source", "Calendrier", "https://navegauy.github.io/fr/agenda.html"),
+        "it": ("Organizzatore", "Fonte", "Calendario", "https://navegauy.github.io/it/agenda.html")}
 
 def calendario(lang):
     L = ["BEGIN:VCALENDAR", "VERSION:2.0",

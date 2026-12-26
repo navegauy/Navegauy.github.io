@@ -14,9 +14,9 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 
 ## 2. Idiomas
 
-- El español es la versión principal; el inglés es la segunda (pensado para el turismo). Desde diciembre de 2026 se suman el francés y el italiano, que se van completando página por página.
+- El español es la versión principal; el inglés es la segunda (pensado para el turismo). Desde diciembre de 2026 se suman el francés y el italiano, con todas las páginas.
 - Español en la raíz (`/`), inglés en `/en/`, francés en `/fr/` e italiano en `/it/`, con `hreflang` de cada idioma disponible más x-default en cada página.
-- Cada página tiene un selector visible de idiomas (`nav.langs`: ES · EN · FR · IT, con el actual marcado con `aria-current`). Mientras una página no exista en francés o italiano, su versión en esos idiomas enlaza a la página en español y lo avisa con una nota.
+- Cada página tiene un selector visible de idiomas (`nav.langs`: ES · EN · FR · IT, con el actual marcado con `aria-current`). Lleva siempre a la misma página en el otro idioma.
 - Trato formal en todos los idiomas: «usted» en español, «vous» en francés y «Lei» en italiano.
 - Agenda: cada evento de `agenda/eventos.json` puede tener bloques `en`, `fr` e `it` (titulo, detalle y, si cambia, lugar); si falta, se usa el español. Los textos en francés e italiano se cargan con `agenda/traduccion_fr_it.py`.
 
@@ -53,7 +53,7 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 - **Barra superior común (`.topbar`):** logo de 32 px, «Navega**uy**» (con «uy» en `--buoy`) que lleva a la portada, y el botón del otro idioma a la derecha. La usan todas las páginas menos la portada, que tiene su propio encabezado grande.
 - En pantallas de 1000 px o más, las fichas de escuelas, referentes y tiendas van en dos columnas.
 
-### Páginas por tema (diciembre 2026, por ahora solo en español)
+### Páginas por tema (diciembre 2026, en los cuatro idiomas)
 
 | Página | Para quién | Contiene |
 |---|---|---|
@@ -67,13 +67,13 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 | `para-profes.html` | profes | herramientas, formación y llamados |
 
 - **Un tema, un nombre:** el mismo en la portada, el menú y el título de la página.
-- **Se generan** con `python3 scripts/paginas.py` desde `scripts/paginas/es/*.html`. No editar el HTML generado.
-- **Escuelas y clubes** salen de un solo listado, `assets/datos-es.js`. Un club sin escuela confirmada va solo en Clubes (`r:'c'`).
+- **Se generan** con `python3 scripts/paginas.py` desde `scripts/paginas/<idioma>/*.html`. No editar el HTML generado. Títulos, menú y descripciones están en `scripts/paginas.py`.
+- **Escuelas y clubes** salen de un listado por idioma, `assets/datos-<idioma>.js`: cada cambio se hace en los cuatro. Un club sin escuela confirmada va solo en Clubes (`r:'c'`).
 - **`docencia-de-vela.html`** es una página de paso: manda cada enlace viejo (`#escuelas`, `#esc-…`, `#ev-…`) a su lugar nuevo. No borrarla.
 - **Aniversarios:** La Estacada y Sudestada van primero y destacados.
 - **Secciones nuevas:** no se abren vacías.
 - **Textos con fecha:** lo que vence va en la agenda, que lo oculta sola; en las fichas fijas no se anuncian fechas futuras.
-- **Otros idiomas:** mientras no se traduzcan, el selector lleva a la sección equivalente de `docencia-de-vela.html` en ese idioma.
+- **Nombres de archivo:** iguales en los cuatro idiomas (`en/aprender.html`), para que el selector lleve siempre a la misma página.
 
 ## 6. Componentes
 
@@ -122,7 +122,6 @@ Revisión hecha en escritorio (1366 × 768), tableta (1024 × 768), celular apai
 **Ideas para más adelante:**
 - Dar `id` y botón de compartir a las fichas fijas (aniversarios, formación y tiendas).
 - Pasar a `assets/base.css` el resto de los estilos repetidos (títulos, fichas, etiquetas) cuando se sume otra página.
-- **Docencia de Vela en francés e italiano:** `scripts/docencia_fr_it.py` genera `fr/` e `it/docencia-de-vela.html` desde la versión en inglés, con las traducciones de `scripts/docencia_i18n_a.py`, `_b.py` y `_c.py`, y pone el selector de idiomas en las cuatro versiones. Cuando cambia la página en inglés, se agrega la traducción del texto nuevo y se vuelve a correr; el script avisa si algún texto no se encontró.
 
 ## 10. Medición (`assets/medir.js`)
 

@@ -64,7 +64,7 @@ FR = dict(
          ["Vous êtes tombé et la planche est à côté de vous. Comment remonter ?","Par le côté, à la hauteur de la poignée centrale : prenez la poignée, montez à plat ventre, mettez-vous à genoux et seulement ensuite levez-vous."],
          ["Quelle longueur doit avoir la pagaie ?","Bras tendu vers le haut, la poignée de la pagaie doit arriver au poignet."]],
   ap_h="Où apprendre ?",
-  ap_p='Écoles, locations et stages avec du SUP dans <a href="docencia-de-vela.html#escuelas">Apprendre</a> et dans le <a href="docencia-de-vela.html#agenda">calendrier</a> de Navegauy.',
+  ap_p='Écoles, locations et stages avec du SUP dans <a href="aprender.html?disc=S">Apprendre</a> et dans le <a href="agenda.html">calendrier</a> de Navegauy.',
   foot="Navegauy · Chaque information avec sa source · Un projet d'Ignacio Porrini",
 )
 
@@ -132,6 +132,6 @@ IT = dict(
          ["È caduto e la tavola è accanto a lei. Come risale?","Di lato, all'altezza della maniglia centrale: prenda la maniglia, salga a pancia in giù, si metta in ginocchio e solo dopo si alzi."],
          ["Quanto deve essere lunga la pagaia?","Con il braccio teso verso l'alto, l'impugnatura della pagaia deve arrivare al polso."]],
   ap_h="Dove imparare?",
-  ap_p='Scuole, noleggi e campi estivi con SUP in <a href="docencia-de-vela.html#escuelas">Imparare</a> e nel <a href="docencia-de-vela.html#agenda">calendario</a> di Navegauy.',
+  ap_p='Scuole, noleggi e campi estivi con SUP in <a href="aprender.html?disc=S">Imparare</a> e nel <a href="agenda.html">calendario</a> di Navegauy.',
   foot="Navegauy · Ogni dato con la sua fonte · Un progetto di Ignacio Porrini",
 )
