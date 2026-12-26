@@ -18,7 +18,7 @@ P = [
  ("competir", "Competir", "Competir en Uruguay", "Próximas regatas, dónde inscribirse, dónde ver resultados y a qué asociación consultar.",
   "Regatas y campeonatos de vela en Uruguay", "Próximas regatas en Uruguay, plataformas de inscripción y resultados, clases activas y asociaciones.", "campeonatos"),
  ("salir-al-agua", "Salir al agua", "Salir al agua", "Formas de salir en Uruguay sin tener barco propio.",
-  "Salir a navegar en Uruguay: SUP, velero y kayak", "Cómo salir al agua en Uruguay sin barco propio: guía de SUP con el viento de ahora, lugar en veleros y travesías en kayak.", ""),
+  "Salir a navegar en Uruguay: velero, kayak y SUP", "Cómo salir al agua en Uruguay sin barco propio: lugar en veleros, travesías en kayak y guía de SUP.", ""),
  ("clubes", "Clubes", "Clubes náuticos de Uruguay", "Dónde están, cómo contactarlos y cuándo cumplen años.",
   "Clubes náuticos de Uruguay: contactos y aniversarios", "Clubes náuticos de Montevideo, Canelones, Maldonado, Rocha, Colonia, Paysandú y Salto, con contacto, aniversarios y kit gratis.", "aniversarios"),
  ("tiendas", "Tiendas", "Tiendas y servicios náuticos", "Barcos, equipamiento, salvavidas, velerías y reparaciones.",

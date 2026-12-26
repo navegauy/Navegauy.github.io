@@ -61,7 +61,7 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 | `aprender.html` | principiantes y familias | escuelas con filtros, colonias y clínicas, Brevet |
 | `agenda.html` | todos | suscripción y fechas por mes, con filtros por tipo y departamento |
 | `competir.html` | quien ya navega | próximas regatas, inscripciones y resultados, asociaciones, temporadas |
-| `salir-al-agua.html` | quien no tiene barco | SUP, Embarcate (solo contacto: está en prueba) y travesías en kayak |
+| `salir-al-agua.html` | quien no tiene barco | Embarcate (solo contacto: está en prueba), travesías en kayak y SUP, en ese orden |
 | `clubes.html` | clubes | listado, aniversarios y kit |
 | `tiendas.html` | quien compra o repara | tiendas y servicios |
 | `para-profes.html` | profes | herramientas, formación y llamados |
@@ -70,6 +70,8 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 - **Se generan** con `python3 scripts/paginas.py` desde `scripts/paginas/es/*.html`. No editar el HTML generado.
 - **Escuelas y clubes** salen de un solo listado, `assets/datos-es.js`. Un club sin escuela confirmada va solo en Clubes (`r:'c'`).
 - **`docencia-de-vela.html`** es una página de paso: manda cada enlace viejo (`#escuelas`, `#esc-…`, `#ev-…`) a su lugar nuevo. No borrarla.
+- **Aniversarios:** La Estacada y Sudestada van primero y destacados.
+- **Secciones nuevas:** no se abren vacías.
 - **Textos con fecha:** lo que vence va en la agenda, que lo oculta sola; en las fichas fijas no se anuncian fechas futuras.
 - **Otros idiomas:** mientras no se traduzcan, el selector lleva a la sección equivalente de `docencia-de-vela.html` en ese idioma.
 
