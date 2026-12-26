@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sudestada-colonia-2026-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270227
 SUMMARY:Colonia de vacaciones · Club Náutico Sudestada
@@ -23,13 +23,13 @@ DESCRIPTION:Para chicos y adolescentes de 5 a 17 años\, turnos de mañana
  ario en la web del club\; consultas al 099 155 868\, 092 374 320 o cnsudes
  tada@gmail.com.\nOrganiza: Club Náutico Sudestada\nFuente: Club Náutico 
  Sudestada – https://www.cnsudestada.uy/colonia_de_vacaciones/\nAgenda: h
- ttps://navegauy.github.io/docencia-de-vela.html#agenda
+ ttps://navegauy.github.io/agenda.html
 URL:https://www.cnsudestada.uy/colonia_de_vacaciones/
 CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-heber-ansorena-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:Premio Heber Ansorena · ILCA · YCPE
@@ -37,13 +37,13 @@ LOCATION:Yacht Club Punta del Este\, Punta del Este\, Maldonado
 DESCRIPTION:Dos jornadas de regatas para la clase ILCA en la bahía de Punt
  a del Este.\nOrganiza: Yacht Club Punta del Este\nFuente: Programa de rega
  tas temporada 2027 del YCPE (Optimist e ILCA) – https://www.ycpe.org.uy\
- nAgenda: https://navegauy.github.io/docencia-de-vela.html#agenda
+ nAgenda: https://navegauy.github.io/agenda.html
 URL:https://www.ycpe.org.uy
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:match-race-series-pde-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270107
 SUMMARY:Match Race Series 2027 · Punta del Este
@@ -53,13 +53,13 @@ DESCRIPTION:Regatas de match race (dos barcos\, uno contra otro)\, en Laser
  l. Inscripción de equipos por WhatsApp al 092 139 019.\nOrganiza: Match R
  ace Series\nFuente: Afiche de la organización – https://navegauy.github
  .io/agenda/afiches/match-race-series-2027.jpg\nAgenda: https://navegauy.gi
- thub.io/docencia-de-vela.html#agenda
+ thub.io/agenda.html
 URL:https://navegauy.github.io/agenda/afiches/match-race-series-2027.jpg
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Colonia náutica de verano · 1.ª quincena
@@ -67,14 +67,13 @@ LOCATION:Nautilus Yachting Club\, Montevideo
 DESCRIPTION:De 4 a 11 años. Turnos de 9 a 13\, de 14 a 18 o doble. Consult
  as: administracion@nyc.com.uy o WhatsApp 098 665 202.\nOrganiza: Nautilus 
  Yachting Club\nFuente: nyc.com.uy – https://www.nyc.com.uy/colonia-nauti
- ca-de-verano-2027/\nAgenda: https://navegauy.github.io/docencia-de-vela.ht
- ml#agenda
+ ca-de-verano-2027/\nAgenda: https://navegauy.github.io/agenda.html
 URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-selectivo-playa-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Selectivo de Snipe · VI Juegos Suramericanos de Playa
@@ -83,14 +82,14 @@ DESCRIPTION:Tres días de regatas de la clase Snipe\, selectivas para los J
  uegos Suramericanos de Playa. Aviso de regata e inscripción en la ficha d
  e Viramos.\nOrganiza: Yacht Club Uruguayo\nFuente: Viramos – https://vir
  amos.com/selectivo-snipe-vi-juegos-suramericanos-de-playa-2027\nAgenda: ht
- tps://navegauy.github.io/docencia-de-vela.html#agenda
+ tps://navegauy.github.io/agenda.html
 URL:https://viramos.com/selectivo-snipe-vi-juegos-suramericanos-de-playa-20
  27
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-multiclase-sura-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Regata Multiclase Seguros SURA · YCPE
@@ -98,13 +97,13 @@ LOCATION:Yacht Club Punta del Este\, Punta del Este\, Maldonado
 DESCRIPTION:Regata anual de varias clases\; en el programa del club figura 
  para Optimist e ILCA.\nOrganiza: Yacht Club Punta del Este\nFuente: Progra
  ma de regatas temporada 2027 del YCPE (Optimist e ILCA) – https://www.yc
- pe.org.uy\nAgenda: https://navegauy.github.io/docencia-de-vela.html#agenda
+ pe.org.uy\nAgenda: https://navegauy.github.io/agenda.html
 URL:https://www.ycpe.org.uy
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-01@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Travesía en kayak Isla Gorriti · enero
@@ -114,13 +113,13 @@ DESCRIPTION:Travesía en kayak del calendario 2027 de la Intendencia de Mal
  ión de Deportes: 4223 6811\, internos 145 y 146.\nOrganiza: Intendencia d
  e Maldonado\nFuente: Intendencia de Maldonado · turismo deportivo – htt
  ps://www.maldonado.gub.uy/turismo-deportivo\nAgenda: https://navegauy.gith
- ub.io/docencia-de-vela.html#agenda
+ ub.io/agenda.html
 URL:https://www.maldonado.gub.uy/turismo-deportivo
 CATEGORIES:Evento
 END:VEVENT
 BEGIN:VEVENT
 UID:semana-clasicos-pde-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270122
 SUMMARY:Semana de Clásicos Punta del Este 2027
@@ -129,27 +128,27 @@ DESCRIPTION:Semana de regatas para veleros clásicos\, vintage\, Spirit of
  Tradition y Classic IOR. Aviso de regata\, programa de actividades e inscr
  ipción en Viramos.\nOrganiza: Yacht Club Argentino\nFuente: Viramos – h
  ttps://viramos.com/semana-de-clasicos-punta-del-este-2027\nAgenda: https:/
- /navegauy.github.io/docencia-de-vela.html#agenda
+ /navegauy.github.io/agenda.html
 URL:https://viramos.com/semana-de-clasicos-punta-del-este-2027
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Colonia náutica de verano · 2.ª quincena
 LOCATION:Nautilus Yachting Club\, Montevideo
 DESCRIPTION:De 4 a 11 años. Turnos de 9 a 13\, de 14 a 18 o doble.\nOrgani
  za: Nautilus Yachting Club\nFuente: nyc.com.uy – https://www.nyc.com.uy/
- colonia-nautica-de-verano-2027/\nAgenda: https://navegauy.github.io/docenc
- ia-de-vela.html#agenda
+ colonia-nautica-de-verano-2027/\nAgenda: https://navegauy.github.io/agenda
+ .html
 URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Regata Buenos Aires – Punta
@@ -159,14 +158,14 @@ LOCATION:Buenos Aires – Punta del Este (llegada a Punta del Este\, Maldon
 DESCRIPTION:Regata de altura que abre el Rolex Circuito Atlántico Sur 2027
  . Horarios e inscripción en la web del circuito.\nOrganiza: Rolex Circuit
  o Atlántico Sur (oficina de regatas en el Yacht Club Argentino)\nFuente: 
- rcas.org.ar – https://rcas.org.ar/\nAgenda: https://navegauy.github.io/d
- ocencia-de-vela.html#agenda
+ rcas.org.ar – https://rcas.org.ar/\nAgenda: https://navegauy.github.io/a
+ genda.html
 URL:https://rcas.org.ar/
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Regatas en Punta del Este
@@ -174,14 +173,14 @@ LOCATION:Punta del Este\, Maldonado
 DESCRIPTION:25/01 Circuito La Barra · 26 y 27/01 barlovento-sotavento · 2
  8/01 Vuelta Gorriti y entrega de premios.\nOrganiza: Rolex Circuito Atlán
  tico Sur (oficina de regatas en el Yacht Club Argentino)\nFuente: rcas.org
- .ar – https://rcas.org.ar/\nAgenda: https://navegauy.github.io/docencia-
- de-vela.html#agenda
+ .ar – https://rcas.org.ar/\nAgenda: https://navegauy.github.io/agenda.ht
+ ml
 URL:https://rcas.org.ar/
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-ernesto-de-francesco-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Premio Ernesto De Francesco · Optimist · YCPE
@@ -189,13 +188,13 @@ LOCATION:Yacht Club Punta del Este\, Punta del Este\, Maldonado
 DESCRIPTION:Fin de semana de regatas para la clase Optimist.\nOrganiza: Yac
  ht Club Punta del Este\nFuente: Programa de regatas temporada 2027 del YCP
  E (Optimist e ILCA) – https://www.ycpe.org.uy\nAgenda: https://navegauy.
- github.io/docencia-de-vela.html#agenda
+ github.io/agenda.html
 URL:https://www.ycpe.org.uy
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-01@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Campeonato ACAL 2026/27 · fecha de enero
@@ -205,27 +204,27 @@ DESCRIPTION:Fecha del campeonato de regatas de ACAL (un domingo por mes). H
  orarios e inscripción a confirmar con el club: admclub@clubacal.org.uy o 
  2619 4839.\nOrganiza: ACAL Náutico Club\nFuente: clubacal.org.uy · calen
  dario de regatas – https://clubacal.org.uy/calendario-de-regatas/\nAgend
- a: https://navegauy.github.io/docencia-de-vela.html#agenda
+ a: https://navegauy.github.io/agenda.html
 URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Colonia náutica de verano · 3.ª quincena
 LOCATION:Nautilus Yachting Club\, Montevideo
 DESCRIPTION:De 4 a 11 años. Turnos de 9 a 13\, de 14 a 18 o doble.\nOrgani
  za: Nautilus Yachting Club\nFuente: nyc.com.uy – https://www.nyc.com.uy/
- colonia-nautica-de-verano-2027/\nAgenda: https://navegauy.github.io/docenc
- ia-de-vela.html#agenda
+ colonia-nautica-de-verano-2027/\nAgenda: https://navegauy.github.io/agenda
+ .html
 URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-premio-aniversario-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 SUMMARY:Premio Aniversario Yacht Club Punta del Este · ILCA
@@ -233,13 +232,13 @@ LOCATION:Yacht Club Punta del Este\, Punta del Este\, Maldonado
 DESCRIPTION:Regatas de la clase ILCA por el aniversario del club\, fundado 
  en febrero de 1924.\nOrganiza: Yacht Club Punta del Este\nFuente: Programa
   de regatas temporada 2027 del YCPE (Optimist e ILCA) – https://www.ycpe
- .org.uy\nAgenda: https://navegauy.github.io/docencia-de-vela.html#agenda
+ .org.uy\nAgenda: https://navegauy.github.io/agenda.html
 URL:https://www.ycpe.org.uy
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-02@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Travesía en kayak Isla Gorriti · febrero
@@ -249,13 +248,13 @@ DESCRIPTION:Travesía en kayak del calendario 2027 de la Intendencia de Mal
  ión de Deportes: 4223 6811\, internos 145 y 146.\nOrganiza: Intendencia d
  e Maldonado\nFuente: Intendencia de Maldonado · turismo deportivo – htt
  ps://www.maldonado.gub.uy/turismo-deportivo\nAgenda: https://navegauy.gith
- ub.io/docencia-de-vela.html#agenda
+ ub.io/agenda.html
 URL:https://www.maldonado.gub.uy/turismo-deportivo
 CATEGORIES:Evento
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-1-ycpe-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270217
 SUMMARY:AUDO 1 · Selectivo Mundial y Norteamericano de Optimist
@@ -263,28 +262,27 @@ LOCATION:Yacht Club Punta del Este\, Punta del Este\, Maldonado
 DESCRIPTION:Primera etapa del selectivo uruguayo de Optimist para los campe
  onatos Mundial y Norteamericano.\nOrganiza: Yacht Club Punta del Este\nFue
  nte: Programa de regatas temporada 2027 del YCPE (Optimist e ILCA) – htt
- ps://www.ycpe.org.uy\nAgenda: https://navegauy.github.io/docencia-de-vela.
- html#agenda
+ ps://www.ycpe.org.uy\nAgenda: https://navegauy.github.io/agenda.html
 URL:https://www.ycpe.org.uy
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Colonia náutica de verano · 4.ª quincena
 LOCATION:Nautilus Yachting Club\, Montevideo
 DESCRIPTION:De 4 a 11 años. Turnos de 9 a 13\, de 14 a 18 o doble.\nOrgani
  za: Nautilus Yachting Club\nFuente: nyc.com.uy – https://www.nyc.com.uy/
- colonia-nautica-de-verano-2027/\nAgenda: https://navegauy.github.io/docenc
- ia-de-vela.html#agenda
+ colonia-nautica-de-verano-2027/\nAgenda: https://navegauy.github.io/agenda
+ .html
 URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-akrata-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Regata Ákrata · ACAL
@@ -294,13 +292,13 @@ DESCRIPTION:Regata del calendario 2026/27 de ACAL. Horarios e inscripción
  a confirmar con el club: admclub@clubacal.org.uy o 2619 4839.\nOrganiza: A
  CAL Náutico Club\nFuente: ACAL Náutico Club\, calendario de regatas 2026
  /27 – https://clubacal.org.uy/calendario-de-regatas/\nAgenda: https://na
- vegauy.github.io/docencia-de-vela.html#agenda
+ vegauy.github.io/agenda.html
 URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-2-nyc-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:AUDO 2 · Selectivo Mundial\, Europeo\, Sudamericano y Norteamerica
@@ -310,14 +308,14 @@ DESCRIPTION:Segunda etapa del calendario 2027 de Optimist\, selectiva para
  los campeonatos internacionales de la clase. Programa a confirmar con AUDO
  .\nOrganiza: Asociación Uruguaya de Optimist (AUDO)\nFuente: Viramos – 
  https://viramos.com/audo-2-nyc-selectivo-mundial-europeo-sudamericano-y-no
- rte-2027\nAgenda: https://navegauy.github.io/docencia-de-vela.html#agenda
+ rte-2027\nAgenda: https://navegauy.github.io/agenda.html
 URL:https://viramos.com/audo-2-nyc-selectivo-mundial-europeo-sudamericano-y
  -norte-2027
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-03@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Campeonato ACAL 2026/27 · fecha de marzo
@@ -327,13 +325,13 @@ DESCRIPTION:Fecha del campeonato de regatas de ACAL (un domingo por mes). H
  orarios e inscripción a confirmar con el club: admclub@clubacal.org.uy o 
  2619 4839.\nOrganiza: ACAL Náutico Club\nFuente: clubacal.org.uy · calen
  dario de regatas – https://clubacal.org.uy/calendario-de-regatas/\nAgend
- a: https://navegauy.github.io/docencia-de-vela.html#agenda
+ a: https://navegauy.github.io/agenda.html
 URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-san-carlos-la-barra-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Travesía en kayak Arroyo San Carlos – La Barra
@@ -343,27 +341,26 @@ DESCRIPTION:Travesía en kayak que cierra el calendario 2027 de la Intenden
   la Dirección de Deportes: 4223 6811\, internos 145 y 146.\nOrganiza: Int
  endencia de Maldonado\nFuente: Intendencia de Maldonado · turismo deporti
  vo – https://www.maldonado.gub.uy/turismo-deportivo\nAgenda: https://nav
- egauy.github.io/docencia-de-vela.html#agenda
+ egauy.github.io/agenda.html
 URL:https://www.maldonado.gub.uy/turismo-deportivo
 CATEGORIES:Evento
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-sudam-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Campeonato Sudamericano de Snipe 2027
 LOCATION:Yacht Club Uruguayo\, Puerto del Buceo\, Montevideo
 DESCRIPTION:Sudamericano de la clase Snipe en Montevideo.\nOrganiza: Yacht 
  Club Uruguayo\nFuente: Viramos – https://viramos.com/snipe-south-america
- n-championship-2027-2027\nAgenda: https://navegauy.github.io/docencia-de-v
- ela.html#agenda
+ n-championship-2027-2027\nAgenda: https://navegauy.github.io/agenda.html
 URL:https://viramos.com/snipe-south-american-championship-2027-2027
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78.ª Regata Meseta de Artigas
@@ -371,13 +368,13 @@ LOCATION:Paysandú\, río Uruguay
 DESCRIPTION:Regata tradicional del río Uruguay. Recorrido\, clases e inscr
  ipción en la web de la regata.\nOrganiza: Yacht Club Paysandú\nFuente: r
  egatameseta.uy – https://www.regatameseta.uy/\nAgenda: https://navegauy.
- github.io/docencia-de-vela.html#agenda
+ github.io/agenda.html
 URL:https://www.regatameseta.uy/
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-cocles-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Regata Cocles · ACAL
@@ -387,13 +384,13 @@ DESCRIPTION:Regata del calendario 2026/27 de ACAL. Horarios e inscripción
  a confirmar con el club: admclub@clubacal.org.uy o 2619 4839.\nOrganiza: A
  CAL Náutico Club\nFuente: ACAL Náutico Club\, calendario de regatas 2026
  /27 – https://clubacal.org.uy/calendario-de-regatas/\nAgenda: https://na
- vegauy.github.io/docencia-de-vela.html#agenda
+ vegauy.github.io/agenda.html
 URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-3-ycu-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270420
 SUMMARY:AUDO 3 · Selectivo Sudamericano de Optimist
@@ -402,13 +399,13 @@ DESCRIPTION:Tercera etapa del calendario 2027 de Optimist\, selectiva para
  el Campeonato Sudamericano. Programa a confirmar con AUDO.\nOrganiza: Asoc
  iación Uruguaya de Optimist (AUDO)\nFuente: Viramos – https://viramos.c
  om/audo-3-ycu-selectivo-sudamericano-2027\nAgenda: https://navegauy.github
- .io/docencia-de-vela.html#agenda
+ .io/agenda.html
 URL:https://viramos.com/audo-3-ycu-selectivo-sudamericano-2027
 CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-aniversario-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:Regata Aniversario ACAL
@@ -418,13 +415,13 @@ DESCRIPTION:Regata aniversario del club\, del calendario 2026/27 de ACAL. H
  orarios e inscripción a confirmar con el club: admclub@clubacal.org.uy o 
  2619 4839.\nOrganiza: ACAL Náutico Club\nFuente: ACAL Náutico Club\, cal
  endario de regatas 2026/27 – https://clubacal.org.uy/calendario-de-regat
- as/\nAgenda: https://navegauy.github.io/docencia-de-vela.html#agenda
+ as/\nAgenda: https://navegauy.github.io/agenda.html
 URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027@ignacioporrini.github.io
-DTSTAMP:20261221T192142Z
+DTSTAMP:20261226T015116Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
@@ -432,8 +429,8 @@ LOCATION:Puerto de Montevideo
 DESCRIPTION:Encuentro de grandes veleros escuela de las armadas de América
  . Declarado de interés nacional.\nOrganiza: Armada Nacional\nFuente: Reso
  lución de Presidencia (PDF) – https://medios.presidencia.gub.uy/legal/2
- 026/resoluciones/09/mdn_336.pdf\nAgenda: https://navegauy.github.io/docenc
- ia-de-vela.html#agenda
+ 026/resoluciones/09/mdn_336.pdf\nAgenda: https://navegauy.github.io/agenda
+ .html
 URL:https://medios.presidencia.gub.uy/legal/2026/resoluciones/09/mdn_336.pd
  f
 CATEGORIES:Evento

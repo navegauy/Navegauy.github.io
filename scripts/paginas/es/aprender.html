@@ -1,0 +1,32 @@
+  <nav class="quick" aria-label="Accesos rápidos">
+    <a href="#escuelas">Escuelas<small>por disciplina y departamento</small></a>
+    <a href="#colonias">Colonias y clínicas<small>niños y adolescentes, este verano</small></a>
+    <a href="#brevet">Brevet<small>el permiso para navegar</small></a>
+    <a href="sup.html">SUP<small>guía para empezar por su cuenta</small></a>
+  </nav>
+
+  <section id="escuelas">
+    <h2>Escuelas</h2>
+    <p class="note">Elija qué quiere aprender y dónde. Escriba siempre a la escuela para confirmar horarios, precios y cupos.</p>
+    <div class="chips" id="disc" role="group" aria-label="Disciplina"></div>
+    <div class="chips" id="deptos" role="group" aria-label="Departamento"></div>
+    <input id="q" type="search" placeholder="Buscar por escuela, ciudad o tipo de clase" aria-label="Buscar escuela">
+    <p class="cuenta" id="cuenta" aria-live="polite"></p>
+    <div class="cards dos" id="lista"></div>
+    <div class="card punteada">
+      <h3>¿Falta una escuela o hay un dato para corregir?</h3>
+      <p>Estamos relevando Canelones, Soriano y el resto del país. Mande el nombre, el departamento, el contacto público y el enlace a su fuente (web, Instagram o Facebook).</p>
+      <div class="contacts"><a href="https://wa.me/59899348110?text=Hola%2C%20quiero%20sumar%20o%20corregir%20una%20escuela%20en%20Navegauy.%0ANombre%3A%20%0ADepartamento%3A%20%0AContacto%20p%C3%BAblico%3A%20%0AFuente%20(enlace)%3A%20" target="_blank" rel="noopener">Enviar por WhatsApp</a></div>
+    </div>
+  </section>
+
+  <section id="colonias">
+    <h2>Colonias de verano y clínicas</h2>
+    <p class="note">Las próximas que publicaron los clubes y las escuelas. Toque una para ver edades, turnos y contacto.</p>
+    <div class="events" data-proximas data-tipos="Escuela de verano,Clínica,Curso" data-max="8" data-vacio="No hay colonias ni clínicas cargadas por ahora."></div>
+  </section>
+
+  <section id="brevet">
+    <h2>Brevet</h2>
+    <div class="card"><p>Es el permiso de navegación y lo otorga la Prefectura Nacional Naval. Para practicar las 100 preguntas del cuestionario puede usar el <a href="https://ignacioporrini.github.io/cuestionario-brevet.html">Cuestionario Brevet</a>, gratis.</p><p class="src">Requisitos oficiales: consultar en la Prefectura Nacional Naval.</p></div>
+  </section>

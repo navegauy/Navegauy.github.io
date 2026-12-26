@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<!-- Página generada por scripts/paginas.py: editar scripts/paginas/es/agenda.html -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agenda náutica de Uruguay: regatas y actividades · Navegauy</title>
+<meta name="description" content="Calendario de regatas, campeonatos, colonias de verano y travesías en Uruguay. Se puede suscribir desde el celular.">
+<meta name="author" content="Ignacio Porrini">
+<link rel="canonical" href="https://navegauy.github.io/agenda.html">
+<meta property="og:title" content="Agenda náutica · Navegauy">
+<meta property="og:description" content="Calendario de regatas, campeonatos, colonias de verano y travesías en Uruguay. Se puede suscribir desde el celular.">
+<meta property="og:url" content="https://navegauy.github.io/agenda.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://navegauy.github.io/og-navegauy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Navegauy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Source+Sans+3:wght@400;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/paginas.css">
+<link rel="stylesheet" href="assets/indice.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="topbar"><a class="marca" href="./"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><nav class="langs" aria-label="Idioma"><a href="agenda.html" hreflang="es" lang="es" title="Español" aria-current="page">ES</a><a href="en/docencia-de-vela.html#agenda" hreflang="en" lang="en" title="English">EN</a><a href="fr/docencia-de-vela.html#agenda" hreflang="fr" lang="fr" title="Français">FR</a><a href="it/docencia-de-vela.html#agenda" hreflang="it" lang="it" title="Italiano">IT</a></nav></div>
+    <nav class="menu" aria-label="Secciones de Navegauy"><a href="aprender.html">Aprender</a><a href="agenda.html" aria-current="page">Agenda</a><a href="competir.html">Competir</a><a href="salir-al-agua.html">Salir al agua</a><a href="clubes.html">Clubes</a><a href="tiendas.html">Tiendas</a><a href="para-profes.html">Para profes</a></nav>
+    <h1>Agenda náutica</h1>
+    <p class="lede">Regatas, colonias de verano, travesías y aniversarios en un solo calendario.</p>
+  </header>
+
+  <section id="suscribirse">
+    <div class="card marcada">
+      <h2>Las fechas en su celular</h2>
+      <p>Suscríbase una vez y cada fecha nueva aparece sola en su calendario.</p>
+      <div class="cta">
+        <a class="btn primary" id="sub-google" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fnavegauy.github.io%2Fagenda-nautica.ics" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn ghost" id="sub-webcal" href="webcal://navegauy.github.io/agenda-nautica.ics">iPhone, Mac y Outlook</a>
+      </div>
+      <details><summary>Otras formas</summary>
+        <p class="note">Si no abre en la computadora: en Google Calendar elija «Otros calendarios», luego «Desde URL», y pegue <span class="mono">https://navegauy.github.io/agenda-nautica.ics</span></p>
+        <div class="contacts"><button class="chip" id="copiar-ics" type="button">Copiar enlace</button><a href="agenda-nautica.ics" download>⬇ Descargar .ics</a></div>
+      </details>
+    </div>
+  </section>
+
+  <section id="fechas">
+    <h2>Próximas fechas</h2>
+    <div class="chips" id="tipos" role="group" aria-label="Tipo de actividad"></div>
+    <div class="chips" id="lugares" role="group" aria-label="Departamento"></div>
+    <p class="cuenta"><span id="cuenta" aria-live="polite"></span> · <span id="actualizado"></span></p>
+    <div class="cards" id="eventos"><p class="note">Cargando la agenda…</p></div>
+    <div class="cards" id="aconfirmar"></div>
+  </section>
+
+  <section id="sumar">
+    <h2>Sumar una fecha</h2>
+    <div class="card punteada">
+      <p>Cursos, clínicas, bautismos, salidas o regatas de club. Mande la fecha, el lugar y el enlace a la fuente (web, Instagram, aviso de regata) y se publica con su crédito.</p>
+      <div class="contacts"><a href="https://wa.me/59899348110?text=Hola%2C%20quiero%20sumar%20una%20actividad%20a%20la%20Agenda%20N%C3%A1utica.%0AActividad%3A%20%0AFecha%20y%20hora%3A%20%0ALugar%3A%20%0AOrganiza%3A%20%0AFuente%20(enlace)%3A%20" target="_blank" rel="noopener">Enviar por WhatsApp</a></div>
+    </div>
+    <p class="note">Los campeonatos completos están en <a href="https://viramos.com/championships/all" target="_blank" rel="noopener">Viramos</a> y en <a href="https://mateovidal.com/" target="_blank" rel="noopener">Cabo</a>.</p>
+  </section>
+
+  <footer><a href="./">Navegauy</a> · Cada dato con su fuente: ante la duda, manda la fuente.<br>Un proyecto de Ignacio Porrini, instructor de vela · <a href="https://wa.me/59899348110?text=Hola%2C%20le%20escribo%20por%20Navegauy%3A%20" target="_blank" rel="noopener">Escribir por WhatsApp</a></footer>
+</div>
+<script src="assets/agenda.js" defer></script>
+<script src="assets/indice.js" defer></script>
+<script src="assets/compartir.js" defer></script>
+<script>(function(){var m=document.querySelector('.menu'),a=m&&m.querySelector('[aria-current]');if(a)m.scrollLeft=a.offsetLeft-m.offsetLeft-16})()</script>
+</body>
+</html>

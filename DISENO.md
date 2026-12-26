@@ -7,6 +7,7 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 - **Lema:** «Toda la vela de Uruguay en un solo lugar».
 - **Metáfora de diseño:** una guía de consulta, como un derrotero. Secciones según lo que la persona necesita, fichas con su fuente al pie y el acento verde de la boya de babor.
 - **Cada dato con su fuente.** Toda ficha lleva el enlace a la fuente original. Ante la duda, manda la fuente.
+- **Público principal: quien quiere aprender** (decisión del 25/12/2026). La portada abre con «¿Quiere aprender a navegar?»; las demás personas (quien compite, clubes, profes, empresas) tienen su propia página.
 - **Trato de usted**, con léxico rioplatense, preferentemente uruguayo (por ejemplo «leash», no «invento»).
 - **Sin sponsors ni patrocinios.** Las tiendas aparecen por orden de relevamiento, no por recomendación.
 - **Personas:** solo instituciones. Una persona aparece únicamente cuando su asociación la publica como referente en su propia fuente.
@@ -52,11 +53,32 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 - **Barra superior común (`.topbar`):** logo de 32 px, «Navega**uy**» (con «uy» en `--buoy`) que lleva a la portada, y el botón del otro idioma a la derecha. La usan todas las páginas menos la portada, que tiene su propio encabezado grande.
 - En pantallas de 1000 px o más, las fichas de escuelas, referentes y tiendas van en dos columnas.
 
+### Páginas por tema (diciembre 2026, por ahora solo en español)
+
+| Página | Para quién | Contiene |
+|---|---|---|
+| `index.html` | quien quiere aprender | acceso por disciplina, secciones y próximas fechas |
+| `aprender.html` | principiantes y familias | escuelas con filtros, colonias y clínicas, Brevet |
+| `agenda.html` | todos | suscripción y fechas por mes, con filtros por tipo y departamento |
+| `competir.html` | quien ya navega | próximas regatas, inscripciones y resultados, asociaciones, temporadas |
+| `salir-al-agua.html` | quien no tiene barco | SUP, Embarcate (solo contacto: está en prueba) y travesías en kayak |
+| `clubes.html` | clubes | listado, aniversarios y kit |
+| `tiendas.html` | quien compra o repara | tiendas y servicios |
+| `para-profes.html` | profes | herramientas, formación y llamados |
+
+- **Un tema, un nombre:** el mismo en la portada, el menú y el título de la página.
+- **Se generan** con `python3 scripts/paginas.py` desde `scripts/paginas/es/*.html`. No editar el HTML generado.
+- **Escuelas y clubes** salen de un solo listado, `assets/datos-es.js`. Un club sin escuela confirmada va solo en Clubes (`r:'c'`).
+- **`docencia-de-vela.html`** es una página de paso: manda cada enlace viejo (`#escuelas`, `#esc-…`, `#ev-…`) a su lugar nuevo. No borrarla.
+- **Textos con fecha:** lo que vence va en la agenda, que lo oculta sola; en las fichas fijas no se anuncian fechas futuras.
+- **Otros idiomas:** mientras no se traduzcan, el selector lleva a la sección equivalente de `docencia-de-vela.html` en ese idioma.
+
 ## 6. Componentes
 
 - **Ficha (`.card`):** fondo `--surface`, borde de 1 px y radio de 10 a 12 px. Ficha destacada: borde de 2 px `--buoy`. Ficha de invitación («¿Falta su escuela?»): borde punteado.
 - **Metadatos (`.meta`):** lugar, fecha y tipo en letra mono.
-- **Contactos (`.contacts`):** pastillas con teléfono, WhatsApp, mail o web.
+- **Menú (`.menu`):** las siete secciones, en todas las páginas menos la portada; en el celular se desliza hacia el costado.
+- **Contactos (`.contacts`):** todos se pueden tocar, también los mails; mínimo 44 px. Pastillas con teléfono, WhatsApp, mail o web.
 - **Fuente (`.src`):** al pie de cada ficha, en `--muted`.
 - **Etiqueta (`.tag`):** mono en mayúsculas, fondo `--buoy-bg`; `.tag.warn` con borde `--flag` para avisos.
 - **Filtros (`.chip`):** botones redondeados con `aria-pressed`; el activo lleva fondo `--buoy-bg`.

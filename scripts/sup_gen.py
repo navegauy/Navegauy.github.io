@@ -4,6 +4,7 @@ Uso: python3 sup_gen.py <raiz del repo>. Los textos en francés e italiano está
 import json, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from sup_i18n import FR, IT
+from paginas import menu
 
 raiz = pathlib.Path(sys.argv[1])
 
@@ -83,7 +84,7 @@ T = {
          ["Se cayó y la tabla quedó a su lado. ¿Cómo vuelve a subir?","Por el costado, a la altura del asa del medio: se toma del asa, sube de panza, se pone de rodillas y recién ahí se para."],
          ["¿Cuánto debe medir el remo?","Con el brazo estirado hacia arriba, el puño del remo tiene que llegar a la muñeca."]],
   ap_h="¿Dónde aprender?",
-  ap_p='Escuelas, alquileres y colonias con SUP en <a href="docencia-de-vela.html#escuelas">Aprender</a> y en la <a href="docencia-de-vela.html#agenda">agenda</a> de Navegauy.',
+  ap_p='Escuelas, alquileres y colonias con SUP en <a href="aprender.html?disc=S">Aprender</a> y en la <a href="agenda.html">agenda</a> de Navegauy.',
   foot="Navegauy · Cada dato con su fuente · Un proyecto de Ignacio Porrini",
  ),
  "en": dict(
@@ -208,6 +209,7 @@ def pagina(k):
     B = "https://navegauy.github.io/"
     pre = "../" if en else ""
     langs = "".join(f'<a href="{pre}{"" if c == "es" else c + "/"}sup.html" hreflang="{c}" lang="{c}" title="{n}"{' aria-current="page"' if c == k else ""}>{c.upper()}</a>' for c, n in [("es", "Español"), ("en", "English"), ("fr", "Français"), ("it", "Italiano")])
+    menu_es = "" if en else menu("salir-al-agua").replace(' aria-current="page"', ' aria-current="true"') + "<script>(function(){var m=document.querySelector('.menu'),a=m.querySelector('[aria-current]');if(a)m.scrollLeft=a.offsetLeft-m.offsetLeft-16})()</script>"
     aria = {"es": "Idioma", "en": "Language", "fr": "Langue", "it": "Lingua"}[k]
     opts = "".join(f'<option value="{p[0]}">{p[1]}</option>' for p in playas)
     pills = "".join(f'<span class="pill">{x}</span>' for x in t["eq_pills"])
@@ -248,7 +250,7 @@ def pagina(k):
 </head>
 <body>
 <div class="wrap">
-  <div class="topbar"><a class="marca" href="{t['home']}"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><nav class="langs" aria-label="{aria}">{langs}</nav></div>
+  <div class="topbar"><a class="marca" href="{t['home']}"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="var(--sea)"/><path d="M29 10 L29 38 L42 38 Z" fill="#fff"/><path d="M27 15 L27 38 L16 38 Z" fill="#fff" opacity=".75"/><path d="M12 41 Q20 46 28 41 T44 41" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Navega<b>uy</b></span></a><nav class="langs" aria-label="{aria}">{langs}</nav></div>{menu_es}
   <header><h1>{t['h1']}</h1><p class="lede">{t['lede']}</p></header>
 
   <section class="card" id="equipo"><h2>{t['eq_h']}</h2><div class="pills">{pills}</div><ul>{li(t['eq'])}</ul><p class="small" style="margin-top:10px">{t['eq_src']}</p></section>

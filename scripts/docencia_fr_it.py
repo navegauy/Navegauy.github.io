@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Genera fr/docencia-de-vela.html e it/docencia-de-vela.html a partir de en/docencia-de-vela.html,
-con las traducciones de docencia_i18n_a/b/c.py, y pone el selector de 4 idiomas en las versiones es y en.
+con las traducciones de docencia_i18n_a/b/c.py, y pone el selector de 4 idiomas en la versión en.
 Uso: python3 scripts/docencia_fr_it.py <raiz del repo>. Si cambia la página en inglés, se vuelve a correr."""
 import sys, re, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -56,7 +56,8 @@ for k, col in (("fr", 1), ("it", 2)):
     (raiz / k).mkdir(exist_ok=True)
     (raiz / k / PAG).write_text(h, encoding="utf-8")
 
-for k, ruta in (("es", raiz / PAG), ("en", raiz / "en" / PAG)):
+# La versión en español ya no existe como página única: se dividió en páginas por tema (scripts/paginas.py)
+for k, ruta in (("en", raiz / "en" / PAG),):
     h = ruta.read_text(encoding="utf-8")
     ruta.write_text(pie(comunes(h, k), k), encoding="utf-8")
 
