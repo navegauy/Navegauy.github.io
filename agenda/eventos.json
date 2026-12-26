@@ -611,6 +611,35 @@
       }
     },
     {
+      "id": "oceanografia-inscripcion-2027",
+      "titulo": "Inscripciones · Licenciatura en Oceanografía",
+      "inicio": "2027-02-03",
+      "fin": "2027-02-24",
+      "lugar": "CURE, sedes Maldonado y Rocha · inscripción en línea",
+      "tipo": "Formación",
+      "organiza": "Universidad de la República (Udelar)",
+      "detalle": "La carrera se inaugura en 2027. Es pública y gratuita. La inscripción es en línea, en bedelias.udelar.edu.uy, con bachillerato completo, documento y carné de salud vigentes. Consultas: uae@cure.edu.uy.",
+      "fuente": {
+        "nombre": "CURE · Generación 2027",
+        "url": "https://www.cure.edu.uy/generacion-2027/"
+      },
+      "en": {
+        "titulo": "Enrolment · Bachelor's degree in Oceanography",
+        "detalle": "The degree opens in 2027. It is public and free of charge. Enrolment is online at bedelias.udelar.edu.uy; completed secondary education, a valid ID and a valid health card are required. Questions: uae@cure.edu.uy.",
+        "lugar": "CURE, Maldonado and Rocha campuses · online enrolment"
+      },
+      "fr": {
+        "titulo": "Inscriptions · Licence en océanographie",
+        "detalle": "La formation ouvre en 2027. Elle est publique et gratuite. L'inscription se fait en ligne sur bedelias.udelar.edu.uy, avec le baccalauréat, une pièce d'identité et un carnet de santé en cours de validité. Renseignements : uae@cure.edu.uy.",
+        "lugar": "CURE, sites de Maldonado et Rocha · inscription en ligne"
+      },
+      "it": {
+        "titulo": "Iscrizioni · Laurea in Oceanografia",
+        "detalle": "Il corso di laurea apre nel 2027. È pubblico e gratuito. L'iscrizione è online su bedelias.udelar.edu.uy, con diploma di scuola superiore, documento d'identità e tessera sanitaria validi. Informazioni: uae@cure.edu.uy.",
+        "lugar": "CURE, sedi di Maldonado e Rocha · iscrizione online"
+      }
+    },
+    {
       "id": "ycpe-premio-aniversario-2027",
       "titulo": "Premio Aniversario Yacht Club Punta del Este · ILCA",
       "inicio": "2027-02-06",

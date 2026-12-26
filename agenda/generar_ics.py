@@ -19,11 +19,11 @@ d = lambda s: dt.date.fromisoformat(s)
 stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 TIPO = {
  "en": {"Campeonato": "Championship", "Regata de club": "Club regatta", "Aniversario": "Anniversary",
-        "Escuela de verano": "Summer school", "Evento": "Event", "Curso": "Course", "Clínica": "Clinic"},
+        "Escuela de verano": "Summer school", "Evento": "Event", "Curso": "Course", "Formación": "Training", "Clínica": "Clinic"},
  "fr": {"Campeonato": "Championnat", "Regata de club": "Régate de club", "Aniversario": "Anniversaire",
-        "Escuela de verano": "Stage d'été", "Evento": "Événement", "Curso": "Cours", "Clínica": "Stage"},
+        "Escuela de verano": "Stage d'été", "Evento": "Événement", "Curso": "Cours", "Formación": "Formation", "Clínica": "Stage"},
  "it": {"Campeonato": "Campionato", "Regata de club": "Regata di club", "Aniversario": "Anniversario",
-        "Escuela de verano": "Campo estivo", "Evento": "Evento", "Curso": "Corso", "Clínica": "Clinic"},
+        "Escuela de verano": "Campo estivo", "Evento": "Evento", "Curso": "Corso", "Formación": "Formazione", "Clínica": "Clinic"},
 }
 NOMBRE = {"es": "Agenda Náutica Uruguay", "en": "Uruguay Sailing Calendar", "fr": "Calendrier nautique de l'Uruguay", "it": "Calendario nautico dell'Uruguay"}
 DESC = {"es": "Regatas de club\\, escuelas de verano\\, aniversarios y campeonatos de la náutica uruguaya. Cada evento con su fuente.",
