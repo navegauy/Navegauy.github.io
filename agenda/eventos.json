@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-26",
   "eventos": [
     {
       "id": "estacada-86",
@@ -997,6 +997,34 @@
         "titulo": "Sail Montevideo 2027 · Velas Latinoamérica",
         "detalle": "Raduno dei grandi velieri scuola delle marine delle Americhe. Dichiarato di interesse nazionale.",
         "lugar": "Porto di Montevideo"
+      }
+    },
+    {
+      "id": "j24-sudam-2027",
+      "titulo": "Campeonato Sudamericano J24 2027",
+      "inicio": "2027-11-16",
+      "fin": "2027-11-21",
+      "lugar": "Yacht Club Uruguayo, Puerto del Buceo, Montevideo",
+      "tipo": "Campeonato",
+      "organiza": "Yacht Club Uruguayo",
+      "detalle": "Sudamericano de la clase J24 en Montevideo. Inscripción y logística: regatas@ycu.org.uy.",
+      "fuente": {
+        "nombre": "Instagram del Yacht Club Uruguayo",
+        "url": "https://www.instagram.com/yachtcluburuguayo/"
+      },
+      "en": {
+        "titulo": "J24 South American Championship 2027",
+        "detalle": "J24 class South American championship in Montevideo. Registration and logistics: regatas@ycu.org.uy."
+      },
+      "fr": {
+        "titulo": "Championnat d'Amérique du Sud de J24 2027",
+        "detalle": "Championnat sud-américain de la classe J24 à Montevideo. Inscriptions et logistique : regatas@ycu.org.uy.",
+        "lugar": "Yacht Club Uruguayo, port du Buceo, Montevideo"
+      },
+      "it": {
+        "titulo": "Campionato Sudamericano J24 2027",
+        "detalle": "Campionato sudamericano della classe J24 a Montevideo. Iscrizioni e logistica: regatas@ycu.org.uy.",
+        "lugar": "Yacht Club Uruguayo, porto del Buceo, Montevideo"
       }
     }
   ],
