@@ -135,7 +135,7 @@ PASO = '''<!doctype html>
 (function(){
  var h=decodeURIComponent(location.hash.slice(1)),d='./';
  var S={aniversarios:'clubes.html#aniversarios',escuelas:'aprender.html#escuelas',formacion:'para-profes.html#formacion',campeonatos:'competir.html#campeonatos',referentes:'competir.html#asociaciones',tiendas:'tiendas.html',agenda:'agenda.html'};
- var C={'esc-club-nautico-de-carrasco-y-punta-gorda':1,'esc-club-de-los-balleneros':1,'esc-club-yachting-y-pesca':1,'esc-club-nautico-puerto-sauce':1,'esc-yacht-club-salto':1};
+ var C={'esc-club-de-los-balleneros':1,'esc-club-yachting-y-pesca':1,'esc-club-nautico-puerto-sauce':1,'esc-yacht-club-salto':1};
  if(S[h])d=S[h];
  else if(C[h])d='clubes.html#club-'+h.slice(4);
  else if(h.indexOf('esc-')===0)d='aprender.html#'+h;
