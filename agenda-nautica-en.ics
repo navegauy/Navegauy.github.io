@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sudestada-colonia-2026-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270227
 SUMMARY:Summer camp · Club Náutico Sudestada
@@ -29,7 +29,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-heber-ansorena-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:Heber Ansorena Trophy · ILCA · YCPE
@@ -43,7 +43,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:match-race-series-pde-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270107
 SUMMARY:Match Race Series 2027 · Punta del Este
@@ -59,7 +59,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Summer sailing camp · 1st fortnight
@@ -74,7 +74,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-selectivo-playa-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Snipe Trials · 6th South American Beach Games
@@ -90,7 +90,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-multiclase-sura-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Seguros SURA Multiclass Regatta · YCPE
@@ -104,7 +104,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-01-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Gorriti Island Kayak Crossing · January
@@ -120,7 +120,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:semana-clasicos-pde-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270122
 SUMMARY:Punta del Este Classic Yacht Week 2027
@@ -135,7 +135,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Summer sailing camp · 2nd fortnight
@@ -149,7 +149,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex South Atlantic Circuit 2027 · Buenos Aires – Punta del Est
@@ -166,7 +166,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex South Atlantic Circuit 2027 · Races in Punta del Este
@@ -181,7 +181,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-ernesto-de-francesco-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Ernesto De Francesco Trophy · Optimist · YCPE
@@ -195,7 +195,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-01-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ACAL Championship 2026/27 · January race day
@@ -211,7 +211,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Summer sailing camp · 3rd fortnight
@@ -225,7 +225,7 @@ CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
 UID:oceanografia-inscripcion-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270225
 SUMMARY:Enrolment · Bachelor's degree in Oceanography
@@ -242,8 +242,25 @@ URL:https://fcien.edu.uy/licenciatura-en-oceanografia/
 CATEGORIES:Training
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-pde-fecha1-2027-en@navegauy.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:J70 · Season's first race day in Punta del Este
+LOCATION:Punta del Este\, Maldonado
+DESCRIPTION:First summer race day for the J70 fleet\, part of the YCPE raci
+ ng programme. Times to be confirmed with the club.\nOrganizer: Yacht Club 
+ Punta del Este\nSource: El Observador · La agenda de la vela en el verano
+  2027 – https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027
+ -punta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n60
+ 68039\nCalendar: https://navegauy.github.io/en/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Club regatta
+END:VEVENT
+BEGIN:VEVENT
 UID:ycpe-premio-aniversario-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 SUMMARY:Yacht Club Punta del Este Anniversary Trophy · ILCA
@@ -257,7 +274,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-02-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Gorriti Island Kayak Crossing · February
@@ -273,7 +290,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-1-ycpe-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270217
 SUMMARY:AUDO 1 · Optimist World and North American Trials
@@ -287,7 +304,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Summer sailing camp · 4th fortnight
@@ -300,8 +317,25 @@ URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Summer school
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-fecha2-2027-en@navegauy.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:J70 · Season's second race day
+LOCATION:Venue to be confirmed
+DESCRIPTION:Second summer race day for the J70 fleet. The press article giv
+ es the day but not the venue\; check with the YCPE.\nOrganizer: Flota J70 
+ (a confirmar)\nSource: El Observador · La agenda de la vela en el verano 
+ 2027 – https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-
+ punta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n606
+ 8039\nCalendar: https://navegauy.github.io/en/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Club regatta
+END:VEVENT
+BEGIN:VEVENT
 UID:acal-regata-akrata-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Ákrata Regatta · ACAL
@@ -317,7 +351,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-2-nyc-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:AUDO 2 · Optimist World\, European\, South American and North Amer
@@ -334,7 +368,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-03-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:ACAL Championship 2026/27 · March race day
@@ -350,7 +384,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-san-carlos-la-barra-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:San Carlos Stream – La Barra Kayak Crossing
@@ -366,7 +400,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-sudam-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Snipe South American Championship 2027
@@ -380,7 +414,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78th Meseta de Artigas Regatta
@@ -394,7 +428,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-cocles-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Cocles Regatta · ACAL
@@ -409,8 +443,25 @@ URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-campeonato-uruguayo-2027-en@navegauy.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Uruguayan J70 Championship 2027
+LOCATION:Venue to be confirmed
+DESCRIPTION:Sailed over two weekends: April 10-11 and 17-18. Venue and noti
+ ce of race not yet published.\nOrganizer: Clase J70 (a confirmar)\nSource:
+  El Observador · La agenda de la vela en el verano 2027 – https://www.e
+ lobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-del-este-se-vist
+ e-gala-recibir-los-mejores-eventos-la-temporada-n6068039\nCalendar: https:
+ //navegauy.github.io/en/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Championship
+END:VEVENT
+BEGIN:VEVENT
 UID:audo-3-ycu-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270420
 SUMMARY:AUDO 3 · Optimist South American Trials
@@ -425,7 +476,7 @@ CATEGORIES:Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-aniversario-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:ACAL Anniversary Regatta
@@ -441,7 +492,7 @@ CATEGORIES:Club regatta
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
@@ -457,7 +508,7 @@ CATEGORIES:Event
 END:VEVENT
 BEGIN:VEVENT
 UID:j24-sudam-2027-en@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271122
 SUMMARY:J24 South American Championship 2027

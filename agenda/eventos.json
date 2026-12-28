@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-28",
   "eventos": [
     {
       "id": "estacada-86",
@@ -640,6 +640,31 @@
       }
     },
     {
+      "id": "j70-pde-fecha1-2027",
+      "titulo": "J70 · 1.ª fecha de la temporada en Punta del Este",
+      "inicio": "2027-02-05",
+      "lugar": "Punta del Este, Maldonado",
+      "tipo": "Regata de club",
+      "organiza": "Yacht Club Punta del Este",
+      "detalle": "Primera fecha de la flota J70 en el verano, dentro del programa de regatas del YCPE. Horarios a confirmar con el club.",
+      "fuente": {
+        "nombre": "El Observador · La agenda de la vela en el verano 2027",
+        "url": "https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039"
+      },
+      "en": {
+        "titulo": "J70 · Season's first race day in Punta del Este",
+        "detalle": "First summer race day for the J70 fleet, part of the YCPE racing programme. Times to be confirmed with the club."
+      },
+      "fr": {
+        "titulo": "J70 · Première journée de la saison à Punta del Este",
+        "detalle": "Première journée estivale de la flotte J70, au programme de régates du YCPE. Horaires à confirmer auprès du club."
+      },
+      "it": {
+        "titulo": "J70 · Prima giornata della stagione a Punta del Este",
+        "detalle": "Prima giornata estiva della flotta J70, nel programma di regate dello YCPE. Orari da confermare con il club."
+      }
+    },
+    {
       "id": "ycpe-premio-aniversario-2027",
       "titulo": "Premio Aniversario Yacht Club Punta del Este · ILCA",
       "inicio": "2027-02-06",
@@ -743,6 +768,34 @@
       "it": {
         "titulo": "Campo estivo di vela · 4ª quindicina",
         "detalle": "Dai 4 agli 11 anni. Turni dalle 9 alle 13, dalle 14 alle 18 o giornata intera."
+      }
+    },
+    {
+      "id": "j70-fecha2-2027",
+      "titulo": "J70 · 2.ª fecha de la temporada",
+      "inicio": "2027-02-20",
+      "lugar": "Sede a confirmar",
+      "tipo": "Regata de club",
+      "organiza": "Flota J70 (a confirmar)",
+      "detalle": "Segunda fecha de la flota J70 en el verano. La nota de prensa da el día pero no la sede; confirmar con el YCPE.",
+      "fuente": {
+        "nombre": "El Observador · La agenda de la vela en el verano 2027",
+        "url": "https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039"
+      },
+      "en": {
+        "titulo": "J70 · Season's second race day",
+        "detalle": "Second summer race day for the J70 fleet. The press article gives the day but not the venue; check with the YCPE.",
+        "lugar": "Venue to be confirmed"
+      },
+      "fr": {
+        "titulo": "J70 · Deuxième journée de la saison",
+        "detalle": "Deuxième journée estivale de la flotte J70. L'article de presse donne le jour mais pas le lieu ; à vérifier auprès du YCPE.",
+        "lugar": "Lieu à confirmer"
+      },
+      "it": {
+        "titulo": "J70 · Seconda giornata della stagione",
+        "detalle": "Seconda giornata estiva della flotta J70. L'articolo di stampa indica il giorno ma non la sede; verificare con lo YCPE.",
+        "lugar": "Sede da confermare"
       }
     },
     {
@@ -940,6 +993,35 @@
         "titulo": "Regata Cocles · ACAL",
         "detalle": "Regata del calendario 2026/27 dell'ACAL. Orari e iscrizione da confermare con il club: admclub@clubacal.org.uy o +598 2619 4839.",
         "lugar": "ACAL Náutico Club, Rambla República de Chile 4520, spiaggia di Malvín, Montevideo"
+      }
+    },
+    {
+      "id": "j70-campeonato-uruguayo-2027",
+      "titulo": "Campeonato Uruguayo de J70 2027",
+      "inicio": "2027-04-10",
+      "fin": "2027-04-18",
+      "lugar": "Sede a confirmar",
+      "tipo": "Campeonato",
+      "organiza": "Clase J70 (a confirmar)",
+      "detalle": "Se corre en dos fines de semana: 10-11 y 17-18 de abril. Sede y aviso de regata todavía sin publicar.",
+      "fuente": {
+        "nombre": "El Observador · La agenda de la vela en el verano 2027",
+        "url": "https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039"
+      },
+      "en": {
+        "titulo": "Uruguayan J70 Championship 2027",
+        "detalle": "Sailed over two weekends: April 10-11 and 17-18. Venue and notice of race not yet published.",
+        "lugar": "Venue to be confirmed"
+      },
+      "fr": {
+        "titulo": "Championnat d'Uruguay de J70 2027",
+        "detalle": "Couru sur deux week-ends : 10-11 et 17-18 avril. Lieu et avis de course pas encore publiés.",
+        "lugar": "Lieu à confirmer"
+      },
+      "it": {
+        "titulo": "Campionato uruguaiano J70 2027",
+        "detalle": "Si corre in due fine settimana: 10-11 e 17-18 aprile. Sede e bando di regata non ancora pubblicati.",
+        "lugar": "Sede da confermare"
       }
     },
     {

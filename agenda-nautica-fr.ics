@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sudestada-colonia-2026-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270227
 SUMMARY:Stage de vacances · Club Náutico Sudestada
@@ -30,7 +30,7 @@ CATEGORIES:Stage d'été
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-heber-ansorena-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:Prix Heber Ansorena · ILCA · YCPE
@@ -44,7 +44,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:match-race-series-pde-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270107
 SUMMARY:Match Race Series 2027 · Punta del Este
@@ -60,7 +60,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Stage de voile d'été · 1ʳᵉ quinzaine
@@ -75,7 +75,7 @@ CATEGORIES:Stage d'été
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-selectivo-playa-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Sélection de Snipe · VIᵉ Jeux sud-américains de plage
@@ -91,7 +91,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-multiclase-sura-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Régate multiséries Seguros SURA · YCPE
@@ -106,7 +106,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-01-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Traversée en kayak de l'île Gorriti · janvier
@@ -122,7 +122,7 @@ CATEGORIES:Événement
 END:VEVENT
 BEGIN:VEVENT
 UID:semana-clasicos-pde-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270122
 SUMMARY:Semaine des voiliers classiques de Punta del Este 2027
@@ -137,7 +137,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Stage de voile d'été · 2ᵉ quinzaine
@@ -151,7 +151,7 @@ CATEGORIES:Stage d'été
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Course Buenos Aires – Punta
@@ -168,7 +168,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Régates à Punta del Este
@@ -183,7 +183,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-ernesto-de-francesco-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Prix Ernesto De Francesco · Optimist · YCPE
@@ -197,7 +197,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-01-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Championnat ACAL 2026/27 · manche de janvier
@@ -213,7 +213,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Stage de voile d'été · 3ᵉ quinzaine
@@ -227,7 +227,7 @@ CATEGORIES:Stage d'été
 END:VEVENT
 BEGIN:VEVENT
 UID:oceanografia-inscripcion-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270225
 SUMMARY:Inscriptions · Licence en océanographie
@@ -244,8 +244,25 @@ URL:https://fcien.edu.uy/licenciatura-en-oceanografia/
 CATEGORIES:Formation
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-pde-fecha1-2027-fr@navegauy.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:J70 · Première journée de la saison à Punta del Este
+LOCATION:Punta del Este\, Maldonado
+DESCRIPTION:Première journée estivale de la flotte J70\, au programme de 
+ régates du YCPE. Horaires à confirmer auprès du club.\nOrganisateur: Ya
+ cht Club Punta del Este\nSource: El Observador · La agenda de la vela en 
+ el verano 2027 – https://www.elobservador.com.uy/la-agenda-la-vela-el-ve
+ rano-2027-punta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temp
+ orada-n6068039\nCalendrier: https://navegauy.github.io/fr/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Régate de club
+END:VEVENT
+BEGIN:VEVENT
 UID:ycpe-premio-aniversario-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 SUMMARY:Prix Anniversaire du Yacht Club Punta del Este · ILCA
@@ -259,7 +276,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-02-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Traversée en kayak de l'île Gorriti · février
@@ -275,7 +292,7 @@ CATEGORIES:Événement
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-1-ycpe-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270217
 SUMMARY:AUDO 1 · Sélection Optimist pour les Mondiaux et le Nord-América
@@ -291,7 +308,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Stage de voile d'été · 4ᵉ quinzaine
@@ -304,8 +321,26 @@ URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Stage d'été
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-fecha2-2027-fr@navegauy.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:J70 · Deuxième journée de la saison
+LOCATION:Lieu à confirmer
+DESCRIPTION:Deuxième journée estivale de la flotte J70. L'article de pres
+ se donne le jour mais pas le lieu \; à vérifier auprès du YCPE.\nOrgani
+ sateur: Flota J70 (a confirmar)\nSource: El Observador · La agenda de la 
+ vela en el verano 2027 – https://www.elobservador.com.uy/la-agenda-la-ve
+ la-el-verano-2027-punta-del-este-se-viste-gala-recibir-los-mejores-eventos
+ -la-temporada-n6068039\nCalendrier: https://navegauy.github.io/fr/agenda.h
+ tml
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Régate de club
+END:VEVENT
+BEGIN:VEVENT
 UID:acal-regata-akrata-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Régate Ákrata · ACAL
@@ -321,7 +356,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-2-nyc-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:AUDO 2 · Sélection Optimist : Mondial\, Européen\, Sud-Américai
@@ -339,7 +374,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-03-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Championnat ACAL 2026/27 · manche de mars
@@ -355,7 +390,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-san-carlos-la-barra-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Traversée en kayak Arroyo San Carlos – La Barra
@@ -371,7 +406,7 @@ CATEGORIES:Événement
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-sudam-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Championnat d'Amérique du Sud de Snipe 2027
@@ -385,7 +420,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78ᵉ Régate Meseta de Artigas
@@ -399,7 +434,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-cocles-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Régate Cocles · ACAL
@@ -414,8 +449,25 @@ URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-campeonato-uruguayo-2027-fr@navegauy.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Championnat d'Uruguay de J70 2027
+LOCATION:Lieu à confirmer
+DESCRIPTION:Couru sur deux week-ends : 10-11 et 17-18 avril. Lieu et avis d
+ e course pas encore publiés.\nOrganisateur: Clase J70 (a confirmar)\nSour
+ ce: El Observador · La agenda de la vela en el verano 2027 – https://ww
+ w.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-del-este-se-v
+ iste-gala-recibir-los-mejores-eventos-la-temporada-n6068039\nCalendrier: h
+ ttps://navegauy.github.io/fr/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Championnat
+END:VEVENT
+BEGIN:VEVENT
 UID:audo-3-ycu-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270420
 SUMMARY:AUDO 3 · Sélection Optimist pour le Sud-Américain
@@ -430,7 +482,7 @@ CATEGORIES:Championnat
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-aniversario-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:Régate anniversaire de l'ACAL
@@ -447,7 +499,7 @@ CATEGORIES:Régate de club
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
@@ -463,7 +515,7 @@ CATEGORIES:Événement
 END:VEVENT
 BEGIN:VEVENT
 UID:j24-sudam-2027-fr@navegauy.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271122
 SUMMARY:Championnat d'Amérique du Sud de J24 2027

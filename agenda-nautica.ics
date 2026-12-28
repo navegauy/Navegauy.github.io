@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sudestada-colonia-2026-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270227
 SUMMARY:Colonia de vacaciones · Club Náutico Sudestada
@@ -29,7 +29,7 @@ CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-heber-ansorena-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:Premio Heber Ansorena · ILCA · YCPE
@@ -43,7 +43,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:match-race-series-pde-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270107
 SUMMARY:Match Race Series 2027 · Punta del Este
@@ -59,7 +59,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q1@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Colonia náutica de verano · 1.ª quincena
@@ -73,7 +73,7 @@ CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-selectivo-playa-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Selectivo de Snipe · VI Juegos Suramericanos de Playa
@@ -89,7 +89,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-multiclase-sura-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Regata Multiclase Seguros SURA · YCPE
@@ -103,7 +103,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-01@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Travesía en kayak Isla Gorriti · enero
@@ -119,7 +119,7 @@ CATEGORIES:Evento
 END:VEVENT
 BEGIN:VEVENT
 UID:semana-clasicos-pde-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270122
 SUMMARY:Semana de Clásicos Punta del Este 2027
@@ -134,7 +134,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q2@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270130
 SUMMARY:Colonia náutica de verano · 2.ª quincena
@@ -148,7 +148,7 @@ CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-bapde@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Regata Buenos Aires – Punta
@@ -165,7 +165,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:rcas-2027-pde@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rolex Circuito Atlántico Sur 2027 · Regatas en Punta del Este
@@ -180,7 +180,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:ycpe-ernesto-de-francesco-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Premio Ernesto De Francesco · Optimist · YCPE
@@ -194,7 +194,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-01@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Campeonato ACAL 2026/27 · fecha de enero
@@ -210,7 +210,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q3@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Colonia náutica de verano · 3.ª quincena
@@ -224,7 +224,7 @@ CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
 UID:oceanografia-inscripcion-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270225
 SUMMARY:Inscripciones · Licenciatura en Oceanografía
@@ -240,8 +240,25 @@ URL:https://fcien.edu.uy/licenciatura-en-oceanografia/
 CATEGORIES:Formación
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-pde-fecha1-2027@ignacioporrini.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:J70 · 1.ª fecha de la temporada en Punta del Este
+LOCATION:Punta del Este\, Maldonado
+DESCRIPTION:Primera fecha de la flota J70 en el verano\, dentro del program
+ a de regatas del YCPE. Horarios a confirmar con el club.\nOrganiza: Yacht 
+ Club Punta del Este\nFuente: El Observador · La agenda de la vela en el v
+ erano 2027 – https://www.elobservador.com.uy/la-agenda-la-vela-el-verano
+ -2027-punta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporad
+ a-n6068039\nAgenda: https://navegauy.github.io/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Regata de club
+END:VEVENT
+BEGIN:VEVENT
 UID:ycpe-premio-aniversario-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 SUMMARY:Premio Aniversario Yacht Club Punta del Este · ILCA
@@ -255,7 +272,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-gorriti-2027-02@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Travesía en kayak Isla Gorriti · febrero
@@ -271,7 +288,7 @@ CATEGORIES:Evento
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-1-ycpe-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270217
 SUMMARY:AUDO 1 · Selectivo Mundial y Norteamericano de Optimist
@@ -285,7 +302,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc-colonia-q4@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Colonia náutica de verano · 4.ª quincena
@@ -298,8 +315,25 @@ URL:https://www.nyc.com.uy/colonia-nautica-de-verano-2027/
 CATEGORIES:Escuela de verano
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-fecha2-2027@ignacioporrini.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:J70 · 2.ª fecha de la temporada
+LOCATION:Sede a confirmar
+DESCRIPTION:Segunda fecha de la flota J70 en el verano. La nota de prensa d
+ a el día pero no la sede\; confirmar con el YCPE.\nOrganiza: Flota J70 (a
+  confirmar)\nFuente: El Observador · La agenda de la vela en el verano 20
+ 27 – https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-pu
+ nta-del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n60680
+ 39\nAgenda: https://navegauy.github.io/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Regata de club
+END:VEVENT
+BEGIN:VEVENT
 UID:acal-regata-akrata-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Regata Ákrata · ACAL
@@ -315,7 +349,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:audo-2-nyc-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:AUDO 2 · Selectivo Mundial\, Europeo\, Sudamericano y Norteamerica
@@ -332,7 +366,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-campeonato-2027-03@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Campeonato ACAL 2026/27 · fecha de marzo
@@ -348,7 +382,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:kayak-san-carlos-la-barra-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Travesía en kayak Arroyo San Carlos – La Barra
@@ -364,7 +398,7 @@ CATEGORIES:Evento
 END:VEVENT
 BEGIN:VEVENT
 UID:snipe-sudam-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270329
 SUMMARY:Campeonato Sudamericano de Snipe 2027
@@ -377,7 +411,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:meseta-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270328
 SUMMARY:78.ª Regata Meseta de Artigas
@@ -391,7 +425,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-cocles-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Regata Cocles · ACAL
@@ -406,8 +440,25 @@ URL:https://clubacal.org.uy/calendario-de-regatas/
 CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
+UID:j70-campeonato-uruguayo-2027@ignacioporrini.github.io
+DTSTAMP:20261228T190931Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Campeonato Uruguayo de J70 2027
+LOCATION:Sede a confirmar
+DESCRIPTION:Se corre en dos fines de semana: 10-11 y 17-18 de abril. Sede y
+  aviso de regata todavía sin publicar.\nOrganiza: Clase J70 (a confirmar)
+ \nFuente: El Observador · La agenda de la vela en el verano 2027 – http
+ s://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-del-est
+ e-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039\nAgenda:
+  https://navegauy.github.io/agenda.html
+URL:https://www.elobservador.com.uy/la-agenda-la-vela-el-verano-2027-punta-
+ del-este-se-viste-gala-recibir-los-mejores-eventos-la-temporada-n6068039
+CATEGORIES:Campeonato
+END:VEVENT
+BEGIN:VEVENT
 UID:audo-3-ycu-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270420
 SUMMARY:AUDO 3 · Selectivo Sudamericano de Optimist
@@ -422,7 +473,7 @@ CATEGORIES:Campeonato
 END:VEVENT
 BEGIN:VEVENT
 UID:acal-regata-aniversario-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:Regata Aniversario ACAL
@@ -438,7 +489,7 @@ CATEGORIES:Regata de club
 END:VEVENT
 BEGIN:VEVENT
 UID:sail-mvd-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270815
 SUMMARY:Sail Montevideo 2027 · Velas Latinoamérica
@@ -454,7 +505,7 @@ CATEGORIES:Evento
 END:VEVENT
 BEGIN:VEVENT
 UID:j24-sudam-2027@ignacioporrini.github.io
-DTSTAMP:20261226T172033Z
+DTSTAMP:20261228T190931Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271122
 SUMMARY:Campeonato Sudamericano J24 2027
