@@ -132,7 +132,7 @@ def pagina(l, archivo, titulo, desc, cabecera, og, extra=""):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="{B}og-navegauy{"-" + l if l in ("fr", "it") else ""}.png">
+<meta property="og:image" content="{B}previa/{l}-{archivo}.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Navegauy">
