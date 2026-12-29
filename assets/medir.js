@@ -1,17 +1,42 @@
-/* Medición de Navegauy con GoatCounter: visitas y acciones, sin cookies y sin identificar a nadie.
-   CODIGO es el nombre de la cuenta (https://CODIGO.goatcounter.com). Vacío = no se mide ni se carga nada.
+/* Medición de Navegauy con Google Analytics (la misma cuenta que ignacioporrini.github.io): visitas y acciones.
+   Sin publicidad ni señales de Google. No se carga en Europa ni si la persona eligió no ser contada.
    Nunca enviar lo que la persona escribe en el buscador. Ver DISENO.md («Medición»). */
 (function(){
-  var CODIGO='';
-  if(!CODIGO||location.hostname!=='navegauy.github.io')return;
-  var L=(document.documentElement.lang||'es').slice(0,2);
+  var ID='G-YZMZTJDH70';
+  if(location.hostname!=='navegauy.github.io')return;
+  var L=(document.documentElement.lang||'es').slice(0,2),zona='',no=false;
+  try{zona=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+  if(/^Europe\/|^Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)/.test(zona))return;
+  try{no=localStorage.getItem('no-contar')==='1'}catch(e){}
+
+  /* Aviso en el pie, con la opción de no ser contado */
+  var N={es:['Contamos las visitas con Google Analytics, que usa cookies.','No contar las mías','Listo: sus visitas no se cuentan.','Volver a contarlas'],
+    en:['We count visits with Google Analytics, which uses cookies.','Don’t count mine','Done: your visits are not counted.','Count them again'],
+    fr:['Nous comptons les visites avec Google Analytics, qui utilise des cookies.','Ne pas compter les miennes','C’est fait : vos visites ne sont pas comptées.','Les compter à nouveau'],
+    it:['Contiamo le visite con Google Analytics, che usa i cookie.','Non contare le mie','Fatto: le sue visite non vengono contate.','Contarle di nuovo']}[L];
+  var pie=document.querySelector('footer');
+  if(pie&&N){
+    var av=document.createElement('p'),b=document.createElement('button');
+    b.type='button';b.style.cssText='background:none;border:0;padding:10px 4px;min-height:44px;color:inherit;font:inherit;text-decoration:underline;cursor:pointer';
+    var pintar=function(){av.textContent=N[no?2:0]+' ';b.textContent=N[no?3:1];av.appendChild(b)};
+    b.addEventListener('click',function(){no=!no;window['ga-disable-'+ID]=no;try{no?localStorage.setItem('no-contar','1'):localStorage.removeItem('no-contar')}catch(e){}pintar();if(!no&&!window.gtag)location.reload()});
+    pintar();pie.appendChild(av);
+  }
+  if(no)return;
+
   var pag=location.pathname.replace(/^\/(en|fr|it)\//,'/').replace(/^\//,'').replace(/\.html$/,'')||'portada';
   if(pag==='index')pag='portada';
-  window.goatcounter={endpoint:'https://'+CODIGO+'.goatcounter.com/count'};
-  var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){dataLayer.push(arguments)};
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+  gtag('js',new Date());
+  gtag('config',ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
+  var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);
 
+  /* «contacto escuela: Nombre · WhatsApp» → evento contacto_escuela, con el detalle en content_id */
   var evento=function(nombre){
-    if(window.goatcounter&&goatcounter.count)goatcounter.count({path:nombre,title:'Idioma: '+L+' · Página: '+pag,event:true});
+    var c=nombre.indexOf(': '),tipo=c<0?nombre:nombre.slice(0,c),det=c<0?pag:nombre.slice(c+2);
+    gtag('event',tipo.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40),{content_type:pag,content_id:det.slice(0,100)});
   };
   var medio=function(h){
     return /^tel:/.test(h)?'teléfono':/^mailto:/.test(h)?'mail':/wa\.me/.test(h)?'WhatsApp':/instagram\.com/.test(h)?'Instagram':/facebook\.com/.test(h)?'Facebook':'web';
@@ -51,9 +76,4 @@
   },1500)});
   var p=document.getElementById('playa');
   if(p)p.addEventListener('change',function(){evento('SUP: '+p.selectedOptions[0].textContent)});
-
-  /* Aviso en el pie */
-  var N={es:'Contamos las visitas sin cookies y sin identificar a nadie.',en:'We count visits without cookies and without identifying anyone.',fr:'Nous comptons les visites sans cookies et sans identifier personne.',it:'Contiamo le visite senza cookie e senza identificare nessuno.'};
-  var f=document.querySelector('footer');
-  if(f){f.appendChild(document.createElement('br'));f.appendChild(document.createTextNode(N[L]||N.es))}
 })();

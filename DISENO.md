@@ -125,7 +125,7 @@ Revisión hecha en escritorio (1366 × 768), tableta (1024 × 768), celular apai
 
 ## 10. Medición (`assets/medir.js`)
 
-- **Herramienta:** GoatCounter. Se carga en todas las páginas y en los cuatro idiomas; con `CODIGO` vacío no mide nada.
+- **Herramienta:** Google Analytics, con la misma cuenta que ignacioporrini.github.io (`G-YZMZTJDH70`), sin publicidad. No se carga en Europa ni para quien toca «No contar las mías» en el pie. En los informes, el evento es el tipo de acción y el detalle va en «ID de contenido».
 - **La pregunta principal:** de quienes entran a Aprender, cuántos tocan un contacto de una escuela (eventos «contacto escuela: …»).
 - **Otras acciones:** filtros por disciplina y departamento, suscripción a la agenda, qué se elige en la portada, Embarcate, herramientas, cambio de idioma, compartir y búsquedas sin resultados.
 - **Nunca** se envía lo que alguien escribe en el buscador ni datos de contacto de las personas.
