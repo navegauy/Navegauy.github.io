@@ -19,7 +19,7 @@
   :`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(v)}</a>`;
  const src=s=>s[1]?`${T.f}<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`:`${T.f}${esc(s[0])}`;
  const contactos=c=>c.length?`<div class="contacts">${c.map(link).join('')}</div>`:`<p class="note">${T.sc}</p>`;
- const ficha=(e,id,nombre,extra)=>`<div class="card" id="${id}"><div class="meta"><span>${esc(e.d)}</span>${e.z?`<span>${esc(e.z)}</span>`:''}<span>${e.k.map(k=>DISC[k]).join(' · ')}</span></div><div class="h-compartir"><h3>${esc(nombre)}${e.en?` <span class="tag">${T.ing}</span>`:''}</h3><button type="button" class="compartir" data-c="#${id}" data-t="${esc(nombre)}"></button></div><p>${esc(e.t)}</p>${contactos(e.c)}${extra||''}<p class="src">${src(e.s)} · ${T.rev}</p></div>`;
+ const ficha=(e,id,nombre,extra)=>`<div class="card" id="${id}"><div class="meta"><span>${esc(e.d)}</span>${e.z?`<span>${esc(e.z)}</span>`:''}<span>${e.k.map(k=>DISC[k]).join(' · ')}</span></div><div class="h-compartir"><h3>${esc(nombre)}${e.en?` <span class="tag">${T.ing}</span>`:''}</h3><button type="button" class="compartir" data-c="#${id}" data-t="${esc(nombre)}"></button></div><p>${esc(e.t)}</p>${contactos(e.c)}${extra||''}<p class="src">${src(e.s)} · ${esc(e.rv||T.rev)}</p></div>`;
 
  if($('#lista')){
   const E=ESCUELAS.filter(e=>e.r.includes('e')),p=new URLSearchParams(location.search);
