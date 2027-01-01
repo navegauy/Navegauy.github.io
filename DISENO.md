@@ -58,7 +58,7 @@ Criterios de diseño y de contenido del sitio. Recoge lo que ya estaba aplicado 
 | Página | Para quién | Contiene |
 |---|---|---|
 | `index.html` | quien quiere aprender | acceso por disciplina, secciones y próximas fechas |
-| `aprender.html` | principiantes y familias | escuelas con filtros, colonias y clínicas, Brevet |
+| `aprender.html` | principiantes y familias | escuelas con filtros, colonias y clínicas, el juego Primeras millas (demo), Brevet |
 | `agenda.html` | todos | suscripción y fechas por mes, con filtros por tipo y departamento |
 | `competir.html` | quien ya navega | próximas regatas, inscripciones y resultados, asociaciones, temporadas |
 | `salir-al-agua.html` | quien no tiene barco | Embarcate (solo contacto: está en prueba), travesías en kayak y SUP, en ese orden |
